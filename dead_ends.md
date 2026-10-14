@@ -438,3 +438,7 @@ exhaustive census. New bit orders, cipher paths or placements need new evidence.
 ## Dead End #47 — Letter-rail polyalphabetic keys and selector/letter dependence (exp. 073)
 - Tested: 352 Vigenère/Beaufort/variant/autokey readings of the 285-letter rail with puzzle-vocabulary keys (best trigram score 4 vs null 99.9% = 4); aligned selector×letter χ² (110.7) which beats a letter-shuffle null (p≈0.001) but is below the mean of a source-bag shuffle null (128.6, p≈0.96).
 - Status: `FALSIFIED` as signals. The dependence is algebraic. See `experiments/073-letter-rail-polyalphabetic-2026-10-14/REPORT.md`.
+
+## Dead End #48 — Selector rail as 2-bit data; page digit rule on TAIL570/LEAD91 (exp. 073c/d)
+- Tested: 144 selector-rail materials (24 maps × packing × direction × complement × 3 scopes) and 34,355+29,472 gated key forms incl. all 32-byte windows; TAIL/LEAD digit→hex/base-9/base-10 readings.
+- Result: 0 prize/door/control hits, 0 readable outputs. Status: `FALSIFIED` in fixed scope.

@@ -14,6 +14,8 @@ Bifid(TAIL570, LEAD square) -> BTCSEED / ..SHAKMODEST         [C][R] unique head
   BTCSEED7 | block91(Z) | suffix472 ; 7+472 = 479 = Y-prime sum = Architect PRIVATEKEY offset  [C] lengths, [F] meaning
   selector rail (B/C/D/E) x letter rail dependence             [X] algebraic (073 Probe B, p≈0.96)
   letter rail vs Vigenère/Beaufort/autokey, 40 vocab keys      [X] (073 Probe A)
+  selector rail as 2-bit stream (24 maps, 3 scopes, 29k keys)  [X] (073 Probe C)
+  TAIL570/LEAD91 via page's a-i->1-9 rule (34k keys)           [X] (073 Probe D)
   even256 static bit maps, base25/AES, prime-bit selectors     [X] (070–072)
 Half/Better-Half keys, 1327-byte Cosmic output               [X] as prize keys (addresses differ)
 PRIZE: 1GSMG1JC… / 17ucy1K9…                                 NO KEY, no address match
@@ -25,6 +27,9 @@ PRIZE: 1GSMG1JC… / 17ucy1K9…                                 NO KEY, no addr
 3. **[O] Obtain missing secondary witnesses** (issue #106 sweep scripts/outputs) with network intake, then verify rather than trust.
 4. **[O] Re-derive the 35-block selector to X=f4d1bbd9…** (Chain-4) from primary hints only.
 5. Hygiene: remove the stray test, fix hardcoded `/home/kali` paths (use `scripts/paths.py`), pin `coincurve`/`ecdsa` fallback.
+
+## Honest assessment
+Three sessions of evidence say the Bifid header is real arithmetic but a closed end: nothing readable follows it. The most valuable remaining move is NOT another bounded sweep, but obtaining new primary evidence (route 3) or an author-stated operation (route 1).
 
 ## Do not repeat
 Everything in 072's list, plus: polyalphabetic keys from puzzle vocabulary on the letter rail; any statistic that couples selector and letter rails without a source-bag null.
