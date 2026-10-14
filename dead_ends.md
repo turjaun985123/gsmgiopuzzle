@@ -434,3 +434,7 @@ records are noise. Independent dynamic/indexing/address controls pass.
 Status: `NEGATIVE IN FIXED SCOPE`. The 1,776 packed bitstreams fall outside the
 completed static-map family; this is an additional finite dynamic family, not an
 exhaustive census. New bit orders, cipher paths or placements need new evidence.
+
+## Dead End #47 — Letter-rail polyalphabetic keys and selector/letter dependence (exp. 073)
+- Tested: 480 Vigenère/Beaufort/variant/autokey readings of the 285-letter rail with puzzle-vocabulary keys (best trigram score 4 vs null 99.9% = 4); aligned selector×letter χ² (110.7) which beats a letter-shuffle null (p≈0.001) but is below the mean of a source-bag shuffle null (128.6, p≈0.96).
+- Status: `FALSIFIED` as signals. The dependence is algebraic. See `experiments/073-letter-rail-polyalphabetic-2026-10-14/REPORT.md`.

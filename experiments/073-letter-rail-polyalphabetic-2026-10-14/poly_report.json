@@ -1,0 +1,67 @@
+{
+ "null_p999": 4,
+ "null_max": 6,
+ "n_tested": 352,
+ "top": [
+  [
+   4,
+   "autokey",
+   "ARCHITECT",
+   1
+  ],
+  [
+   3,
+   "vig2",
+   "SHAK",
+   1
+  ],
+  [
+   3,
+   "vig2",
+   "BLUE",
+   1
+  ],
+  [
+   3,
+   "vig1",
+   "MATRIXSUMLIST",
+   1
+  ],
+  [
+   3,
+   "vig1",
+   "KMODEST",
+   0
+  ],
+  [
+   3,
+   "vig1",
+   "BTC",
+   1
+  ],
+  [
+   3,
+   "vig0",
+   "HALF",
+   0
+  ],
+  [
+   3,
+   "vig0",
+   "COSMIC",
+   1
+  ],
+  [
+   3,
+   "autokey",
+   "YANG",
+   1
+  ],
+  [
+   3,
+   "autokey",
+   "SECONDANSWER",
+   0
+  ]
+ ]
+}

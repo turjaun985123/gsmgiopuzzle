@@ -6,6 +6,8 @@ This repository is an evidence-first investigation of the GSMG.IO Bitcoin puzzle
 
 **The puzzle is NOT SOLVED.** No private key or prize mechanism has been independently established.
 
+Experiment 073 (2026-10-14): independent re-audit and two fresh negative probes; consolidated confirmed/open route tree in [`experiments/073-letter-rail-polyalphabetic-2026-10-14/CONTINUE.md`](experiments/073-letter-rail-polyalphabetic-2026-10-14/CONTINUE.md). No promising new discovery.
+
 Latest continuation, experiment 072 (2026-10-14): the order signal persists
 after removing the SHA header or the entire prefix through Z, including under
 shuffles that preserve the aligned B/C/D/E classes and legal Bifid support.
