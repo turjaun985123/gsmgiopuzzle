@@ -442,3 +442,6 @@ exhaustive census. New bit orders, cipher paths or placements need new evidence.
 ## Dead End #48 — Selector rail as 2-bit data; page digit rule on TAIL570/LEAD91 (exp. 073c/d)
 - Tested: 144 selector-rail materials (24 maps × packing × direction × complement × 3 scopes) and 34,355+29,472 gated key forms incl. all 32-byte windows; TAIL/LEAD digit→hex/base-9/base-10 readings.
 - Result: 0 prize/door/control hits, 0 readable outputs. Status: `FALSIFIED` in fixed scope.
+
+## Dead End #49 — 35×35 expanded-matrix sums as Chain-4 weights/selectors (exp. 074c)
+- Tested: row/col/diag/anti-diag sums (plus mod 2/3, min-shift, row−col), forward/reverse block order, prime-index zeroing, sum and XOR combos, sha256 post-process, selector picks, every block alone: 742 combos vs both prizes, open door, controls, pubkey-X `f4d1bbd9…`. 0 hits. Status: `FALSIFIED` in fixed scope.

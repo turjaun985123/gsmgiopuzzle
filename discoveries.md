@@ -1640,3 +1640,6 @@ both orientations of the earlier static-map family. Independent bit/address
 plants and indexing checks pass. This closes that finite hypothesis, not the
 whole dynamic mechanism space. Raw integrity, puzzle tests and all 71 historical
 snapshot file bindings pass. Saved report and tree supersede prior priorities.
+
+## Discovery #73 (2026-10-14, experiment 074) — LEAD91/TAIL570 expand to square lengths
+Source: Naddiseo/gsmgio-5btc-puzzle issue #14. Reproduced from `sal_regions.json`: Σ ceil(v/3) over a..i = 169 (13²) for LEAD91 and 1225 (35²) for TAIL570; not squares for the decoded regions R1_63 (110) and R2_29 (47). iid-null joint p≈1.1e-3; 1 of 23 natural weight functions and 223/262,144 arbitrary ones; family-wise p≈0.02–0.03. Status: REPRODUCED, SUGGESTIVE, NO DECODER. Chain-4 weight/selector use of the 35 row/col/diag sums: 742 combos, 0 hits. See `experiments/074-abc-expansion-squares-2026-10-14/`.
