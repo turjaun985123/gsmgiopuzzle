@@ -28,5 +28,8 @@ PRIZE                                                             NO KEY, no add
 4. **[O] Derive the 35-block selector for Chain-4 from primary hints only** (074c rules out the 35×35 row/col/diag sums).
 5. Hygiene: stray `tests/test_codex_accounts.py`, hardcoded `/home/kali` paths, manifest `.pyc` entry, `coincurve` fallback.
 
+## Interpretation note (hints re-read this session)
+2026-01-01 admin post decodes (ASCII binary) to `Happy new year! Make the best of everything. Oh, and here's a  "tiny hint" <3+`, preceded by 1,2,3,4,5 dots; 2026-07-12: "The '5' btc was never the actual prize. That was only a tiny fraction." and "my close friends have the best chance of solving it". Reading: the final stage may yield a *message/secret* rather than only a key, so acceptance gates should also record sustained readable plaintext, not only address equality (already in the 071+ oracle's `structured` flag).
+
 ## Do not repeat
 All of 073's list; matrix row/col/diag sums of the expanded matrices as weights over Chain-4 blocks; reading the expanded 13×13/35×35 as raster/bytes/bits/trits; more per-letter weight functions without a primary-text reason (forking-path inflation).
