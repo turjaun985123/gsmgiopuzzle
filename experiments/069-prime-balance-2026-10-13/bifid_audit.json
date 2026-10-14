@@ -1,0 +1,391 @@
+{
+  "status": "STRUCTURAL_HEADER_CONFIRMED; BOUNDED_KEY_TEST_NEGATIVE",
+  "primary_input_sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "textarea_sha256": "d39d10b1e1902d2620eb19ebcad4215e23c048de639466cca9a26bdc9303330c",
+  "lead_key": "DBIFHCEGA",
+  "square_rows": [
+    "DBIFH",
+    "CEGAK",
+    "LMNOP",
+    "QRSTU",
+    "VWXYZ"
+  ],
+  "output_sha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+  "output_header": "BTCSEEDDEOEMCKEADHBSCHDKBDCSDKDVBXCPCOCH",
+  "inverse_roundtrip_and_independent_implementation": true,
+  "forced_quad": {
+    "symbols": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "status": "ALGEBRAICALLY_FORCED_FOR_ANY_A_TO_I_INPUT",
+    "explanation": "odd=combine source row coordinates; even=combine source column coordinates"
+  },
+  "key_order_census": {
+    "tested": 362880,
+    "header_matches": [
+      {
+        "key": "DBIFGCEHA",
+        "header": "BTCSEEDD",
+        "I": 14,
+        "O": 10,
+        "after_IO_deletion": 261,
+        "is_lead_first_occurrence_key": false
+      },
+      {
+        "key": "DBIFHCEGA",
+        "header": "BTCSEEDD",
+        "I": 13,
+        "O": 16,
+        "after_IO_deletion": 256,
+        "is_lead_first_occurrence_key": true
+      },
+      {
+        "key": "DCGAHBEIF",
+        "header": "BTCSEEDD",
+        "I": 21,
+        "O": 16,
+        "after_IO_deletion": 248,
+        "is_lead_first_occurrence_key": false
+      },
+      {
+        "key": "DCHAGBEIF",
+        "header": "BTCSEEDD",
+        "I": 20,
+        "O": 10,
+        "after_IO_deletion": 255,
+        "is_lead_first_occurrence_key": false
+      },
+      {
+        "key": "EBIFGCDHA",
+        "header": "BTCSEEDD",
+        "I": 20,
+        "O": 10,
+        "after_IO_deletion": 255,
+        "is_lead_first_occurrence_key": false
+      },
+      {
+        "key": "EBIFHCDGA",
+        "header": "BTCSEEDD",
+        "I": 21,
+        "O": 16,
+        "after_IO_deletion": 248,
+        "is_lead_first_occurrence_key": false
+      },
+      {
+        "key": "ECGAHBDIF",
+        "header": "BTCSEEDD",
+        "I": 13,
+        "O": 16,
+        "after_IO_deletion": 256,
+        "is_lead_first_occurrence_key": false
+      },
+      {
+        "key": "ECHAGBDIF",
+        "header": "BTCSEEDD",
+        "I": 14,
+        "O": 10,
+        "after_IO_deletion": 261,
+        "is_lead_first_occurrence_key": false
+      }
+    ],
+    "conditional_fraction": 2.2045855379188714e-05
+  },
+  "header_fixed_bag_null": {
+    "exact_fraction": "844565865/1914387165111736",
+    "probability": 4.411677430728625e-07,
+    "scope": "Fixed key, period, start, target header and TAIL letter counts; not adjusted for historical cipher/key/period/header search."
+  },
+  "binary_seed_probe": {
+    "motivation": "256 aligned kept pairs -> two 256-bit coordinate streams, or one 512-bit interleave; BTCSEED motivates BIP32 master-only test",
+    "material_count": 32,
+    "records": [
+      {
+        "label": "coordinate-A",
+        "material_hex": "6e48e92bdaf7549d2c8ff9dfcd23531fc7bc1d71f8e3daadbe880ae789c314e1",
+        "sha256": "851908563561e1b428caed76f62393706fc9b4f46479ff8e7b3bb9643559c70c",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B",
+        "material_hex": "aa911c408c154bfeff89043b3d4af5e8c1e11087788652b72016ad28ae001521",
+        "sha256": "cb334a657e2373eb6bb449188ee7f936024bd8eb33d507346999c1321e66a4dd",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-first-half",
+        "material_hex": "6cec6181a9d2188ae2d8ab3b3265d7f65df5c0ebaa92a7efa5f3184e771b56ea",
+        "sha256": "d5091c009d66bc6091db50724a1cedbc2325509f021fff42fa6620d8c16697f2",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-last-half",
+        "material_hex": "f02bdea103a26a17bfc0e81eb38ccdb78ea8819444d9ac6ac4d6a00a0331ac03",
+        "sha256": "7bf2f159856851f41ce6c1ad449b29ef25cdea94dc7ac8a505923f68a69ac220",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-xor",
+        "material_hex": "c4d9f56b56e21f63d306fde4f069a6f7065d0df68065881a9e9ea7cf27c301c0",
+        "sha256": "18aafd12ec6f38dd6e5cf18d8f37754b51994a453472e8b19ad70feba530584d",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-full",
+        "material_hex": "6cec6181a9d2188ae2d8ab3b3265d7f65df5c0ebaa92a7efa5f3184e771b56eaf02bdea103a26a17bfc0e81eb38ccdb78ea8819444d9ac6ac4d6a00a0331ac03",
+        "sha256": "14f29890fcb09b76a4997ac77547392e32a7c716b8ef7411052db1a6c6911415",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-A-then-B",
+        "material_hex": "6e48e92bdaf7549d2c8ff9dfcd23531fc7bc1d71f8e3daadbe880ae789c314e1aa911c408c154bfeff89043b3d4af5e8c1e11087788652b72016ad28ae001521",
+        "sha256": "34a0ce4e44db04a9c65186e93a23d9fb86e749d70ab78c2a233457e7800c8b38",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B-then-A",
+        "material_hex": "aa911c408c154bfeff89043b3d4af5e8c1e11087788652b72016ad28ae0015216e48e92bdaf7549d2c8ff9dfcd23531fc7bc1d71f8e3daadbe880ae789c314e1",
+        "sha256": "4c5a90f7858912e5f8a7eb30a9bff4f16c922fe47df5276c972a38e3568c99bd",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-A/complement",
+        "material_hex": "91b716d42508ab62d370062032dcace03843e28e071c25524177f518763ceb1e",
+        "sha256": "6b7e7b858afaf595294438eb826be0093fdad2434112822013dcbcc9bbf10148",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B/complement",
+        "material_hex": "556ee3bf73eab4010076fbc4c2b50a173e1eef788779ad48dfe952d751ffeade",
+        "sha256": "fffc87e14ab6349f81a903c821fae661ebf01b97fc03b8bb127e2248ab06a0c6",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-first-half/complement",
+        "material_hex": "93139e7e562de7751d2754c4cd9a2809a20a3f14556d58105a0ce7b188e4a915",
+        "sha256": "e7d175b156dd72087ff9027cfd777ffd007e62aa518f01478a20ab649887d12b",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-last-half/complement",
+        "material_hex": "0fd4215efc5d95e8403f17e14c73324871577e6bbb2653953b295ff5fcce53fc",
+        "sha256": "9da9be25bdb465585b105f3c0e7aeb455ccebf19333db02be56ac2b13a2c4f18",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": [
+          {
+            "blob": "p32",
+            "password_form": "sha256-hex",
+            "kdf": "sha256",
+            "plaintext_length": 79,
+            "plaintext_sha256": "cf99fb0c98d294f6ff3986dd86485e1e9af597c23d0a7e7fb740c5a70979802e"
+          }
+        ]
+      },
+      {
+        "label": "coordinate-xor/complement",
+        "material_hex": "3b260a94a91de09c2cf9021b0f965908f9a2f2097f9a77e561615830d83cfe3f",
+        "sha256": "d4639e65dbecdaac7a35f57fc485b631de807c68d5448b521c8d8957ba4859d0",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": [
+          {
+            "blob": "small",
+            "password_form": "sha256-raw",
+            "kdf": "sha256",
+            "plaintext_length": 79,
+            "plaintext_sha256": "66775dced9f2a69c7254d0effd70249e615a9d0133cf8dce4fa2415fa87f8e2a"
+          }
+        ]
+      },
+      {
+        "label": "interleaved-full/complement",
+        "material_hex": "93139e7e562de7751d2754c4cd9a2809a20a3f14556d58105a0ce7b188e4a9150fd4215efc5d95e8403f17e14c73324871577e6bbb2653953b295ff5fcce53fc",
+        "sha256": "0c80f9947aec1a9bb7f6980f9083eaaf1bfa4d123f0ee3c25e0687f044cc865b",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-A-then-B/complement",
+        "material_hex": "91b716d42508ab62d370062032dcace03843e28e071c25524177f518763ceb1e556ee3bf73eab4010076fbc4c2b50a173e1eef788779ad48dfe952d751ffeade",
+        "sha256": "b1bf9276c104c79a14b81568aeacbb96e3819d131437bf992e694b5a26e88960",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B-then-A/complement",
+        "material_hex": "556ee3bf73eab4010076fbc4c2b50a173e1eef788779ad48dfe952d751ffeade91b716d42508ab62d370062032dcace03843e28e071c25524177f518763ceb1e",
+        "sha256": "9d20d2a6ea36763f8dff3c035e443800b8f5a4695431330f56b89e29f600bc2b",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-A/BIP32-master",
+        "material_hex": "c18780b245b7f7c5a6acaffb90dd40bad5420e6fdfec8d356c299521454d282f",
+        "sha256": "ce2d86f72b8371a5e7fec7f0d9cdda0c74282f04767e7f9ae5ef3aa86160b832",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B/BIP32-master",
+        "material_hex": "e41cd0bfc87258023b2062dd4affccd0f5c434bdf35f2f8e6eb1a21c529b9a4a",
+        "sha256": "38181aca2f602d106eb4217f0ca9493a852af160d0e9e3287f3e48b4a283dce7",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-first-half/BIP32-master",
+        "material_hex": "3d4aca3765aadc01829036247e82de02508aa3376eb29b86e51aae72323f20ae",
+        "sha256": "ee5bdacf5c90464d3be0cb5e395c9c37031e6f5af7fd2afbf1c68a03a1b7051c",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": [
+          {
+            "blob": "small",
+            "password_form": "sha256-raw",
+            "kdf": "md5",
+            "plaintext_length": 79,
+            "plaintext_sha256": "c7a99629127c6addc3bd94220a33cd46275de78617429c3af0c9c08c8922e176"
+          }
+        ]
+      },
+      {
+        "label": "interleaved-last-half/BIP32-master",
+        "material_hex": "742c5b384ed458ab61092e6fafc5f45d43e3872221e849e1aed8b035d783f1e9",
+        "sha256": "ffe6c4f75390a54444045beef2cf450e1211c72c9424c3d80bd708fcfaf9ac05",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-xor/BIP32-master",
+        "material_hex": "dcd7a29f8fd664163b9ba9c2dbac575da6010d5e5a12115ff59b64bf1174cb04",
+        "sha256": "c201cd47d665afe961762f1da73a59f435e17183de743aa7f77d122a884a7724",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-full/BIP32-master",
+        "material_hex": "ba3f17ceb14bf3ca82d3df468f3a2ce865f4d8441f5184264895311938723323",
+        "sha256": "099273f0bb0a0f68c6c17f320d46cfad3db4269044a794352910abb358e8f6ad",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-A-then-B/BIP32-master",
+        "material_hex": "2ce0dbdfe1f9b6d24b8afb85fc388fcc1a082ff3cf5945b0d9728c23fbdf0fc8",
+        "sha256": "c75aa9c7437643f3f572263ed5ddd397ab7643633a1c1677623472cbf09ef01c",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B-then-A/BIP32-master",
+        "material_hex": "b033159950697d51f8072cfbd7b328e165554e73999be07f2b7edbd9a85708bc",
+        "sha256": "a11c66423fa7f7b3b3bffaa05ed4228152cd1f4f27629df886b29dbd252c12d4",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-A/complement/BIP32-master",
+        "material_hex": "3445bf8ee5b38db932934fcd2a31aa403b76555538593fe6d9702fe20f3adda8",
+        "sha256": "b39c2383ddab44660e2436c0c148cecf6804f0ad9d04f68a77afbd68db11b43f",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B/complement/BIP32-master",
+        "material_hex": "18b2686334538af978a4dcde75dbefaa8bd5d16babf1c43855d62af5c798f657",
+        "sha256": "c50862ea3be4b78b4577f7c134ebeca13209ee8ba058a1b5e720d171da519dc4",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-first-half/complement/BIP32-master",
+        "material_hex": "2f4df3f4d0357344d59f4e2ecfebedd5387e49a530fbb57fd3d4b9114a2853e4",
+        "sha256": "75121065de77e83b88adbe33a99595964ac68b81aa60250458103cd3bdc58d7d",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-last-half/complement/BIP32-master",
+        "material_hex": "59f0451a75278f73d9fb4ff013c0f4e3a591cadd5618e9a70843944b8b603865",
+        "sha256": "2d0510b5db78398f0b21573c3a6a59651f632b19099abb98b45fbcaed251c26c",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-xor/complement/BIP32-master",
+        "material_hex": "9c8e55ef5fd148aae97c35b90053f2e1db74bf1177d55ad7752b93829241c68c",
+        "sha256": "accaf1bc696afee998edcb84f5aa4f52c98cda06506437aa9e9a891938f024f9",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "interleaved-full/complement/BIP32-master",
+        "material_hex": "496536306e5d926bcb59f6eba7432db0c68b173cd212727df5e62fae3a62c855",
+        "sha256": "cf333afc1110cdb0a7cae2732e3f2a27b4128e5967f7faf56684381ed24e092d",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-A-then-B/complement/BIP32-master",
+        "material_hex": "5cc87657d11e7f9568d6f0df64c8cfefedf9dbcf803624c464c961fa3e28be24",
+        "sha256": "2b89771a6ffa87ec942187c5b2bb7291ada9cdd1780f26c407ad6c0a9f37a527",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "coordinate-B-then-A/complement/BIP32-master",
+        "material_hex": "6876ccc09ddae08f39be9035e6737d9112895bcd5530fc05339eb16486c39b9f",
+        "sha256": "b95f3574bfb3682838e496b264a416ca9d43c5146cf20a83c377405186354af7",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      }
+    ],
+    "exact_hits": [],
+    "BIP32_control": "official test vector 1 master private key and chain code passed",
+    "BIP32_source": "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki#master-key-generation",
+    "scope": "Explicit direct/raw/hash/reversal/complement and BIP32-master readings only; no child-path search."
+  }
+}

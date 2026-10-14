@@ -210,3 +210,103 @@ No candidate key controls either funded target (`1GSMG1JC...` ~1.256 BTC or `17u
 ## Update rule
 
 Every status change must cite artifact IDs and experiment IDs. Do not delete prior claims; append corrections and falsification results.
+
+## Continuation update — 2026-10-13
+
+Experiment: `069-prime-balance-2026-10-13`; discoveries #69–#72. This update
+supersedes the old bottleneck paragraph's priority ordering.
+
+### H-PRIME-014 — Balanced prime sums index the Architect
+
+Status: `SUPPORTED` as a promising fitted pointer; intended continuation `OPEN`.
+Primary pixels and independently reproduced plaintext confirm B484/Y479 and
+`Architect[479:] = PRIVATEKEY...`. Both `{5}` and `{2,3}` balance blue to yellow.
+Consecutive-prime assignment and zero-based indexing are conventions, not
+creator-confirmed rules. Twenty-nine literal follow-ups miss all exact gates.
+Next required evidence: a specific operation that follows the pointer and
+resolves what source/code receives the reinserted prime basics.
+
+### H-BIFID-015 — BTCSEED identifies an intended digit-stream construction
+
+Status: `SUPPORTED` as fitted structure; onward mechanism `OPEN`.
+Eight of 362,880 square orders yield the header under the fixed method, including
+the LEAD-derived key. Inverse encoding and independent decoding agree exactly.
+The four-symbol odd half is algebraically forced and adds no independent support
+for primes/yin-yang. The 32 canonical coordinate-key/BIP32-master readings miss
+both targets and the open door. A new route requires an explicit onward operation.
+
+### H-SAL-LITERAL-016 — Seven password inputs are independent literal decodes
+
+Status: `FALSIFIED` as literal wording; reference resolution `OPEN`.
+Primary bytes establish four decoded fields and two visible instruction strings.
+The seven-input construction includes reused fields and interpreted references.
+See `report.json/salphaseion_literals`. Future assembly must justify each
+substitution independently of a chance-valid decrypt.
+
+## Continuation update 070 — 2026-10-13
+
+### H-BIFID-017 — The reversed even rail supplies a SHA instruction
+
+Status: computed endpoint `CONFIRMED`; semantics `PROMISING, OPEN`.
+Even285 reversed ends SHAKMODEST. Both it and BTCSEED identify only DBIFHCEGA
+in the complete fixed-method key census, independently derived from LEAD.
+YOUWON from the two 91-letter operands is also independently reproduced.
+Direct hash/private-key, 24 fixed wallet-seed and named password assembly readings
+miss (discoveries #73/#75, dead end #43). Next evidence must resolve K and
+the SHA operand or explain sustained structure in the remaining rail.
+
+### H-BIT-018 — even256 is a raw key under a fixed letter-to-bit map
+
+Status: `FALSIFIED IN BOTH TESTED DIRECTIONS`, exhaustive finite family.
+All 2^23 maps, forward/reverse, both serializations and prizes/door: zero hits.
+Controls and independent point/range checks pass. Complements included; hashing
+and arbitrary positional/dynamic maps remain outside the census. See discovery
+#74 and dead end #42. Current detailed route: experiment070/CONTINUE.md.
+
+
+## Continuation update071 — 2026-10-14
+
+### H-BIFID-019 — The sole-Z boundary connects the code91 and prime 479 pointer
+
+Status: computed relation `CONFIRMED`; intended cut/reinsertion `PROMISING, OPEN`.
+BTCSEED7 + block91 endingZ + suffix472 =570; keeping header/suffix gives 479.
+Architect472/479 read TAKETHEPRIVATEKEY/PRIVATEKEY; canonical yellow primes sum479.
+Source inverse is TAIL[49:285]+TAIL[334:570]; joined479 inverse is not over A..I.
+Four BTCSEED square keys share this Z, so it does not uniquely validate a key.
+Seventy aligned bridge and15 literal source/prime materials miss (dead end45).
+Required next evidence: a primary-supported placement/order rule linking the
+code91 or removed49 paired slots to source-code prime reinsertion. Matching
+lengths and fixed-bag post-hoc diagnostics do not establish that operation.
+
+### H-AES-020 — The endpoint body275 is base25 AES ciphertext
+
+Status: natural fixed framings `NEGATIVE`; length support `WEAK`.
+Four base25 readings occupy160 bytes, but this occurs 97.003% under the uniform
+word baseline. Ninety-six SHA(KMODEST/MODEST/BEMODEST) framing readings give no
+exact hit or structured plaintext; controls pass. Dead end44. Arbitrary rescues
+are not authorized by a new clue. Current detailed route: experiment071/CONTINUE.md.
+
+
+## Continuation update072 — 2026-10-14
+
+### H-DRIFT-012 — Marker removal and legal conditional order audit
+
+Status: residual order `SUPPORTED WITHIN DECLARED MODELS`; decoder `OPEN`.
+Experiment072 independently reproduces χ²≈415, then keeps original rows/halves
+while removing the SHA marker or whole Z prefix. Conditional shuffles preserve
+selector sequence, per-class letter bags and legal source support. After Z,
+row p≈0.00065 (64/100000 exceedances), illustrative local 12×p≈0.0078. All six
+row comparisons survive the twelve-comparison threshold; halves do not.
+Discovery77 strengthens the order lead beyond header/forced-support explanations.
+It does not identify a cipher or establish that diagnostic cuts derive a key.
+Next required evidence: a primary-supported key/period/position rule on the
+original paired source, with an inverse or planted control and a sustained
+plaintext/exact prize gate. No new decoder is yet identified.
+
+### H-BIT-021 — B/C/D/E select prime-indexed byte bits
+
+Status: `FALSIFIED IN FIXED FAMILY`.
+All 24 prime assignments, eight byte maps, three bit conventions, both directions
+and polarities, three renderings: 5,328 distinct materials, no exact hit or
+structured plaintext. All 1,776 packed streams lie outside the 070 static family.
+Controls pass. Dead end46. Current detailed route: experiment072/CONTINUE.md.

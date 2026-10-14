@@ -1,0 +1,171 @@
+{
+  "created_utc": "2026-10-13T21:46:41.391178+00:00",
+  "scope": "Experiment070 plus separately bound root documentation; reports reproduce from primary inputs with recorded code and runtime. Historical069 preserved.",
+  "files": [
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/CONTINUE.md",
+      "bytes": 5192,
+      "sha256": "c8d430672aeccc8b1e234c09d6284c3a926f07454c243e179b3c400a5fc36891"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/REPORT.md",
+      "bytes": 11037,
+      "sha256": "38d58a82afd1a871359f3638d03fffb470e0a93aa60a3b4c23465270d4a92603"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/ROOT_DOCS_SHA256.json",
+      "bytes": 1401,
+      "sha256": "f906006c94e97efec4e2ba72be1a030dabbaf6f060c961e976835851e900f66b"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/control_full_forward.jsonl",
+      "bytes": 760,
+      "sha256": "4a342ac4f5799a9313f4766150d2d4897e26f4c4f3e886e0e9b0c91ed4381cc1"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/control_full_forward.log",
+      "bytes": 318,
+      "sha256": "2f344008502eaf51f17bb89569bfee6cd53b9c0686788de93a8deb2d2d68c2b8"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/control_targets.txt",
+      "bytes": 544,
+      "sha256": "24385cf7a673309cd66158d001953c8667c47a426d6bab93090da46f544f3bdc"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/coupled_probe.py",
+      "bytes": 4490,
+      "sha256": "4231f3e98b41da1e86ed426bfaaa995fdc21467b79e57d9e1ad79a5c542eb897"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/coupled_report.json",
+      "bytes": 6406578,
+      "sha256": "48b1eb95d0fa034855e623370511f66b80bb2cea2b888dd3313484b6b67d3857"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/even256.txt",
+      "bytes": 257,
+      "sha256": "01bbbfe9e761a540ed71dfd0ebf1151d783cd665e7e51643b8d7e92efa2fbef4"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/header_audit.json",
+      "bytes": 10893,
+      "sha256": "8168a78ae76d42574d0683875673ae6ea3f86e096cd62a44ee9b7df544555e4f"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/header_audit.py",
+      "bytes": 10097,
+      "sha256": "9b20931ca2b654f432e7c69898f0691b78250defc93fa2a1d53de75c98c676ad"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/header_password_probe.py",
+      "bytes": 4955,
+      "sha256": "ce16c89263b408eae8140d055bc5fcfb1ff5a8dde4245283bacc2c95f1ae89c7"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/header_password_report.json",
+      "bytes": 571720,
+      "sha256": "92090ddf1c92a1c98cc32d0a5a285ac9e8bf389b75b62c804835c8c18a3ab282"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partition_controls.json",
+      "bytes": 5288,
+      "sha256": "4af645cf681128b34512b24b7ed680c44238bc4ced9ad3301b56458fbd1995cd"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partition_scan",
+      "bytes": 72080,
+      "sha256": "ff9ec07e70ee1091ee5f045cbd17c3ecf66dd9ef783e50fcc973dd9ebd600736"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partition_scan.c",
+      "bytes": 5358,
+      "sha256": "40ebd5736ae16a2d9d35b393ac7ba7ccb34de9aa433a1ed419c9b04b7e22a57f"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partition_validation.json",
+      "bytes": 1783,
+      "sha256": "4e1c9d20b20b5b0133429ffe49a627852c40b8f64a1251a78df99617113df555"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partitions_forward.jsonl",
+      "bytes": 240,
+      "sha256": "dd8ac517c844d3095787b1d683b7ce95edc238c29ef714b1116d4c981225f082"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partitions_forward.log",
+      "bytes": 373,
+      "sha256": "509dad34b1678558cc3e380d6552e46f165dff513c3ae94ad8d6b3eb088b76fc"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partitions_reverse.jsonl",
+      "bytes": 240,
+      "sha256": "715699a239a5713ec5932b657d6490ddeec5b88a314e356b50d2dcb19ceb0fcf"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/partitions_reverse.log",
+      "bytes": 373,
+      "sha256": "40507f3075438f6b88954ffd051667d1ae0412e6c55dea7e2812fe2187c52ecd"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/predicate_report.json",
+      "bytes": 668231,
+      "sha256": "c6fcac1b6d052fafeeeaad131e0d879b127d7e3137025336d7a34e95e2f61803"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/probe.py",
+      "bytes": 5371,
+      "sha256": "ce3003449d7e4784b09ddb2627418dcfdb24514caad6e9d34567200b08b9a35e"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/run_partitions.py",
+      "bytes": 4005,
+      "sha256": "4ac356c2b5253023227fafeae8cb944ef42b96a379b249981b1f1ebbee69b5ca"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/seed_probe.py",
+      "bytes": 5116,
+      "sha256": "f0794c6b6a9851bf2987f54bb38031a0807c93eb2a1c7bfccf31e4be85b0109c"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/seed_report.json",
+      "bytes": 1502875,
+      "sha256": "bf7e4c7e08ae1ebea1ba725bf112b1c0a8dc992bb75b08fbf0ca83cabf973e65"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/sources/architect_source_prime_reinsertion_audit.py",
+      "bytes": 8022,
+      "sha256": "01db81a9cb702d2515679a8daecb95c3b10beaaae0d38cd4413dfc2429f2e200"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/sources/bip32_vector1.json",
+      "bytes": 1155,
+      "sha256": "544ac14766d01ba970fb06ae7636de50872a6ada247d77240ba86303480d0739"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/sources/provenance.json",
+      "bytes": 1770,
+      "sha256": "4ddfcbf68f9fb6d2bc886cdef1502893ae57e928f54fda9b9d789e8858555778"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/sources/salphaseion_instruction_audit.py",
+      "bytes": 34361,
+      "sha256": "e84d82d94189828d9a3461683c0e8cb3707958ecba391213e8d227c25cac93df"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/sources/youwon_index21_audit.py",
+      "bytes": 14717,
+      "sha256": "7cad894a9e09940879686d9070a8c0c9182c2e93b0e3a01987089fb07da9ebcb"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/targets.txt",
+      "bytes": 159,
+      "sha256": "dc3eea5347c36fa5878fb52ca2e02e6b4dc2ae7e05b45ee9d12d0e3edd320767"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/verification.json",
+      "bytes": 4713,
+      "sha256": "cfe0980271018d1f34d93a799db4ef7fa25fcc3d9abcebd34dac09e6b321b5a2"
+    }
+  ]
+}

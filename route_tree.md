@@ -299,3 +299,132 @@ TRIANGULAR CROSS-STREAM RESCUE
 The remaining `LEAD`/`TAIL` relationship is therefore not a natural sum-index
 lookup. Any further cross-stream selector needs an independently specified
 operation or new primary author evidence.
+
+## Continuation audit — 2026-10-13 (prime pointer and independent controls)
+
+This dated update supersedes earlier priority lists. Full details and exact next
+operations: `experiments/069-prime-balance-2026-10-13/CONTINUE.md`.
+
+```text
+CANONICAL POSTER + PRIMARY ARCHITECT
+  |
+  |-- 24 markers + consecutive primes -> B484 / Y479       CONFIRMED
+  |-- zero blue {5} OR {2,3} -> 479 = 479                   CONFIRMED
+  |-- Architect[479:] -> PRIVATEKEY...                     CONFIRMED
+  |-- intended yin-yang / onward operation                 OPEN, PRIORITY 1
+  `-- literal boundary readings: 29 materials, 0 hits      CLOSED IN SCOPE
+
+PRIMARY SALPHASEION
+  |
+  |-- four decoded fields + two visible instructions       CONFIRMED
+  |-- seven resolved password inputs                       INTERPRETATION
+  |   `-- resolve reference targets from primary context   OPEN, PRIORITY 2
+  `-- LEAD key -> Bifid(TAIL) -> BTCSEED...                 REPRODUCED
+      |-- header in 8 / 362880 square orders               CONFIRMED
+      |-- odd B/C/D/E restriction                           FORCED BY METHOD
+      |-- even285 minus I/O -> even256                      CONFIRMED
+      |-- direct coordinate keys / BIP32 masters            0/32, CLOSED IN SCOPE
+      `-- author-supported onward decoder                  OPEN, PRIORITY 3
+
+VERIFICATION
+  |-- 15 independent controls                              PASS
+  |-- 4240 recovered historical materials                   0 EXACT HITS
+  `-- raw integrity + 2 repository tests                    PASS
+
+FINAL PRIVATE KEY                                          NOT FOUND
+```
+
+The prime pointer was previously reported in secondary research and is now
+independently reproduced against the required canonical image. Its balancing
+rule is not unique without a single-prime assumption. None of the conditional
+statistics establishes the creator's milestone or final solution.
+
+## Continuation 070 — 2026-10-13 (SHAKMODEST and complete static-bit census)
+
+This update supersedes the priority ordering above. Full analysis and the
+continuation tree are saved in
+[REPORT.md](experiments/070-binary-partitions-2026-10-13/REPORT.md) and
+[CONTINUE.md](experiments/070-binary-partitions-2026-10-13/CONTINUE.md).
+
+```text
+PRIMARY SALPHASEION + PHASE3.2
+ |
+ |-- LEAD91 minus VIC91, mod26 -> YOUWON at21           CONFIRMED, OLDER COMMUNITY LINK
+ |-- LEAD first occurrences -> DBIFHCEGA -> Bifid       CONFIRMED
+ |    |-- BTCSEED prefix                               CONFIRMED
+ |    |-- even285 reversed -> ...SHAKMODEST             CONFIRMED NEW EXTENSION
+ |    |-- both in exactly 1/362880 key orders           CONFIRMED WITHIN METHOD
+ |    |-- literal keys / 3000 wallet keys               0 EXACT HITS
+ |    |-- 858 named new-answer password materials       0 EXACT HITS
+ |    `-- resolve K, SHA operand and remaining rail     OPEN, PRIORITY 1
+ |
+ `-- even256 -> static letter-to-bit raw scalar
+      |-- all 2^23 maps, forward and reverse            EXHAUSTED, NO MATCH
+      |-- both prizes/serializations + open door        CHECKED
+      |-- 8 witnesses + 318 full-run checkpoints        PASS
+      `-- new algorithm requires a stated rule          OPEN OUTSIDE THIS FAMILY
+
+CANONICAL PRIME 479 POINTER -> source/reinsertion rule  OPEN, PRIORITY 2
+YOUWON remainder49/64 -> sustained specified decoding   OPEN, PRIORITY 3
+
+PRIZE PRIVATE KEY                                     NOT FOUND
+```
+
+Confirmed strings are not confirmed interpretations. K's `(2,5)` coordinates
+spell BE under A1Z26, but selective K expansion is fitted. Both SHA KMODEST and
+SHA-key-MODEST literal continuations were tested. The new complete raw-bit
+census does not exhaust hashing/AES of every assignment, new bit orders or
+arbitrary dynamic rules. Snapshot069 and primary raw captures are unchanged.
+
+
+## Current continuation — snapshot071, 2026-10-14
+
+This replaces earlier priority lists. Discovery76 is a promising computed
+boundary link; no onward derivation or prize key is confirmed.
+
+```text
+canonical prime sums B484/Y479 -> Architect[479:] PRIVATEKEY      CONFIRMED / FITTED POINTER
+LEAD91 - VIC91 -> YOUWON                                         CONFIRMED; MECHANISM OPEN
+LEAD square -> Bifid(TAIL570)                                    INVERTIBLE
+  |-- BTCSEED + reversed-even SHAKMODEST                          CONFIRMED; UNIQUE HEADER KEY
+  |-- BTCSEED7 | block91 endingZ | suffix472                     CONFIRMED LENGTHS
+  |   |-- header + suffix =479; Architect[472:] TAKETHEPRIVATEKEY PROMISING CROSS-STAGE LINK
+  |   |-- four header keys share Z; source H/H is same evidence   DEPENDENT
+  |   |-- aligned arithmetic/XOR bridge                          70 MATERIALS, NO MATCH
+  |   `-- suffix source TAIL[49:285]+TAIL[334:570]                 EXACT INVERSE
+  |       |-- direct/digit/hash/BTCSEED + literal prime mask       15 MATERIALS, NO MATCH
+  |       `-- derive prime placement/reinsertion rule              OPEN, PRIORITY1
+  |-- body275 -> four base25 objects; fixed AES readings          96 DECRYPTS, NO MATCH
+  `-- even256 static letter-to-bit scalars, two directions        EXHAUSTED IN070
+exact prize gate, either address and both serializations          NO PRIZE KEY
+```
+
+Read `experiments/071-endpoint-instructions-2026-10-14/REPORT.md` and CONTINUE.md.
+The next evidence gate is an explicit prime placement/order rule on the now
+precise source object, or an independently specified SHA operand. Do not repeat
+completed families or promote byte alignment/chance padding to confirmation.
+
+
+## Current continuation — snapshot072, 2026-10-14
+
+This supersedes prior priority lists. Discovery77 supports residual source order;
+there is no identified positional decoding method or prize key.
+
+```text
+LEAD key -> Bifid(TAIL570) -> BTCSEED / SHAKMODEST                  CONFIRMED
+  |-- 91/472/479 boundary; exact source spans                       CONFIRMED / CUT INTERPRETATION OPEN
+  |-- odd rail selects prime-indexed bit of even letter             5,328 MATERIALS, NO MATCH
+  |   `-- 1,776 packed outputs outside old static census             CONFIRMED
+  `-- original 16-column order statistic                           REPRODUCED
+      |-- remove SHA prefix; remove whole prefix through Z          SIGNAL PERSISTS
+      |-- preserve selector classes, legal source support            SIGNAL PERSISTS
+      |-- afterZ conditional row p~0.00065                           LOCAL EVIDENCE; NO DECODING
+      `-- primary-supported source-position/key/period rule          OPEN, PRIORITY1
+exact prize gate, either target/both serializations                  NO MATCH
+```
+
+Read `experiments/072-prime-bit-selector-2026-10-14/REPORT.md` and CONTINUE.md.
+Keep original source positions and provenance. Statistical cuts are controls,
+not extraction instructions; do not multiply nested p-values or repeat closed
+static/prime-bit families. SHA semantics and the prime479 interpretation remain
+open alongside this stronger residual-order lead.

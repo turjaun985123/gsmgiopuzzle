@@ -1,0 +1,80 @@
+{
+  "scope": "Saved continuation snapshot; rerunning regenerateable reports changes this historical snapshot binding.",
+  "files": [
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/CONTINUE.md",
+      "bytes": 4974,
+      "sha256": "945c2c3320128d0e4e9caba739da67ba1438d388330eed05d5b63261a795680d"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/REPORT.md",
+      "bytes": 11628,
+      "sha256": "b2b871537456edd9240f0b33ea8b6fb45bbeb6808c3a685782f18f95580b8a7b"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/architect.bin",
+      "bytes": 1539,
+      "sha256": "56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/bifid_audit.json",
+      "bytes": 15070,
+      "sha256": "b0c80f0b75d3b4208f5e878be0cd2f073787d83895270248d6fbedfe06c77993"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/bifid_audit.py",
+      "bytes": 8858,
+      "sha256": "f35051e8b09fa66519a31e656cde252d50a267093d4e7fc767157b68f0698569"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/bifid_output.txt",
+      "bytes": 571,
+      "sha256": "e597cb129ee89a39aac281df350c31f47c827783e710e7407740969ce021c377"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/investigate.py",
+      "bytes": 21727,
+      "sha256": "436f57d2da1d5b70e4c1492b19dddfd7478d5720e41c069d18a33c4482a02746"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/offline_oracle.py",
+      "bytes": 6575,
+      "sha256": "644a0e5aa170836962db5c166121a77f31984597f628988c51d2188665bfaa0b"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/phase2.bin",
+      "bytes": 648,
+      "sha256": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/phase3.bin",
+      "bytes": 4090,
+      "sha256": "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/phase32.bin",
+      "bytes": 2422,
+      "sha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/report.json",
+      "bytes": 53416,
+      "sha256": "a5a6fa48d10a998a35e037c0ed14ca800bceb4ab8dea813065c5e00c3c158801"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/validate_oracle.py",
+      "bytes": 5572,
+      "sha256": "ec30bbf8dad1751bd66aab9cf4ab6d8496b969614c22555cd8a91dcf94498cf6"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/verification.json",
+      "bytes": 331,
+      "sha256": "fbcecef1eaf0c1cf5b9fc9935ff29a4cc028af435484ae19249ea1fd9b4dfa3d"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/verifier_controls.json",
+      "bytes": 1493,
+      "sha256": "c3f30118ac0280a62c3154ab5fc0408a75d9934755efae368bdf16cc5a79c62c"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "forward": {
+    "free_letters_after_forcing_first127_bits": [],
+    "greater_equal_n": [
+      {
+        "ones": "ABCDEFGHKLMNPQRSTUVWXYZ",
+        "key_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      }
+    ],
+    "zero_scalar": 1,
+    "counts_independently_confirmed": true,
+    "scan_summary": {
+      "type": "summary",
+      "order": "forward",
+      "alphabet": "ABCDEFGHKLMNPQRSTUVWXYZ",
+      "mappings_visited": 8388608,
+      "valid_scalars": 8388606,
+      "invalid_scalars": 2,
+      "serializations_per_scalar": 2,
+      "direct_multiplication_checks": 159,
+      "hits": 0,
+      "seconds": 139.420801
+    }
+  },
+  "reverse": {
+    "free_letters_after_forcing_first127_bits": [
+      "V",
+      "Z"
+    ],
+    "greater_equal_n": [
+      {
+        "ones": "ABCDEFGHKLMNPQRSTUWXY",
+        "key_hex": "fffffffffffffffffffffffffffffffff9efffffffffffffffffefffffffbfff"
+      },
+      {
+        "ones": "ABCDEFGHKLMNPQRSTUWXYZ",
+        "key_hex": "fffffffffffffffffffffffffffffffff9efffffffffffffffffffffffffbfff"
+      },
+      {
+        "ones": "ABCDEFGHKLMNPQRSTUVWXY",
+        "key_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffefffffffffff"
+      },
+      {
+        "ones": "ABCDEFGHKLMNPQRSTUVWXYZ",
+        "key_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      }
+    ],
+    "zero_scalar": 1,
+    "counts_independently_confirmed": true,
+    "scan_summary": {
+      "type": "summary",
+      "order": "reverse",
+      "alphabet": "ABCDEFGHKLMNPQRSTUVWXYZ",
+      "mappings_visited": 8388608,
+      "valid_scalars": 8388603,
+      "invalid_scalars": 5,
+      "serializations_per_scalar": 2,
+      "direct_multiplication_checks": 159,
+      "hits": 0,
+      "seconds": 139.350749
+    }
+  }
+}

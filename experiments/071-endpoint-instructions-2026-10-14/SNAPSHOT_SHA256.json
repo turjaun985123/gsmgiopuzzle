@@ -1,0 +1,121 @@
+{
+  "created_utc": "2026-10-14T00:36:06.355570+00:00",
+  "scope": "Experiment071 programs, declared protocols, exact data, reports and root documentation manifest. Candidate bytes offline; historical069/070 unchanged.",
+  "files": [
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/BRIDGE_PROTOCOL.md",
+      "bytes": 2378,
+      "sha256": "1a362a39429bcccd1bd2a89136dd89ba86b1f37050e8356a616ad530b6a039d9"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/CONTINUE.md",
+      "bytes": 5537,
+      "sha256": "3e5cb73c0294940763a8a21fe6abdc5b28c1be18d59d4821c384c2701a5fe0b9"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/PROTOCOL.md",
+      "bytes": 2719,
+      "sha256": "72eb9f071e727ae030141cde27ccd90d54660ac3779a06bcb83d6fe6c4a3409f"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/REPORT.md",
+      "bytes": 9905,
+      "sha256": "fddef262938b2511aafae4a3daf38d3470a9f30995f63544c149c5450dc1eba1"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/ROOT_DOCS_SHA256.json",
+      "bytes": 1573,
+      "sha256": "edb1c381ba60f85db14bdb3b7808ef95d126472b6945d6399b4334bc7adbc7de"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/SOURCE_PROTOCOL.md",
+      "bytes": 1355,
+      "sha256": "687c573afb424201da9096f361393e85735e87943fcab2cc8cc5176067b28e2a"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/body275.txt",
+      "bytes": 276,
+      "sha256": "2aca23539d08cb0c620b1efcf776599f8ab4905afb6cfed41be12a39af35c134"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/bridge_probe.py",
+      "bytes": 11080,
+      "sha256": "051fd8fd509adf92d2224b7f1c757dbe8731e6dffead3554378773052ee97e22"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/bridge_report.json",
+      "bytes": 66631,
+      "sha256": "e46e967e1c46e6a64d70177d5fcd0e78db0e15a2a5ca42d998c0e1bf5acf25d6"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/endpoint_probe.py",
+      "bytes": 9680,
+      "sha256": "977e4dc6e704d2cfb68ed5a8c251b4f2a9997a121702c8c71bef81d13eee2e36"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/endpoint_report.json",
+      "bytes": 108258,
+      "sha256": "e8ce84e4f865b31a5e91145039db71389d0dc9f8e61994f902edfdbec68ccea0"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/even285.txt",
+      "bytes": 286,
+      "sha256": "b38764506449d7106f87a89393755081842524f92a74eeffc021e37a83441f0f"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/fixture_provenance.json",
+      "bytes": 872,
+      "sha256": "d7c2115cb2dddf02b02e0b73d3ddf5846c287f2dfaf5adbeb9388215659a1ce3"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/forward-alphabetical.bin",
+      "bytes": 160,
+      "sha256": "7fba0fd9099bd0342a67042890dc61d7fd7af14f414104f0f9d51a569952ce78"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/forward-square.bin",
+      "bytes": 160,
+      "sha256": "602070655043921fc8ab129f622506e7199c253397e49f0f8624d40f85b4fb6d"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/prime472.txt",
+      "bytes": 473,
+      "sha256": "0f9025c4eaa75c90f5500d4372700dff7367f4364ac0e3dcdb48b0a5bd8e523f"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/reverse-alphabetical.bin",
+      "bytes": 160,
+      "sha256": "c21abe53e0082628e8f37933494c179c9d4f7c206254da92a93f1c0a2ed54bc1"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/reverse-square.bin",
+      "bytes": 160,
+      "sha256": "3f0924324fceb3adccadaf45c18f09f0536f74fdb2d8319b1301d665f6b3b30f"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/source472.txt",
+      "bytes": 473,
+      "sha256": "db3aadbf1348bdfed896f68634310c16572f70df17026f96fdec1b177548fb95"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/source_probe.py",
+      "bytes": 4567,
+      "sha256": "03e2ac6ab6fa9fceb013793ad0f816ff555e9d01b3021563bba572cccc11a3fb"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/source_report.json",
+      "bytes": 26771,
+      "sha256": "7a8de44bd4dadb8b321b7d94cc13c3a5da07492f718e1bd06043fd30be1e6de4"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/verification.json",
+      "bytes": 4614,
+      "sha256": "695104f7264974c27b0bfb021539c7e64a13c8b7d5b7430807aed33140553ada"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/verify_snapshot.py",
+      "bytes": 7897,
+      "sha256": "77fd8430d25d7046e7a1646a7356f0ef7a16c12d73ef076850e6af588c032c19"
+    }
+  ]
+}

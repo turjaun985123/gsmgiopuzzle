@@ -432,3 +432,120 @@ These observations came from read-only web retrieval and are not yet represented
 - Method: triangular row/column sums as direct 0- or 1-based, cumulative or non-cumulative modulo indices into raw `TAIL570`, full Bifid output, and `even256`; direct/reversed/SHA-256 forms were checked.
 - Result: 1,728 candidates, 0 lock hits, 0 third-door hits. Report: `experiments/next_stage/lead_triangle_tail_selector_probe_report.json`; runner: `experiments/next_stage/lead_triangle_tail_selector_probe.py`.
 - Status: the natural triangular selector rescue is `FALSIFIED`; the author-specific cross-stream operation remains `OPEN`.
+
+### CLM-038 — Canonical prime-balance pointer
+
+- Source: ART-001 canonical image and independently decrypted ART-003 stages.
+- Experiment: `experiments/069-prime-balance-2026-10-13/report.json`.
+- Confirmed: spiral colour order, first-24-prime sums B484/Y479, two blue-only
+  zero subsets `{5}`/`{2,3}`, and Architect offset 479 beginning `PRIVATEKEY`.
+- Interpretation: promising fitted pointer, intended yin-yang status unconfirmed.
+  Twenty-nine literal readings yield no exact match. Secondary lead priority
+  belongs to the preserved AppleLamps research; this run independently verifies it.
+
+### CLM-039 — Specific Bifid header versus forced half-alphabet
+
+- Source: ART-004 primary LEAD91/TAIL570 bytes.
+- Experiment: `experiments/069-prime-balance-2026-10-13/bifid_audit.json`.
+- Confirmed: inverse roundtrip, independent decoder agreement, eight of 362,880
+  key orders with the header; two also retain 256 even symbols after I/O deletion.
+- Correction: odd B/C/D/E restriction is algebraically forced by the square,
+  rather than independent evidence of prime numbers or yin-yang.
+- Bounded direct coordinate-key/BIP32 readings: 32 materials, zero exact hits.
+
+### CLM-040 — Byte-preserving verifier and finite coverage expansion
+
+- Experiment: `verifier_controls.json` and `report.json` in the same directory.
+- Confirmed: 15 independent controls; all 201 initially missing candidate-bearing
+  records reconstructed against saved hashes; 4,240 unique replay materials.
+- Result: both target addresses/serializations and both locks checked; no exact
+  match. Whole-stream bit reversal is distinct from legacy per-byte reversal.
+- Scope: five historical reports with candidate-bearing records, not every
+  historical family or possible plaintext interpretation.
+
+### CLM-041 — Literal-decoding boundary
+
+- Source: ART-004, independently decoded directly from HTML bytes.
+- Confirmed: four decoded fields plus two visible instruction strings. The
+  public seven-password inputs include reference resolution and field reuse.
+- Correction: seven independent literal decodes are not established; the final
+  instruction interpretation and prize key remain open.
+
+### CLM-042 — SHAKMODEST extends the confirmed Bifid endpoint
+
+- Source: primary ART-004 LEAD91/TAIL570 and authenticated Phase 3.2 VIC digits.
+- Experiment: `070-binary-partitions-2026-10-13/header_audit.json`.
+- Confirmed: Bifid even285 reversed ends SHAKMODEST; exactly one of all 9! fixed
+  square orders produces both BTCSEED and this suffix, the LEAD-derived key.
+  Independently reproduced older YOUWON subtraction and all five checkpoints.
+- Fitted: interpreting SHA as a command, K as BE/key, and a terminal phrase.
+  Neither conditional statistics nor readable fragments prove a prize key.
+
+### CLM-043 — Complete finite static-bit census
+
+- Experiment: `partitions_forward.jsonl`, `partitions_reverse.jsonl`,
+  `partition_controls.json`, `partition_validation.json` under 070.
+- Confirmed: every static map of the 23 retained even symbols to bits, two
+  directions, both serializations, both prizes and the open door; no exact hit.
+- Controls: eight planted witnesses, 159 direct point checks per full run,
+  independent raw-scalar-range counts. No full hash/AES census is claimed.
+
+### CLM-044 — New header instructions have finite negative continuations
+
+- Experiment: 070 `header_audit.json`, `seed_report.json`,
+  `header_password_report.json`, and REPORT.md.
+- Confirmed syntax: shabef = SHA256, so trailing text reads SHA256 ans too.
+- Negative: 18 named literals, 3,000 wallet keys, 858 assembly materials;
+  no exact hit or structured assembly plaintext. Controls pass.
+- Scope: frozen nodes, empty BIP39 passphrase and named concat/XOR recipes;
+  missing instruction semantics are not supplied by these negative results.
+
+
+### CLM-045 — The 91/472/479 Bifid–Architect boundary correspondence
+
+- Source: primary ART-004, authenticated Architect/VIC plaintext and canonical
+  ART-001 pixels; experiment071 `bridge_report.json` / `source_report.json`.
+- Confirmed: BTCSEED7, block91 including sole Z, suffix472, joined479;
+  Architect TAKETHEPRIVATEKEY at472 and PRIVATEKEY at479; yellow-prime sum479.
+- Confirmed inverse: suffix472 re-encodes to original TAIL[49:285]+TAIL[334:570].
+  Joined479 re-encoding produces 148 symbols outside original A..I.
+- Dependency: source H/H and Z are identical evidence; four header keys share
+  this boundary. Conditional shuffle numbers are post-hoc diagnostics only.
+- Interpretation: deletion and prime placement/reinsertion remain unconfirmed.
+
+### CLM-046 — Finite endpoint and bridge continuations
+
+- Experiment071:96 direct AES readings of four 275-digit base25 encodings,
+  70 aligned arithmetic/XOR materials,15 source/prime-mask materials; no exact
+  match or structured decryption. All 91 materials are globally distinct.
+- Weak premise:160-byte base25 size occurs for 97.003% of uniform275-digit words.
+- Controls: NIST fixtures, four framing plants, independent AES comparisons,
+  independent address gates, inverse arithmetic/source/packing, canonical pixels,
+  1,024 header assignments and35 toy counts. Historical069/070 unchanged.
+- Scope: fixed keys/framings/pairings only. No arbitrary cipher, mask, path or
+  key-space exhaustion beyond the separately completed070 static-bit census.
+
+
+### CLM-047 — Residual order after marker removal under legal conditional null
+
+- Source: primary ART-004; experiment072 `order_report.json`.
+- Confirmed: historical even256 row χ²≈415 reproduced; fixed prefix cuts leave
+  247/211 letters, retaining original groups. Six object/null scenarios use
+  100,000 trials each and twelve statistics, with all results/SE saved.
+- Conditional model preserves B/C/D/E sequence, per-class letter bags and legal
+  Bifid support. After Z, row p≈0.000650 (64 exceedances), local 12×p≈0.00780.
+- Limits: exploratory representation and nested controls; no global significance
+  or decoded mechanism. Diagnostic removals do not authorize a key-extraction cut.
+
+### CLM-048 — Selector-dependent prime bit readings are finite negatives
+
+- Experiment072 `selector_report.json`, `static_scope_audit.json`.
+- Method: all 24 assignments of primes 2/3/5/7, eight byte maps, three bit-index
+  conventions, both polarities/directions, packed/hex/bit-text renderings.
+- Confirmed scope: 6,912 labels, 5,328 materials; no overlap with the three named
+  prior material reports. All 1,776 packed streams fail the static-map condition
+  in either orientation and are outside the 070 raw-scalar census.
+- Result: no exact hit or structured plaintext on both prize serializations,
+  the open door and all three primary envelopes; 391 padding-only records.
+- Controls: dynamic same-letter plant, independent address implementation,
+  shifted bits versus explicit binary-string indexing and byte identities.

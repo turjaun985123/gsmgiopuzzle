@@ -1,0 +1,97 @@
+{
+  "retrieved_utc": "2026-10-13T18:36:19.847842+00:00",
+  "repository_commit": "449bb4ed4b2ee9769527eddad7d99e450dfacf63",
+  "records": [
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/README.md",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/README.md",
+      "sha256": "49e94f73893ecc1a5168e1573adff6764deca42ec726ef1285cf863233489bf5",
+      "bytes": 5259,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/CREATOR_SOURCED.md",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/CREATOR_SOURCED.md",
+      "sha256": "e0d01b003894850afcc1a49f9de6a738a3e3cb3a251af7c7d514ffe46d124d01",
+      "bytes": 47124,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/docs/REFOCUS_2026_08_06.md",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/docs/REFOCUS_2026_08_06.md",
+      "sha256": "289ebe2bc59cbb46bce88e4e2a150266f385cc5df279894ec6367fcd7452be75",
+      "bytes": 9730,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/docs/ATTEMPT_LOG.md",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/docs/ATTEMPT_LOG.md",
+      "sha256": "702523d598d6517fdd19ffe3cdbf459c63d291f89c9a2a72423dd1fe8135e700",
+      "bytes": 108163,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/solver/second_door_yellowblueprimes_audit.py",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/second_door_yellowblueprimes_audit.py",
+      "sha256": "9c79705eec32b2b5e854eb8501f250f20b018ef788450d0fa647d573f0af5a5f",
+      "bytes": 30049,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/solver/yinyang_479_continuation_audit.py",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/yinyang_479_continuation_audit.py",
+      "sha256": "e796bfdac19f45141ed37ce79936b31b155470cc16ed6d6770a23516ecc88429",
+      "bytes": 25837,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/yinyang_479_continuation_audit.json",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/yinyang_479_continuation_audit.json",
+      "sha256": "eabf93322930495af84a1691b248046885e94fc9cae2fcf0735b74f4b5307e9e",
+      "bytes": 10298,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/architect_lastwords_yinyang_audit.json",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/architect_lastwords_yinyang_audit.json",
+      "sha256": "70f77bc1b191a2fce72e4f2b94640d7d72d4c6b84996ba4b2eac3f1a9c916e0a",
+      "bytes": 1680,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/architect_yinyang_cosmic_exact_test.json",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/architect_yinyang_cosmic_exact_test.json",
+      "sha256": "68a84de3d5fbbca834518219037e97e3cd7346050103641faeec39384de20351",
+      "bytes": 240,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/solver/yinyang_479_index_selector_audit.py",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/yinyang_479_index_selector_audit.py",
+      "sha256": "e523b0a8b72eee6f2e1ba12b593e932d5a2d11f1a5f338a95962adba9ac9df69",
+      "bytes": 11683,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/solver/yinyang_composition_extended_audit.py",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/yinyang_composition_extended_audit.py",
+      "sha256": "69ad03c6177f1ecceb745012e69e2f2246e16984243c92e69ba4aa6ed43befc8",
+      "bytes": 9570,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/solver/yinyang_prime_dual_audit.py",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/yinyang_prime_dual_audit.py",
+      "sha256": "9d2a0d9d8462abe52f79ee9a5058348a991421839803849f62d9ed6f47103dea",
+      "bytes": 7862,
+      "classification": "secondary research capture; not puzzle ground truth"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/sources/gsmgio-5btc-puzzle-master/solver/phase32_classical.py",
+      "source_url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/phase32_classical.py",
+      "sha256": "0a5e159cdd80c91cbae2f11b257322d4c5c41a4504cb58dcd1d9ffc10625c869",
+      "bytes": 6824,
+      "classification": "secondary research capture; not puzzle ground truth"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 4445,
+    "sha256": "6b1a223b828971d6c5856b0601dd6855149785465d2cb64a5e927a225f3d4b64"
+  },
+  {
+    "path": "FULL_SUMMARY.md",
+    "bytes": 36595,
+    "sha256": "42bdef84656ecccfb85578e802a436f2f125de1464f1c68b5278711f72790156"
+  },
+  {
+    "path": "FINAL_SOLUTION.md",
+    "bytes": 9854,
+    "sha256": "abc14a2683d6e9d73e2335e780a5938cb86fdb8bb613cdb29ad7a7fe2569c5d5"
+  },
+  {
+    "path": "discoveries.md",
+    "bytes": 124422,
+    "sha256": "dfb24b5e13d706e879cba1a6e5c1ac47407e1d462d5a2e24c71b1a5830f3a0bc"
+  },
+  {
+    "path": "dead_ends.md",
+    "bytes": 42092,
+    "sha256": "d224e4019ecf5555ad7bfe52074c6b04e0731fe79996ccc043fb688fe2f3c853"
+  },
+  {
+    "path": "evidence.md",
+    "bytes": 50944,
+    "sha256": "ea07992a3c84e8bd94b394c6991f79d6ba634e120cf443efb1f4a83c3d6e9b51"
+  },
+  {
+    "path": "timeline.md",
+    "bytes": 25429,
+    "sha256": "2ec3f3ac771f89480d9b0ff4f46f6d022b320cc0d477d7848c69c8e7dd7499a5"
+  },
+  {
+    "path": "route_tree.md",
+    "bytes": 23115,
+    "sha256": "f6507c618fe579cf3031b04e34cedfa09490e773145dd6ff8bcbc4ba1a4c6d3f"
+  },
+  {
+    "path": "hypothesis_tree.md",
+    "bytes": 24617,
+    "sha256": "e03856fc6e2b5a435d3f6e46a43d9439a8a5ca8803648c861e5e9dc0b8c2d77e"
+  },
+  {
+    "path": "experiments/README.md",
+    "bytes": 854,
+    "sha256": "314d1dfc3520703558e1da0133ff5edc3742e8f525490e4a295ef3022f8d8f37"
+  }
+]

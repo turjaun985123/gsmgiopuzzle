@@ -4,6 +4,30 @@
 
 **The puzzle is NOT SOLVED.** The public “Cosmic Duality → Half/Better Half” chain is reproducible as a byte transformation, but it is not proof of the intended final gate: the output is high entropy, its advertised hash is self-referential, and its derived addresses do not control either funded target.
 
+Latest continuation (2026-10-14, experiment 072): Bifid order structure persists
+after marker-prefix removal and under selector-preserving shuffles. The final
+row diagnostic has local p≈0.00065; it is structural evidence, not a solved
+stage. A bounded prime-indexed bit-selector family produces 5,328 distinct
+materials and no prize match. See the
+[current report](experiments/072-prime-bit-selector-2026-10-14/REPORT.md) and
+[continuation tree](experiments/072-prime-bit-selector-2026-10-14/CONTINUE.md).
+
+Previous continuation (2026-10-14, experiment 071): the Bifid split
+`BTCSEED7 | block91 ending Z | suffix472` links computed lengths to the
+canonical yellow-prime sum 479 and Architect offsets 472/479. The suffix has
+an exact source-code inverse; interpreting the cut remains open. All bounded
+base25/AES, cross-stage and source/prime continuations miss the prize gates.
+See [the current report](experiments/071-endpoint-instructions-2026-10-14/REPORT.md)
+and [route tree](experiments/071-endpoint-instructions-2026-10-14/CONTINUE.md).
+
+Previous continuation (2026-10-13, experiment 070): exact Bifid text now exposes
+`SHAKMODEST` at the end of its reversed even rail. Together with `BTCSEED` it
+uniquely selects the LEAD-derived square in the full fixed-method census.
+This is a promising instruction candidate, not a prize key. The exhaustive
+static-bit family and bounded literal/wallet/password readings all miss.
+See [the saved report](experiments/070-binary-partitions-2026-10-13/REPORT.md)
+and [previous route tree](experiments/070-binary-partitions-2026-10-13/CONTINUE.md).
+
 The main prize address `1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe` still holds approximately 1.256 BTC, and the halving address `17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa` holds approximately 3.7505 BTC fully unspent at the recorded observation. Issue #106 identifies the two final-page digit streams and the “yellow blue primes matrixsumlist lastwordsbeforearchichoice yinyang” message as the strongest remaining public lead. The issue #108 small-blob correction is not reproducible from the captured bytes.
 
 ## Puzzle Artifacts
@@ -109,6 +133,22 @@ All cryptographic steps were independently reimplemented (not copied) from the d
 - Complete puzzle solution: **NOT SOLVED.**
 
 ## Scripts
+
+### Dated correction — 2026-10-13
+
+Discoveries #69–#72 and `experiments/069-prime-balance-2026-10-13/REPORT.md`
+supersede earlier wording about seven independently verified SalPhaseIon tokens:
+there are four direct decodes plus visible instructions whose references require
+interpretation. Byte-exact Cosmic/Chain-4 reproduction establishes a computation,
+not the creator's intended stage. Both published final-key claims still fail the
+prize-address gate.
+
+The strongest newly verified pointer is the canonical prime balance B484/Y479
+landing on Architect `PRIVATEKEY` at zero-based offset 479. Its interpretation
+remains fitted, with two blue-only zero subsets. Independent verifier controls
+pass; the 4,240-material replay and specified direct continuations give no exact
+match. The puzzle remains **NOT SOLVED**. See the experiment's `CONTINUE.md` for
+the current route tree.
 
 `intake_web.py`, `intake_github.py`, `hash_artifacts.py`, `build_inventory.py`, `transcribe_salphaseion.py`, `reproduce_public_claims.py`, `analyze_salphaseion.py`, `crypto_vectors.py`, `derive_address.py`, `bitcoin_verify.py`, `verify_repository.py`.
 

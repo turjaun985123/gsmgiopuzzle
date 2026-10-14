@@ -6,6 +6,36 @@ This repository is an evidence-first investigation of the GSMG.IO Bitcoin puzzle
 
 **The puzzle is NOT SOLVED.** No private key or prize mechanism has been independently established.
 
+Latest continuation, experiment 072 (2026-10-14): the order signal persists
+after removing the SHA header or the entire prefix through Z, including under
+shuffles that preserve the aligned B/C/D/E classes and legal Bifid support.
+The final conditional row diagnostic is p≈0.00065; this is local structural
+evidence, not a decoding or prize claim. A new prime-indexed bit-selector family
+adds 5,328 distinct materials, all negative. See the
+[current report](experiments/072-prime-bit-selector-2026-10-14/REPORT.md) and
+[continuation tree](experiments/072-prime-bit-selector-2026-10-14/CONTINUE.md).
+
+Previous continuation, experiment 071 (2026-10-14): the Bifid text splits as `BTCSEED` (7), a
+91-letter block ending in its sole `Z`, and a 472-letter suffix. Header plus
+suffix has 479 letters, matching the canonical yellow-prime sum and Architect
+`PRIVATEKEY` offset; Architect offset 472 begins `TAKETHEPRIVATEKEY`.
+These computations are confirmed; the proposed removal/prime operation is open.
+The suffix also maps exactly back to two source spans. Ninety-six base25/AES
+readings, 70 aligned bridge materials and 15 source/prime readings give no prize
+match. See the [previous report](experiments/071-endpoint-instructions-2026-10-14/REPORT.md)
+and [previous continuation](experiments/071-endpoint-instructions-2026-10-14/CONTINUE.md).
+
+Previous continuation, 2026-10-13: the reversed Bifid even channel ends in
+`SHAKMODEST`. Together with `BTCSEED`, this uniquely identifies the LEAD-derived
+square among all 362,880 fixed-method key orders. The older `YOUWON` cross-stage
+link is independently reproduced. The prime-weighted 479 Architect pointer
+remains promising. All static even256 letter-to-bit maps in two directions
+(16,777,216 mapping/order combinations), 3,000 fixed wallet-derived keys, and
+bounded header-password readings miss the exact prize gates. Read the
+[previous report](experiments/070-binary-partitions-2026-10-13/REPORT.md) and
+[previous continuation](experiments/070-binary-partitions-2026-10-13/CONTINUE.md).
+Snapshot 072 supersedes these earlier priority lists. No prize key was found.
+
 The strongest unresolved branch is the byte-for-byte interpretation of the two SalPhaseIon digit streams and their relationship to the final encrypted blobs. The official 2023 hint, when bit-reversed per byte and read in reverse token order, names `yellow blue primes matrixsumlist lastwordsbeforearchichoice yinyang` and says the password is in front of the solver's eyes. Public “Half and Better Half” and 1327-byte Cosmic Duality claims are not accepted as final proof: the derived addresses do not match either funded target, and issue #106's full sweep witnesses are not locally available.
 
 ## Evidence policy

@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "expected": [
+    {
+      "label": "control-0-371-uncompressed",
+      "order": "forward",
+      "step": 371,
+      "mask": 458,
+      "compressed": false,
+      "key_hex": "1574465060201008a000530210a045114132c503002a020e0308030200062218"
+    },
+    {
+      "label": "control-0-371-compressed",
+      "order": "forward",
+      "step": 371,
+      "mask": 458,
+      "compressed": true,
+      "key_hex": "1574465060201008a000530210a045114132c503002a020e0308030200062218"
+    },
+    {
+      "label": "control-0-73139-uncompressed",
+      "order": "forward",
+      "step": 73139,
+      "mask": 103274,
+      "compressed": false,
+      "key_hex": "d4bc86f9f035d089b7ac73c339aee597c33ac7730d0b0aae0769a7020d86216b"
+    },
+    {
+      "label": "control-0-73139-compressed",
+      "order": "forward",
+      "step": 73139,
+      "mask": 103274,
+      "compressed": true,
+      "key_hex": "d4bc86f9f035d089b7ac73c339aee597c33ac7730d0b0aae0769a7020d86216b"
+    },
+    {
+      "label": "control-1-371-uncompressed",
+      "order": "reverse",
+      "step": 371,
+      "mask": 458,
+      "compressed": false,
+      "key_hex": "1844600040c010c070405400c0a34c8288a2050840ca0005100804060a622ea8"
+    },
+    {
+      "label": "control-1-371-compressed",
+      "order": "reverse",
+      "step": 371,
+      "mask": 458,
+      "compressed": true,
+      "key_hex": "1844600040c010c070405400c0a34c8288a2050840ca0005100804060a622ea8"
+    },
+    {
+      "label": "control-1-73139-uncompressed",
+      "order": "reverse",
+      "step": 73139,
+      "mask": 103274,
+      "compressed": false,
+      "key_hex": "d68461b040e596e07550d0b0cee35cc3e9a7759cc3ce35ed910bac0f9f613d2b"
+    },
+    {
+      "label": "control-1-73139-compressed",
+      "order": "reverse",
+      "step": 73139,
+      "mask": 103274,
+      "compressed": true,
+      "key_hex": "d68461b040e596e07550d0b0cee35cc3e9a7759cc3ce35ed910bac0f9f613d2b"
+    }
+  ],
+  "runs": [
+    {
+      "order": "forward",
+      "records": [
+        {
+          "type": "hit",
+          "label": "control-0-371-uncompressed",
+          "order": "forward",
+          "step": 371,
+          "mask": 458,
+          "compressed": false,
+          "key_hex": "1574465060201008a000530210a045114132c503002a020e0308030200062218"
+        },
+        {
+          "type": "hit",
+          "label": "control-0-371-compressed",
+          "order": "forward",
+          "step": 371,
+          "mask": 458,
+          "compressed": true,
+          "key_hex": "1574465060201008a000530210a045114132c503002a020e0308030200062218"
+        },
+        {
+          "type": "hit",
+          "label": "control-0-73139-uncompressed",
+          "order": "forward",
+          "step": 73139,
+          "mask": 103274,
+          "compressed": false,
+          "key_hex": "d4bc86f9f035d089b7ac73c339aee597c33ac7730d0b0aae0769a7020d86216b"
+        },
+        {
+          "type": "hit",
+          "label": "control-0-73139-compressed",
+          "order": "forward",
+          "step": 73139,
+          "mask": 103274,
+          "compressed": true,
+          "key_hex": "d4bc86f9f035d089b7ac73c339aee597c33ac7730d0b0aae0769a7020d86216b"
+        },
+        {
+          "type": "summary",
+          "order": "forward",
+          "alphabet": "ABCDEFGHKLMNPQRSTUVWXYZ",
+          "mappings_visited": 100000,
+          "valid_scalars": 99999,
+          "invalid_scalars": 1,
+          "serializations_per_scalar": 2,
+          "direct_multiplication_checks": 33,
+          "hits": 4,
+          "seconds": 1.421546
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "order": "reverse",
+      "records": [
+        {
+          "type": "hit",
+          "label": "control-1-371-uncompressed",
+          "order": "reverse",
+          "step": 371,
+          "mask": 458,
+          "compressed": false,
+          "key_hex": "1844600040c010c070405400c0a34c8288a2050840ca0005100804060a622ea8"
+        },
+        {
+          "type": "hit",
+          "label": "control-1-371-compressed",
+          "order": "reverse",
+          "step": 371,
+          "mask": 458,
+          "compressed": true,
+          "key_hex": "1844600040c010c070405400c0a34c8288a2050840ca0005100804060a622ea8"
+        },
+        {
+          "type": "hit",
+          "label": "control-1-73139-uncompressed",
+          "order": "reverse",
+          "step": 73139,
+          "mask": 103274,
+          "compressed": false,
+          "key_hex": "d68461b040e596e07550d0b0cee35cc3e9a7759cc3ce35ed910bac0f9f613d2b"
+        },
+        {
+          "type": "hit",
+          "label": "control-1-73139-compressed",
+          "order": "reverse",
+          "step": 73139,
+          "mask": 103274,
+          "compressed": true,
+          "key_hex": "d68461b040e596e07550d0b0cee35cc3e9a7759cc3ce35ed910bac0f9f613d2b"
+        },
+        {
+          "type": "summary",
+          "order": "reverse",
+          "alphabet": "ABCDEFGHKLMNPQRSTUVWXYZ",
+          "mappings_visited": 100000,
+          "valid_scalars": 99999,
+          "invalid_scalars": 1,
+          "serializations_per_scalar": 2,
+          "direct_multiplication_checks": 33,
+          "hits": 4,
+          "seconds": 1.434865
+        }
+      ],
+      "stderr": ""
+    }
+  ],
+  "independent_libraries": "system libsecp256k1 C scan versus Python coincurve bundled secp256k1"
+}

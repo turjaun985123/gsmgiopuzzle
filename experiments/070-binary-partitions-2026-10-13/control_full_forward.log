@@ -1,0 +1,6 @@
+forward: 1048576 / 8388608 partitions, 14.12 seconds
+forward: 2097152 / 8388608 partitions, 28.18 seconds
+forward: 3145728 / 8388608 partitions, 42.22 seconds
+forward: 4194304 / 8388608 partitions, 56.26 seconds
+forward: 5242880 / 8388608 partitions, 74.06 seconds
+forward: 6291456 / 8388608 partitions, 92.02 seconds

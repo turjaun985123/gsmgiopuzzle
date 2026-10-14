@@ -19,6 +19,46 @@ Nested Markdown files under `raw/`, `experiments/`, `.commandcode/`, and other d
 
 **The puzzle is NOT SOLVED.** No private key or prize mechanism has been independently established for either funded target address.
 
+Latest update, experiment 072 (2026-10-14): residual order survives both marker
+cuts and a conditional shuffle preserving selector/letter relationships. After
+the whole prefix through Z, the row diagnostic has 64 exceedances in 100,000
+conditional trials (p≈0.00065). This supports investigating source order; it
+does not identify a plaintext. The 5,328 prime bit-selection materials miss
+both prizes and the open door. All 1,776 packed outputs lie outside the earlier
+static-map census. See discovery #77 and the
+[current report/tree](experiments/072-prime-bit-selector-2026-10-14/REPORT.md).
+
+Previous update, experiment 071 (2026-10-14): the verified Bifid output divides
+into BTCSEED7, a 91-letter block including its sole Z, and suffix472. Keeping
+header and suffix gives 479, matching the canonical yellow-prime sum and the
+Architect PRIVATEKEY offset; Architect[472:] begins TAKETHEPRIVATEKEY. The
+suffix re-encodes to TAIL[49:285] + TAIL[334:570]. These are exact computations;
+their use as a cut/reinsertion instruction remains unconfirmed. The 96 direct
+base25/AES readings, 70 bridge and 15 source materials produce no exact hit or
+structured plaintext. Discovery #76 and the
+[current report/tree](experiments/071-endpoint-instructions-2026-10-14/REPORT.md)
+supersede earlier priority lists. The puzzle remains NOT SOLVED.
+
+Previous update, experiment 070 (2026-10-13): the reversed Bifid even285 rail
+ends `SHAKMODEST`, extending the older `KMODEST` reading. Only the independent
+LEAD-derived square has both this suffix and `BTCSEED`, among the full 9! census.
+The community `LEAD91 − VIC91 -> YOUWON` link is independently reproduced.
+All static even256 symbol-to-bit maps in forward/reverse order are negative
+(16,777,216 combinations), as are 3,000 standard wallet-derived keys and 858
+bounded new-answer password materials. See discoveries #73–#75 and
+[report/continuation](experiments/070-binary-partitions-2026-10-13/REPORT.md).
+These computed strings are confirmed; their onward instruction is open.
+
+Update 2026-10-13: the canonical prime-weighted marker sums B484/Y479 and
+Architect `PRIVATEKEY` at zero-based offset 479 are independently reproduced.
+Two blue-only zero subsets exist, so the intended rule remains unconfirmed.
+The Bifid header census gives eight of 362,880 key orders, while the restricted
+odd alphabet is forced by the method. Fifteen verifier controls pass, and the
+expanded 4,240-material replay gives no exact hit. Four SalPhaseIon literal
+decodes are confirmed; the seven-password assembly resolves references and is
+not seven independent decodes. See discoveries #69–#72 and the
+[current report and route](experiments/069-prime-balance-2026-10-13/REPORT.md).
+
 The investigation is an evidence-first forensic analysis of the GSMG.IO Bitcoin puzzle. It preserves raw captures, records provenance and hashes, reproduces public transformations, tests competing hypotheses, and refuses to treat readable text, valid hashes, valid WIFs, successful padding, or matching lengths as proof of the intended solution.
 
 The strongest remaining lead is the complete interpretation of the two SalPhaseIon digit streams. An official 2023 hint, decoded by reversing bits within each byte and reversing token order, names:

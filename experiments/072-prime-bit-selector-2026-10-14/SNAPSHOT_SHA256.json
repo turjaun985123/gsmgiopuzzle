@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-10-14T00:59:49.577786+00:00",
+  "scope": "Saved072 run with code/protocol/report and current-root bindings; all069\u2013071 snapshot files preserved. Historical root manifests are historical states.",
+  "files": [
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/CONTINUE.md",
+      "bytes": 4530,
+      "sha256": "6c38fe4a8f1a5a2a7e48850a0db109bbde3d33f28e47c60579650ab24c736c26"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/PROTOCOL.md",
+      "bytes": 3247,
+      "sha256": "89dd0253b40d1460dd9fa2488f2ac1d91238cdea376d05a78ca9850dbd8c5926"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/REPORT.md",
+      "bytes": 8621,
+      "sha256": "069be8e974e2bfe0aa14d161989aa2347438781b2b081aac5d1924c150e9d6c5"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/ROOT_DOCS_SHA256.json",
+      "bytes": 1573,
+      "sha256": "d9e1ab163141d5f27cc7502dc68677e94a4bb1727387833004207047229484c2"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/order_audit.py",
+      "bytes": 6854,
+      "sha256": "4ec8830ff9a171165f7143e9c07eb289357e250489ee4cc6ed68fbd514b3120f"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+      "bytes": 17510,
+      "sha256": "d17537930fa83fee4b3b536bbef363411008853a81da7d2e40542fe17cba4e10"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/selector_probe.py",
+      "bytes": 6860,
+      "sha256": "fd96a3bbc8451c9c2e82a8bb00f4b2c31ebb062e7980eb868fc3436c01978555"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/selector_report.json",
+      "bytes": 3513663,
+      "sha256": "62135c759f85fa019f5edd5093423edc43557cf1da77c6e2c636e26e82f65f63"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/static_scope_audit.json",
+      "bytes": 158,
+      "sha256": "0f39f1ea033ea506fba6abcfb7c08f4b97cdf102f2641825da941c1b572669b0"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/verification.json",
+      "bytes": 3772,
+      "sha256": "66bf5fce53d095e91c560ca3098213bc60f4bdc7fb1d73a2b644a2c2281e9999"
+    },
+    {
+      "path": "experiments/072-prime-bit-selector-2026-10-14/verify_snapshot.py",
+      "bytes": 7458,
+      "sha256": "ca08ba3829883b0352783db1e0e5d59dd74630412db1f411f6896630c7b5ce1e"
+    }
+  ]
+}

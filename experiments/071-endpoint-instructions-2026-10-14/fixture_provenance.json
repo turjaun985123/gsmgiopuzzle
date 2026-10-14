@@ -1,0 +1,12 @@
+{
+  "checked_utc_date": "2026-10-14",
+  "type": "Manual transcription of public NIST fixtures; not a downloaded PDF capture",
+  "ecb_source": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/AES_ECB.pdf",
+  "cbc_source": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Standards-and-Guidelines/documents/examples/AES_CBC.pdf",
+  "aes256_key": "603deb1015ca71be2b73aef0857d77811f352c073b6108d72d9810a30914dff4",
+  "plaintext_block1": "6bc1bee22e409f96e93d7e117393172a",
+  "cbc_iv": "000102030405060708090a0b0c0d0e0f",
+  "ecb_ciphertext_block1": "f3eed1bdb5d2a03c064b5a7e3db181f8",
+  "cbc_ciphertext_block1": "f58c4c04d6e5f1ba779eabfb5f7bfbd6",
+  "run_note": "Initial fixture transcription omitted one hex digit and failed before reading candidate inputs; official source corrected it before production tests."
+}

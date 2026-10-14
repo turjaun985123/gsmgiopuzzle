@@ -1,0 +1,4 @@
+{"type":"hit","label":"control-0-371-uncompressed","order":"forward","step":371,"mask":458,"compressed":false,"key_hex":"1574465060201008a000530210a045114132c503002a020e0308030200062218"}
+{"type":"hit","label":"control-0-371-compressed","order":"forward","step":371,"mask":458,"compressed":true,"key_hex":"1574465060201008a000530210a045114132c503002a020e0308030200062218"}
+{"type":"hit","label":"control-0-73139-uncompressed","order":"forward","step":73139,"mask":103274,"compressed":false,"key_hex":"d4bc86f9f035d089b7ac73c339aee597c33ac7730d0b0aae0769a7020d86216b"}
+{"type":"hit","label":"control-0-73139-compressed","order":"forward","step":73139,"mask":103274,"compressed":true,"key_hex":"d4bc86f9f035d089b7ac73c339aee597c33ac7730d0b0aae0769a7020d86216b"}

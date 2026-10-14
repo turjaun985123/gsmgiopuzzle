@@ -1,0 +1,112 @@
+{
+  "created_utc": "2026-10-14T00:59:49.577786+00:00",
+  "status": "PROMISING_RESIDUAL_ORDER; NO_PRIZE_KEY",
+  "historical_snapshots": {
+    "069-prime-balance-2026-10-13": {
+      "status": "PASS",
+      "files": 15
+    },
+    "070-binary-partitions-2026-10-13": {
+      "status": "PASS",
+      "files": 33
+    },
+    "071-endpoint-instructions-2026-10-14": {
+      "status": "PASS",
+      "files": 23
+    }
+  },
+  "input_bindings": [
+    {
+      "path": "raw/web/live/salphaseion/response.bin",
+      "bytes": 4536,
+      "sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/offline_oracle.py",
+      "bytes": 6575,
+      "sha256": "644a0e5aa170836962db5c166121a77f31984597f628988c51d2188665bfaa0b"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/bifid_audit.py",
+      "bytes": 8858,
+      "sha256": "f35051e8b09fa66519a31e656cde252d50a267093d4e7fc767157b68f0698569"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/probe.py",
+      "bytes": 5371,
+      "sha256": "ce3003449d7e4784b09ddb2627418dcfdb24514caad6e9d34567200b08b9a35e"
+    },
+    {
+      "path": "experiments/071-endpoint-instructions-2026-10-14/endpoint_probe.py",
+      "bytes": 9680,
+      "sha256": "977e4dc6e704d2cfb68ed5a8c251b4f2a9997a121702c8c71bef81d13eee2e36"
+    }
+  ],
+  "result_checks": {
+    "fresh_materials": 5328,
+    "primary_envelope_attempt_paths": 95904,
+    "exact_hits": 0,
+    "structured_plaintexts": 0,
+    "padding_records": 391,
+    "order_trials": 600000,
+    "order_comparisons": 12,
+    "after_Z_conditional_rows": {
+      "observed": 350.7997228465978,
+      "exceedances": 64,
+      "p_mc": 0.0006499935000649994,
+      "p_mc_standard_error": 8.059556519249331e-05,
+      "null_mean": 270.76056884243064,
+      "null_sd": 21.170466889218208
+    },
+    "selector_controls": {
+      "dynamic_same_letter_plant": "PASS",
+      "independent_bit_string_indexing": "PASS on every material",
+      "independent_address_controls": [
+        {
+          "kind": "control:uncompressed",
+          "address": "1MsHWS1BnwMc3tLE8G35UXsS58fKipzB7a",
+          "serialization": "uncompressed",
+          "key_hex": "1111111111111111111111111111111111111111111111111111111111111111"
+        },
+        {
+          "kind": "control:compressed",
+          "address": "1Q1pE5vPGEEMqRcVRMbtBK842Y6Pzo6nK9",
+          "serialization": "compressed",
+          "key_hex": "1111111111111111111111111111111111111111111111111111111111111111"
+        }
+      ]
+    },
+    "order_controls": {
+      "known_2x2_statistic": 8.0,
+      "scipy_agreement": "PASS",
+      "planted_shuffle_exceedances": 0,
+      "planted_shuffle_trials": 1000
+    }
+  },
+  "runtime": {
+    "python": "3.13.12 (main, Feb  4 2026, 15:06:39) [GCC 15.2.0]",
+    "platform": "Linux-4.19.191-perf-ga3711314e5c2-aarch64-with-glibc2.43",
+    "packages": {
+      "numpy": "2.4.2",
+      "scipy": "1.18.0",
+      "cryptography": "46.0.4",
+      "coincurve": "21.0.0",
+      "base58": "2.1.1",
+      "bip-utils": "2.12.1",
+      "pytest": "9.0.3"
+    }
+  },
+  "raw_integrity": {
+    "status": "PASS",
+    "command": "python3 -m scripts.verify_repository",
+    "observed_output": "Repository integrity OK"
+  },
+  "puzzle_tests": {
+    "status": "PASS",
+    "command": "python3 -m pytest tests/test_repository.py",
+    "observed_output": "2 passed in 0.57s"
+  },
+  "test_run_origin": "Both commands executed in this continuation before freezing",
+  "full_suite": "Not rerun; prior unrelated codex_accounts collection error left unchanged",
+  "limits": "Conditional order is model-specific and post-exploration. Bit selection is a finite hypothesis; no plaintext/key found. All candidates offline."
+}

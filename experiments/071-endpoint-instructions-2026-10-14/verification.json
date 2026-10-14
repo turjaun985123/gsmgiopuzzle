@@ -1,0 +1,137 @@
+{
+  "created_utc": "2026-10-14T00:36:06.355570+00:00",
+  "status": "PROMISING_BOUNDARY_LINK; NO_PRIZE_KEY",
+  "input_bindings": [
+    {
+      "path": "raw/web/live/salphaseion/response.bin",
+      "bytes": 4536,
+      "sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+    },
+    {
+      "path": "raw/github/puzzlehunt-gsmgio-5btc-puzzle/working/puzzle.png",
+      "bytes": 29931,
+      "sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/architect.bin",
+      "bytes": 1539,
+      "sha256": "56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/phase32.bin",
+      "bytes": 2422,
+      "sha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/offline_oracle.py",
+      "bytes": 6575,
+      "sha256": "644a0e5aa170836962db5c166121a77f31984597f628988c51d2188665bfaa0b"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/probe.py",
+      "bytes": 5371,
+      "sha256": "ce3003449d7e4784b09ddb2627418dcfdb24514caad6e9d34567200b08b9a35e"
+    },
+    {
+      "path": "experiments/070-binary-partitions-2026-10-13/header_audit.py",
+      "bytes": 10097,
+      "sha256": "9b20931ca2b654f432e7c69898f0691b78250defc93fa2a1d53de75c98c676ad"
+    }
+  ],
+  "historical_snapshots": {
+    "069-prime-balance-2026-10-13": {
+      "status": "PASS",
+      "files": 15
+    },
+    "070-binary-partitions-2026-10-13": {
+      "status": "PASS",
+      "files": 33
+    }
+  },
+  "result_checks": {
+    "direct_aes_decryptions": 96,
+    "primary_materials": 91,
+    "primary_envelope_decryptions": 1638,
+    "aligned_raw_blocks": 20,
+    "exact_hits": 0,
+    "structured_plaintexts": 0,
+    "padding_records": {
+      "direct_aes": 3,
+      "endpoint_envelopes": 0,
+      "bridge": 6,
+      "source": 1
+    },
+    "canonical_image_sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "boundaries": {
+      "seed": "BTCSEED",
+      "seed_length": 7,
+      "Z_index": 97,
+      "block_through_Z": "DEOEMCKEADHBSCHDKBDCSDKDVBXCPCOCHCRDICIBQEEBDDBCNDSBDCPDGCPDNCNCSESCGDDCLENBMCUDUCQCACDELDZ",
+      "block_length": 91,
+      "suffix_length": 472,
+      "rejoined_length": 479,
+      "architect_472": "TAKETHEPRIVATEKEYYOUVEEARNEDITBUTPLEASE",
+      "architect_479": "PRIVATEKEYYOUVEEARNEDITBUTPLEASE"
+    },
+    "controls": {
+      "endpoint": {
+        "nist_aes256_ecb": "PASS",
+        "nist_aes256_cbc": "PASS",
+        "independent_library": "PASS on every decrypt",
+        "strict_padding": "PASS",
+        "planted_framings": [
+          "ecb",
+          "cbc-zero",
+          "cbc-first-iv",
+          "cbc-last-iv"
+        ],
+        "independent_address_gates": {
+          "compressed": "1tFCehcWszzZhcbMUTgW2Zjx4dPR9Htin",
+          "uncompressed": "1Jvt7eJbL3VgpQ85VjEcaE5G2bNG8VbQPK"
+        }
+      },
+      "bridge": {
+        "VIC_inverse": "PASS",
+        "YOUWON_primary": "PASS",
+        "planted_decode_and_marker": "PASS",
+        "all_operation_inverses": "PASS",
+        "header_assignments_proved": 1024,
+        "null_formula_exhaustive_toy_cases": 35,
+        "canonical_pixels_and_prime_sums": "PASS"
+      },
+      "source": {
+        "source_inverse": "PASS",
+        "source_roundtrip": "PASS",
+        "independent_integer_packing": "PASS",
+        "reversal_identity": "PASS",
+        "complement_identity": "PASS"
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.13.12 (main, Feb  4 2026, 15:06:39) [GCC 15.2.0]",
+    "platform": "Linux-4.19.191-perf-ga3711314e5c2-aarch64-with-glibc2.43",
+    "packages": {
+      "cryptography": "46.0.4",
+      "pycryptodome": "3.23.0",
+      "coincurve": "21.0.0",
+      "base58": "2.1.1",
+      "bip-utils": "2.12.1",
+      "pytest": "9.0.3"
+    }
+  },
+  "raw_integrity": {
+    "status": "PASS",
+    "command": "python3 -m scripts.verify_repository",
+    "observed_output": "Repository integrity OK",
+    "run_origin": "Executed in this continuation before freezing"
+  },
+  "puzzle_tests": {
+    "status": "PASS",
+    "command": "python3 -m pytest tests/test_repository.py",
+    "observed_output": "2 passed in 1.46s",
+    "run_origin": "Executed in this continuation before freezing"
+  },
+  "full_suite": "Not rerun; prior unrelated codex_accounts collection error is outside this task",
+  "limits": "Cross-stage removal/prime reinsertion are unconfirmed. Fixed finite tests, no prize key. Candidate material stayed offline."
+}

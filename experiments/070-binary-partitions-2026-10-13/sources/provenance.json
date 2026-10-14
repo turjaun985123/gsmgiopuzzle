@@ -1,0 +1,34 @@
+[
+  {
+    "path": "salphaseion_instruction_audit.py",
+    "url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/salphaseion_instruction_audit.py",
+    "sha256": "e84d82d94189828d9a3461683c0e8cb3707958ecba391213e8d227c25cac93df",
+    "bytes": 34361,
+    "captured_utc": "2026-10-13T20:08:53.777835+00:00",
+    "authority": "secondary research, unexecuted"
+  },
+  {
+    "path": "architect_source_prime_reinsertion_audit.py",
+    "url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/architect_source_prime_reinsertion_audit.py",
+    "sha256": "01db81a9cb702d2515679a8daecb95c3b10beaaae0d38cd4413dfc2429f2e200",
+    "bytes": 8022,
+    "captured_utc": "2026-10-13T20:09:03.171541+00:00",
+    "authority": "secondary research, unexecuted"
+  },
+  {
+    "path": "youwon_index21_audit.py",
+    "url": "https://raw.githubusercontent.com/AppleLamps/puzle/449bb4ed4b2ee9769527eddad7d99e450dfacf63/gsmgio-5btc-puzzle-master/solver/youwon_index21_audit.py",
+    "sha256": "7cad894a9e09940879686d9070a8c0c9182c2e93b0e3a01987089fb07da9ebcb",
+    "bytes": 14717,
+    "captured_utc": "2026-10-13T20:09:06.237288+00:00",
+    "authority": "secondary research, unexecuted"
+  },
+  {
+    "path": "experiments/070-binary-partitions-2026-10-13/sources/bip32_vector1.json",
+    "bytes": 1155,
+    "sha256": "544ac14766d01ba970fb06ae7636de50872a6ada247d77240ba86303480d0739",
+    "url": "https://raw.githubusercontent.com/bitcoin/bips/master/bip-0032.mediawiki",
+    "captured_utc": "2026-10-13T21:46:41.391178+00:00",
+    "authority": "primary technical test vector, structured transcription through web tool; HTTP capture failed"
+  }
+]

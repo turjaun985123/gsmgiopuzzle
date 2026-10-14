@@ -1,0 +1,132 @@
+{
+  "created_utc": "2026-10-13T21:46:41.391178+00:00",
+  "status": "PROMISING_STRUCTURAL_DISCOVERY; NO_PRIZE_KEY",
+  "network_policy": "Read-only public research; candidate tests offline; no submissions, broadcasts or messages",
+  "inputs": [
+    {
+      "path": "raw/web/live/salphaseion/response.bin",
+      "bytes": 4536,
+      "sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+    },
+    {
+      "path": "raw/github/puzzlehunt-gsmgio-5btc-puzzle/working/puzzle.png",
+      "bytes": 29931,
+      "sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/phase32.bin",
+      "bytes": 2422,
+      "sha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/bifid_audit.json",
+      "bytes": 15070,
+      "sha256": "b0c80f0b75d3b4208f5e878be0cd2f073787d83895270248d6fbedfe06c77993"
+    },
+    {
+      "path": "experiments/069-prime-balance-2026-10-13/offline_oracle.py",
+      "bytes": 6575,
+      "sha256": "644a0e5aa170836962db5c166121a77f31984597f628988c51d2188665bfaa0b"
+    }
+  ],
+  "runtime": {
+    "python": "3.13.12 (main, Feb  4 2026, 15:06:39) [GCC 15.2.0]",
+    "platform": "Linux-4.19.191-perf-ga3711314e5c2-aarch64-with-glibc2.43",
+    "compiler": "gcc (Debian 15.2.0-17) 15.2.0",
+    "packages": {
+      "coincurve": "21.0.0",
+      "base58": "2.1.1",
+      "cryptography": "46.0.4",
+      "mnemonic": "0.21",
+      "bip-utils": "2.12.1",
+      "pytest": "9.0.3"
+    },
+    "bip39_english_wordlist": {
+      "path": "/usr/local/lib/python3.13/dist-packages/mnemonic/wordlist/english.txt",
+      "bytes": 13116,
+      "sha256": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda"
+    }
+  },
+  "snapshot069_unchanged": {
+    "count": 15,
+    "paths": [
+      "experiments/069-prime-balance-2026-10-13/CONTINUE.md",
+      "experiments/069-prime-balance-2026-10-13/REPORT.md",
+      "experiments/069-prime-balance-2026-10-13/architect.bin",
+      "experiments/069-prime-balance-2026-10-13/bifid_audit.json",
+      "experiments/069-prime-balance-2026-10-13/bifid_audit.py",
+      "experiments/069-prime-balance-2026-10-13/bifid_output.txt",
+      "experiments/069-prime-balance-2026-10-13/investigate.py",
+      "experiments/069-prime-balance-2026-10-13/offline_oracle.py",
+      "experiments/069-prime-balance-2026-10-13/phase2.bin",
+      "experiments/069-prime-balance-2026-10-13/phase3.bin",
+      "experiments/069-prime-balance-2026-10-13/phase32.bin",
+      "experiments/069-prime-balance-2026-10-13/report.json",
+      "experiments/069-prime-balance-2026-10-13/validate_oracle.py",
+      "experiments/069-prime-balance-2026-10-13/verification.json",
+      "experiments/069-prime-balance-2026-10-13/verifier_controls.json"
+    ],
+    "status": "PASS"
+  },
+  "raw_integrity": {
+    "command": "python3 -m scripts.verify_repository",
+    "exit_code": 0,
+    "result": "Repository integrity OK"
+  },
+  "puzzle_tests": {
+    "command": "python3 -m pytest tests/test_repository.py",
+    "exit_code": 0,
+    "result": "2 passed in 0.75s"
+  },
+  "full_suite": {
+    "command": "python3 -m pytest",
+    "exit_code": 2,
+    "status": "UNRELATED_COLLECTION_ERROR",
+    "error": "tests/test_codex_accounts.py imports absent scripts.codex_accounts; left unchanged"
+  },
+  "header_checks": {
+    "five_published_checkpoints": "PASS",
+    "VIC_inverse_encoding": "PASS",
+    "two_header_key_orders": 1,
+    "bifid_key": "DBIFHCEGA"
+  },
+  "partition_checks": {
+    "planted_witnesses": 8,
+    "status": "PASS",
+    "complete_run_point_checkpoints": 318,
+    "independent_range_counts": "PASS",
+    "mapping_order_combinations": 16777216,
+    "serialized_public_key_checks": 33554418,
+    "exact_hits": 0,
+    "partial_control_only_scan": "Aborted, excluded from all coverage counts"
+  },
+  "wallet_checks": {
+    "official_bip32_nodes": 6,
+    "bip39_vector": "PASS",
+    "independent_candidate_key_chain_comparisons": 3000,
+    "exact_hits": 0
+  },
+  "bounded_materials": {
+    "predicate_report": {
+      "unique_materials": 1140,
+      "padding_events": 48,
+      "exact_hits": 0
+    },
+    "coupled_report": {
+      "unique_materials": 11652,
+      "padding_events": 552,
+      "exact_hits": 0
+    },
+    "header_password_report": {
+      "unique_materials": 858,
+      "padding_events": 55,
+      "exact_hits": 0
+    }
+  },
+  "literal_header_materials": {
+    "unique_materials": 18,
+    "padding_events": 1,
+    "exact_hits": 0
+  },
+  "limits": "Header interpretations remain open; full static-map census is raw scalar only; wallet paths and password recipes are frozen finite families."
+}

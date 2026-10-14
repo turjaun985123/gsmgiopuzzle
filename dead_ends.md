@@ -341,3 +341,96 @@ Each claim will receive an experiment record before being marked supported, fals
 - Status: `FALSIFIED` as a new creator message or numeric key hint. The exact
   amounts and lineage remain `CONFIRMED`; the older OP_RETURN witness branch
   remains secondary only.
+
+## Dead End #41 — Literal 479 readings and canonical Bifid binary keys
+
+Date: 2026-10-13. Experiment: `experiments/069-prime-balance-2026-10-13/`.
+
+- Twenty-nine literal Architect-boundary/prime-balance/raw-symbol materials:
+  zero exact target/door hits; two padding events.
+- Thirty-two canonical 256-bit coordinate / 512-bit interleave / complement /
+  XOR / BIP32-master materials: zero exact target/door hits; three padding events.
+- Replay of 4,240 reconstructed historical materials, with saved hashes checked,
+  both prize addresses, both serializations and byte-preserving input: zero exact
+  hits; 216 padding events. Historical family novelty is not claimed.
+
+Status: `NEGATIVE` within these explicit readings. The 479 pointer and specific
+`BTCSEED` header remain promising fitted observations. The full mechanisms,
+other plaintext interpretations, and unspecified BIP32 child paths were not
+exhausted. The new controls distinguish whole-stream from per-byte bit reversal.
+
+## Dead End #42 — Exhaustive static even256 bit maps
+
+Date: 2026-10-13. Experiment `070-binary-partitions-2026-10-13`.
+
+All 2^23 assignments of one bit to each retained even-channel letter, in forward
+and reversed stream order, are negative as raw scalar keys for both prizes and
+the open third door, with both serializations. Eight planted witnesses and 318
+complete-run point checkpoints pass. Complements are covered automatically.
+Smaller prime/parity and aligned prime/coordinate predicates also miss under
+the corrected hash/AES verifier (1,140 and 11,652 materials respectively).
+
+Status: `EXHAUSTED_RAW_STATIC_FAMILY`. This is not an exhaustive hash/AES test
+over 2^23 assignments or a refutation of Bifid. New position permutations,
+dynamic decoding or different operands require an independently specified rule.
+
+## Dead End #43 — Literal SHA/MODEST wallet and named password readings
+
+Date: 2026-10-13. Experiment 070.
+
+The confirmed `SHAKMODEST` extension was followed through literal keys and all
+three primary AES envelopes (18 materials), standard wallet-seed readings
+(24 seeds, 125 fixed nodes each, 3,000 distinct keys), and named new-answer
+concatenation/SHA256-XOR assemblies (858 materials). No exact match; no structured
+assembly plaintext. Standard wallet controls and independent derivation checks
+pass. Both KMODEST and the alternative SHA-key-MODEST parse were included.
+
+Status: `NEGATIVE_IN_SCOPE`. The exact headers, the YOUWON cross-stage link,
+the meaning of K and the intended SHA operand remain promising/open. Arbitrary
+HD paths/passphrases, new assembly rules and a globally complete solution were
+not tested or established.
+
+
+## Dead End #44 — Base25 body275 as AES with SHA/MODEST keys
+
+Date: 2026-10-14. Experiment071 `endpoint_report.json`; declared PROTOCOL.md.
+
+Four positional base25 readings of the even rail with SHAKMODEST removed give
+160 bytes. Six SHA256 keys and four fixed AES framings produce96 decryptions:
+zero exact prize/door matches, zero structured plaintexts. Three padding records
+are noise; the two CBC records share their final block. All inverse, standard
+fixture, planted framing and independent-library controls pass. Six material
+readings on all primary envelopes and20 aligned raw32 blocks also miss.
+
+Status: `NEGATIVE IN SCOPE`. Alignment is weak (97.003% uniform-word baseline).
+No arbitrary alphabets, IVs, salts, modes, keys or byte permutations were tested.
+
+## Dead End #45 — Literal operations on the new cross-stage/source boundary
+
+Date: 2026-10-14. Experiment071 `bridge_report.json`, `source_report.json`.
+
+Seventy fixed aligned block91/LEAD/VIC/difference and suffix/Architect arithmetic
+or XOR materials have no exact hit or declared primary-marker continuation.
+Fifteen recovered-source/BTCSEED/digit/prime-mask forms also miss. All primary
+locks and both prize serializations included. Six plus one padding records are
+noise; controls pass. The source inverse is exact, but inverse-encoding the
+joined479 text does not preserve the original alphabet (148 outside A..I).
+
+Status: `NEGATIVE IN SCOPE`. The promising91/472/479 correspondence survives as
+arithmetic; deletion, prime reinsertion and their placement rule remain open.
+
+
+## Dead End #46 — Four prime positions selected by the odd Bifid rail
+
+Date: 2026-10-14. Experiment072, declared PROTOCOL.md and selector_report.json.
+
+Assign primes 2/3/5/7 to B/C/D/E, then select that bit position from the aligned
+retained even letter's byte value. All 24 assignments, eight natural byte maps,
+three bit conventions, both polarities/directions and three renderings yield
+5,328 distinct materials. Both prizes/serializations, open door and three primary
+envelopes give zero exact hits and zero structured plaintext. All 391 padding
+records are noise. Independent dynamic/indexing/address controls pass.
+
+Status: `NEGATIVE IN FIXED SCOPE`. The 1,776 packed bitstreams fall outside the
+completed static-map family; this is an additional finite dynamic family, not an
+exhaustive census. New bit orders, cipher paths or placements need new evidence.

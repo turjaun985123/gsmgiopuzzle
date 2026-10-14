@@ -1418,3 +1418,225 @@ remains confirmed, but its author-specific operation is still unknown.
 
 Report: `experiments/next_stage/lead_triangle_tail_selector_probe_report.json`;
 runner: `experiments/next_stage/lead_triangle_tail_selector_probe.py`.
+
+## Discovery #69 — Canonical prime sums point to the Architect's PRIVATEKEY
+
+Date: 2026-10-13. Experiment: `experiments/069-prime-balance-2026-10-13/`.
+
+The unfinished fork's experiment now completes. Two classifiers agree on the
+canonical `puzzle.png` grid, and the primary AES / EBCDIC / Beaufort chain
+reproduces. Its colour order `BBBBYBBBYYBBBBYBBYYBYYBY`, weighted by the first
+24 primes, gives blue=484 and yellow=479. Zero-based Architect offset 479 starts
+`PRIVATEKEYYOUVEEARNEDITBUTPLEASE`; offset 472 starts `TAKETHEPRIVATEKEY`.
+
+Status: arithmetic and boundary `CONFIRMED`; intended operation and yin-yang
+milestone `UNCONFIRMED`. This independently verifies the earlier AppleLamps
+observation preserved under `sources/`, rather than claiming priority for it.
+
+Balancing by removing only blue primes has two solutions: `{5}` and `{2,3}`.
+The former leaves 23 active markers; the latter leaves 22. Prime 5 is unique only
+under a single-prime rule. In the exact conditional census of 1,307,504
+nine-yellow placements, 3,040 sum to 479, and 2,523 also leave 5 blue. These
+probabilities do not adjust for historical method selection. Twenty-nine literal
+boundary/material readings yielded no exact prize/door hit. The promising result
+is the specific pointer; it does not yet derive a key.
+
+## Discovery #70 — Bifid header census and forced-alphabet correction
+
+Date: 2026-10-13. Report: experiment `bifid_audit.json`.
+
+An independent Bifid decoder agrees with the local decoder and re-encodes exactly
+to primary TAIL570. Only eight of the 362,880 nine-letter square orders yield
+`BTCSEED` under fixed completion/direction/period. The LEAD-derived `DBIFHCEGA`
+is one. Only it and `ECGAHBDIF` also leave 256 even-position symbols after I/O
+deletion. The exact fixed-key/header/letter-count shuffle probability is
+~4.41e-7, a conditional diagnostic rather than a global significance claim.
+
+The odd-position `{B,C,D,E}` alphabet is algebraically forced for any A..I input
+in this square: odd outputs combine source row coordinates, always 0 or 1. It
+cannot independently corroborate primes or yin-yang. The retained pairs still
+define two canonical 256-bit coordinate streams. Thirty-two specified
+direct/hash/reversal/complement and BIP32-master materials yielded no exact
+prize/door hit. BIP32's official master-key control passes.
+
+Status: structural facts `CONFIRMED`; specific header a promising waypoint;
+bounded binary-key readings `NEGATIVE`; onward operation `OPEN`.
+
+## Discovery #71 — Verifier controls and historical coverage repaired
+
+Date: 2026-10-13. Reports: experiment `verifier_controls.json` and `report.json`.
+
+Fifteen controls pass, including independent OpenSSL/Python AES,
+python-ecdsa/coincurve address checks, six planted-address witnesses, and a
+synthetic AES-to-address positive control for both serializations. The URL
+witness requires reversing the entire 192-bit stream; per-byte reversal does
+not reach it. The legacy helper's `bits-reversed` label names the latter.
+
+Some historical batteries checked only the uncompressed original target after
+AES. A Latin-1→UTF-8 conversion in the old aligned-pair door helper also changes
+binary input. Their negatives retain that finite scope. The new verifier
+preserves bytes and checks both targets and both public-key serializations.
+
+All 201 initially unrecoverable candidate-bearing records in five recent reports
+were reconstructed and checked against saved hashes, including 180 binary
+records. The expanded replay covers 4,240 distinct materials: no exact hits,
+216 padding events. Raw captures and historical reports were preserved.
+Repository integrity and both repository tests pass.
+
+## Discovery #72 — Four literal decodes versus seven resolved inputs
+
+Date: 2026-10-13. Report: experiment `report.json`, `salphaseion_literals`.
+
+Primary-byte decoding confirms four fields: `matrixsumlist`,
+`lastwordsbeforearchichoice`, `thispassword`, and `enter`. Visible instructions
+are exactly `shabefourfirsthintisyourlastcommand` and `shabefanstoo`.
+`secondanswer` is not a literal or one of those decoded fields.
+
+Earlier root wording calling the public seven inputs independently verified
+literal decodes is corrected: the assembly includes resolving references and
+reusing a field. Four decodes are `CONFIRMED`; the final assembly is `OPEN`.
+The exact 23-word/140-character Fresco quote from the secondary walkthrough is
+also absent from the three authenticated stage plaintexts checked here, so its
+spelling is not established as printed primary puzzle data.
+
+The full evidence and continuation tree are in experiment `REPORT.md` and
+`CONTINUE.md`. No private key has been found.
+
+## Discovery #73 — The reversed Bifid rail explicitly ends SHAKMODEST
+
+Date: 2026-10-13. Experiment: `experiments/070-binary-partitions-2026-10-13/`.
+
+Primary-byte Bifid output begins `BTCSEEDDEOEMCKEADHBS`. Its first ten even
+letters are `TSEDOMKAHS`, so the entire reversed even285 channel ends
+`SHAKMODEST`. No I/O deletion is involved. This extends the community's older
+seven-letter `KMODEST` fragment to a literal SHA instruction candidate.
+
+Of the eight BTCSEED-producing keys in snapshot 069's complete 9! census,
+only `DBIFHCEGA` also yields `SHAKMODEST`; that key is independently supplied
+by LEAD first occurrences. Two keys yield the shorter KMODEST, and only the
+LEAD key also leaves 256 even symbols after I/O deletion. The ten-letter
+criterion itself selects it uniquely without using that length filter.
+
+The separate older `LEAD91 − VIC91 (mod26)` finding is independently reproduced:
+`YOUWON` starts at21, and all five published checkpoints match. K's square
+coordinates are `(2,5)`, which spell BE under 1=A. Reading `YOU WON BE MODEST`
+requires selectively expanding K and remains fitted. Prior credit belongs to
+community solvers; the extra SHA prefix was absent from the inspected logs,
+with no global priority claim.
+
+Status: strings, coordinates and conditional key census `CONFIRMED`;
+instruction “SHA KMODEST” / “SHA key MODEST” `PROMISING, UNCONFIRMED`.
+The fixed-bag joint BTCSEED/KMODEST diagnostic is ~1.1298e-12 with overlapping
+constraints counted once, not a globally corrected significance claim.
+
+## Discovery #74 — All static letter-to-bit raw-key maps are now exhausted
+
+Date: 2026-10-13. Experiment 070, `partitions_*.jsonl`, `partition_controls.json`.
+
+The 23-symbol even256 stream admits exactly 2^23 static symbol-to-bit maps.
+All were checked as raw 256-bit scalars in forward and whole-bitstream reversed
+order: 16,777,216 mapping/order combinations, zero exact prize/third-door hits.
+Both public-key serializations were included. Complements are inherently covered.
+
+Eight planted witnesses pass against the independently installed C/Python
+secp256k1 libraries. Each complete run passes 159 direct-multiplication
+checkpoints. Independent scalar-range counting agrees: 2 invalid forward and
+5 invalid reverse, including zero. Valid keys yield 33,554,418 serialized
+public-key checks. This closes the raw static mapping family, not hashing/AES
+of every map, different bit permutations, or arbitrary position-dependent rules.
+
+Smaller justified probes also miss: 1,140 direct prime/parity/order materials
+and 11,652 aligned prime/coordinate bit materials, including byte-preserving
+hash/AES readings. Padding events are recorded separately (48 and 552).
+
+## Discovery #75 — SHA syntax and concrete header continuations tested
+
+Date: 2026-10-13. Experiment 070, `header_audit.json`, `seed_report.json`,
+`header_password_report.json`.
+
+In both primary instruction fields `shabef` mechanically reads SHA256 via
+b=2/e=5/f=6. Thus the final instruction reads `sha256 ans too`; it does not
+literally decode to `secondanswer`. Reference resolution remains open.
+
+The newly concrete headers were pursued: 18 named literal materials through
+all three primary envelopes; 24 SHA256/BIP39-derived wallet seeds ×125 frozen
+nodes (3,000 distinct keys); and 858 new-answer password materials under named
+concatenation/SHA256-XOR recipes. Zero exact hits, and zero structured assembly
+plaintexts. All six official BIP32 vector-1 nodes, a BIP39 vector and all 3,000
+independent-library candidate comparisons pass. The lowercase kmodest digest
+`7782502c6a6ad8b6b33f3d517b0ee217a15fef516e4e4d0f2f921ffa66c33974`
+is a candidate operand, not a prize key.
+
+Status: SHA identifier `CONFIRMED`; bounded continuations `NEGATIVE`;
+remaining operand/instruction `OPEN`. Raw integrity and snapshot069's 15 file
+bindings pass. Both puzzle tests pass; the full test suite has an unrelated
+collection error importing missing `scripts.codex_accounts` from an existing
+account-management test. That task was not modified. Full report and current
+continuation tree are saved under experiment 070. The puzzle is NOT SOLVED.
+
+
+## Discovery #76 — The sole-Z boundary links 91, 472 and the prime 479 pointer
+
+Date: 2026-10-14. Experiment: `experiments/071-endpoint-instructions-2026-10-14/`.
+
+Verified Bifid output divides as `BTCSEED` (7), `decoded[7:98]` (91, including
+its only Z at 97), and `decoded[98:]` (472). Header plus suffix has 479 letters.
+The authenticated Architect begins `TAKETHEPRIVATEKEY` at zero-based472 and
+`PRIVATEKEY` at479. A fresh canonical-pixel audit reproduces B484/Y479.
+The sole Z was already known; the new observation is this joint cross-stage
+length relation and its exact source inverse, not discovery of Z itself.
+
+The suffix re-encodes exactly to `TAIL[49:285] + TAIL[334:570]`, two 236-symbol
+source spans over A..I. Re-encoding the joined479-letter string instead creates
+148 symbols outside A..I. This distinguishes a source-preserving cut from the
+numerical join; neither computation by itself proves intended deletion.
+
+Z is precisely the unique H/H source pair at 48 (source offsets48/333).
+Four of the eight BTCSEED keys share this Z, so it is not independent unique-key
+support. The fixed-bag specified-pair diagnostic is ~0.00050206, or ~0.00056154
+conditional on the ten header pairs. All 1,024 allowed header assignments and
+35 exhaustive toy counting cases pass. Location/word interpretation is post-hoc;
+these are not globally corrected probabilities or solution odds.
+
+Bounded onward tests:96 base25/AES decryptions,70 aligned bridge materials,
+15 source/prime materials, both prizes/serializations and the open door: zero
+exact hits, zero structured decrypted plaintexts. Base25 byte alignment has a
+97.003% random baseline and is not independent evidence. Controls pass, raw and
+snapshot069/070 are unchanged, and both puzzle tests pass. Exact protocols,
+code, data, reports, verification and continuation tree are saved in 071.
+
+Status: boundaries, pixels and inverse `CONFIRMED`; cross-stage cut/reinsertion
+`PROMISING, UNCONFIRMED`; tested continuations `NEGATIVE IN SCOPE`. No prize key.
+
+
+## Discovery #77 — Residual order survives marker and selector controls
+
+Date: 2026-10-14. Experiment: `experiments/072-prime-bit-selector-2026-10-14/`.
+
+Discovery #40's even256 row statistic 415.0 is independently reproduced. The
+new control removes known marker prefixes without resetting original row or
+half indices: the SHA endpoint leaves 247 retained letters; the whole prefix
+through the sole Z leaves 211. Order remains nonhomogeneous under both ordinary
+bag shuffles and shuffles restricted to aligned B/C/D/E classes. The latter
+preserves the selector sequence, exact selector/letter table and legal source
+support, so those constraints and marker words do not explain the residual
+signal within the tested models.
+
+After Z, the row statistic is 350.7997. Exactly 64 of 100,000 conditional
+shuffles reach/exceed it: p=(64+1)/(100000+1)≈0.000650, Monte Carlo SE≈0.000081.
+The illustrative twelve-comparison local Bonferroni value is 0.00780. All six
+row diagnostics pass that local threshold; half diagnostics are weaker.
+These are post-exploration models, not globally corrected significance; cuts
+and nulls are correlated and their probabilities must not be multiplied.
+
+Status: computations/controls `CONFIRMED`; residual order `SUPPORTED WITHIN
+MODELS`; a position-dependent decoder `PROMISING, OPEN`. No plaintext or key.
+The diagnostic cuts are not instructions to discard letters when deriving a key.
+
+The concrete prime-bit selector was also completed: 6,912 labeled paths,
+5,328 distinct materials (1,776 packed streams and two text renderings), zero
+exact prize/door hits or structured plaintext. Every packed stream lies outside
+both orientations of the earlier static-map family. Independent bit/address
+plants and indexing checks pass. This closes that finite hypothesis, not the
+whole dynamic mechanism space. Raw integrity, puzzle tests and all 71 historical
+snapshot file bindings pass. Saved report and tree supersede prior priorities.

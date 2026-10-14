@@ -1,0 +1,498 @@
+{
+  "status": "PROMISING_HEADER_LINK_REPRODUCED; NO_PRIZE_KEY",
+  "primary_sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "phase32_sha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34",
+  "vic_digits": "15165943121972409169171213758951813141543131412428154191312181219433121171617137149110916631213131281491109166131412199114371612126021664313711154112",
+  "vic_table": {
+    "0": "F",
+    "2": "U",
+    "3": "B",
+    "5": "C",
+    "6": "D",
+    "7": "O",
+    "8": "R",
+    "9": "A",
+    "10": "/",
+    "11": "L",
+    "12": "E",
+    "13": "T",
+    "14": "H",
+    "15": "I",
+    "16": "N",
+    "17": "G",
+    "18": "K",
+    "19": "Y",
+    "40": "M",
+    "41": "V",
+    "42": "P",
+    "43": "S",
+    "44": ".",
+    "45": "J",
+    "46": "Q",
+    "47": "Z",
+    "48": "X",
+    "49": "W"
+  },
+  "vic_plaintext": "INCASEYOUMANAGETOCRACKTHISTHEPRIVATEKEYSBELONGTOHALFANDBETTERHALFANDTHEYALSONEEDFUNDSTOLIVE",
+  "lead91": "DBBIBFBHCCBEGBIHABEBEIHBEGGEGEBEBBGEHHEBHHFBABFDHBEFFCDBBFCCCGBFBEEGGECBEDCIBFBFFGIGBEEEABE",
+  "difference": "VOZIJBDTIQBRGVEOMZNBCYOUWONXCPKWGBNAXDGJGDUNNVMPABTAFPAAXMJYLZBUWERDNXYDESKUOBXCAMVDJLQTSGA",
+  "YOUWON_index": 21,
+  "middle49": "YOUWONXCPKWGBNAXDGJGDUNNVMPABTAFPAAXMJYLZBUWERDNX",
+  "suffix_after_YOUWON64": "XCPKWGBNAXDGJGDUNNVMPABTAFPAAXMJYLZBUWERDNXYDESKUOBXCAMVDJLQTSGA",
+  "borrow_rail": "1110101111010101111001111111011110101011001111110010010011111101101011110111101001101111110",
+  "vic_rail": "1100111001010111000001111111110110111111011011101010010011110101001011110110111000101101111",
+  "borrow_runs": [
+    [
+      21,
+      7
+    ],
+    [
+      42,
+      6
+    ],
+    [
+      56,
+      6
+    ],
+    [
+      84,
+      6
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      15,
+      4
+    ],
+    [
+      29,
+      4
+    ],
+    [
+      68,
+      4
+    ],
+    [
+      73,
+      4
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      38,
+      2
+    ],
+    [
+      63,
+      2
+    ],
+    [
+      81,
+      2
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      34,
+      1
+    ],
+    [
+      36,
+      1
+    ],
+    [
+      50,
+      1
+    ],
+    [
+      53,
+      1
+    ],
+    [
+      66,
+      1
+    ],
+    [
+      78,
+      1
+    ]
+  ],
+  "vic_runs": [
+    [
+      21,
+      9
+    ],
+    [
+      34,
+      6
+    ],
+    [
+      56,
+      4
+    ],
+    [
+      68,
+      4
+    ],
+    [
+      87,
+      4
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      44,
+      3
+    ],
+    [
+      76,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      31,
+      2
+    ],
+    [
+      41,
+      2
+    ],
+    [
+      73,
+      2
+    ],
+    [
+      84,
+      2
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      48,
+      1
+    ],
+    [
+      50,
+      1
+    ],
+    [
+      53,
+      1
+    ],
+    [
+      61,
+      1
+    ],
+    [
+      63,
+      1
+    ],
+    [
+      66,
+      1
+    ],
+    [
+      82,
+      1
+    ]
+  ],
+  "published_checkpoints_pass": {
+    "s91": true,
+    "m91": true,
+    "difference": true,
+    "borrow_rail": true,
+    "vic_rail": true
+  },
+  "bifid_prefix14": "BTCSEEDDEOEMCK",
+  "even7": "TSEDOMK",
+  "reversed_even7": "KMODEST",
+  "even10": "TSEDOMKAHS",
+  "reversed_even10": "SHAKMODEST",
+  "BTCSEED_and_SHAKMODEST_keys": 1,
+  "SHAKMODEST_literal_note": "This exact ten-letter suffix of the fully reversed even285 rail extends the community's KMODEST reading. It is also the reversed first ten even letters; no I/O deletion is used.",
+  "K_coordinates_one_based": [
+    2,
+    5
+  ],
+  "coordinate_letters": "BE",
+  "interpretation": "Expanding only K to BE makes BE MODEST. This selected expansion is not a forced algorithm for the remaining ciphertext.",
+  "header_key_records": [
+    {
+      "key": "DBIFGCEHA",
+      "first14": "BTCSEEDDBYBWEH",
+      "reversed_even7": "HWYDEST",
+      "has_KMODEST": false,
+      "reversed_even10": "UIAHWYDEST",
+      "has_SHAKMODEST": false,
+      "even256": false
+    },
+    {
+      "key": "DBIFHCEGA",
+      "first14": "BTCSEEDDEOEMCK",
+      "reversed_even7": "KMODEST",
+      "has_KMODEST": true,
+      "reversed_even10": "SHAKMODEST",
+      "has_SHAKMODEST": true,
+      "even256": true
+    },
+    {
+      "key": "DCGAHBEIF",
+      "first14": "BTCSEEDDDOCMBK",
+      "reversed_even7": "KMODEST",
+      "has_KMODEST": true,
+      "reversed_even10": "SHFKMODEST",
+      "has_SHAKMODEST": false,
+      "even256": false
+    },
+    {
+      "key": "DCHAGBEIF",
+      "first14": "BTCSEEDDDYCWBI",
+      "reversed_even7": "IWYDEST",
+      "has_KMODEST": false,
+      "reversed_even10": "UHFIWYDEST",
+      "has_SHAKMODEST": false,
+      "even256": false
+    },
+    {
+      "key": "EBIFGCDHA",
+      "first14": "BTCSEEDDBYEVBI",
+      "reversed_even7": "IVYDEST",
+      "has_KMODEST": false,
+      "reversed_even10": "UHFIVYDEST",
+      "has_SHAKMODEST": false,
+      "even256": false
+    },
+    {
+      "key": "EBIFHCDGA",
+      "first14": "BTCSEEDDDOCLEH",
+      "reversed_even7": "HLODEST",
+      "has_KMODEST": false,
+      "reversed_even10": "SKFHLODEST",
+      "has_SHAKMODEST": false,
+      "even256": false
+    },
+    {
+      "key": "ECGAHBDIF",
+      "first14": "BTCSEEDDEOELEH",
+      "reversed_even7": "HLODEST",
+      "has_KMODEST": false,
+      "reversed_even10": "SKAHLODEST",
+      "has_SHAKMODEST": false,
+      "even256": true
+    },
+    {
+      "key": "ECHAGBDIF",
+      "first14": "BTCSEEDDEYEVEH",
+      "reversed_even7": "HVYDEST",
+      "has_KMODEST": false,
+      "reversed_even10": "UIAHVYDEST",
+      "has_SHAKMODEST": false,
+      "even256": false
+    }
+  ],
+  "full_key_census_from_069": 362880,
+  "BTCSEED_and_KMODEST_keys": 2,
+  "BTCSEED_KMODEST_and_even256_keys": 1,
+  "joint_header_fixed_bag_null": {
+    "exact_fraction": "1152311447790/1019927845629935198133463",
+    "probability": 1.1297970270419482e-12,
+    "allowed_source_assignments": 32,
+    "allowed_pair_counts": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      4,
+      2
+    ],
+    "model": "Fixed primary TAIL letter bag, fixed LEAD square, period and both named prefix readings; all 14 source slots sampled without replacement",
+    "caveat": "Diagnostic only: MODEST, direction and window were reported after exploration. Three even letters overlap BTCSEED; the calculation counts them once."
+  },
+  "YOUWON_shuffle_diagnostic": {
+    "trials": 100000,
+    "seed": 20261013,
+    "any_youwon": 0,
+    "scope": "Fixed lead; uniform permutations of VIC letters; search for fixed YOUWON at any position. Zero events would give only finite resolution, never probability zero. No adjustment for historical transforms or other words."
+  },
+  "instruction_identifier": "sha256",
+  "instructions_read_as": [
+    "sha256 ourfirsthintisyourlastcommand",
+    "sha256 ans too"
+  ],
+  "terminal_probe": {
+    "unique_materials": 18,
+    "blobs": {
+      "small": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+      "p32": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9",
+      "cosmic": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+    },
+    "exact_hits": [],
+    "padding_events": 1,
+    "records": [
+      {
+        "label": "YOUWON/upper",
+        "material_hex": "594f55574f4e",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "YOUWON/lower",
+        "material_hex": "796f75776f6e",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "KMODEST/upper",
+        "material_hex": "4b4d4f44455354",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "KMODEST/lower",
+        "material_hex": "6b6d6f64657374",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "MODEST/upper",
+        "material_hex": "4d4f44455354",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": [
+          {
+            "blob": "small",
+            "password_form": "direct",
+            "kdf": "sha256",
+            "plaintext_length": 79,
+            "plaintext_sha256": "2e9d811a64a203504cdd938fed803a652261178d5d830f0a3b74756197c817eb"
+          }
+        ]
+      },
+      {
+        "label": "MODEST/lower",
+        "material_hex": "6d6f64657374",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "BEMODEST/upper",
+        "material_hex": "42454d4f44455354",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "BEMODEST/lower",
+        "material_hex": "62656d6f64657374",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "terminal/upper",
+        "material_hex": "594f55574f4e42454d4f44455354",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "terminal/lower",
+        "material_hex": "796f75776f6e62656d6f64657374",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "terminal-spaced/upper",
+        "material_hex": "594f5520574f4e204245204d4f44455354",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "terminal-spaced/lower",
+        "material_hex": "796f7520776f6e206265206d6f64657374",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "seed-terminal/upper",
+        "material_hex": "42544353454544594f55574f4e42454d4f44455354",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "seed-terminal/lower",
+        "material_hex": "62746373656564796f75776f6e62656d6f64657374",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "rail7/upper",
+        "material_hex": "545345444f4d4b",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "rail7/lower",
+        "material_hex": "747365646f6d6b",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "primary-first14/upper",
+        "material_hex": "4254435345454444454f454d434b",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      },
+      {
+        "label": "primary-first14/lower",
+        "material_hex": "6274637365656464656f656d636b",
+        "direct_hits": [],
+        "lock_hits": [],
+        "padding_only_events": []
+      }
+    ]
+  }
+}

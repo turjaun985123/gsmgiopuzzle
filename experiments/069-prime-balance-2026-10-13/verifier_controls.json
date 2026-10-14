@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "tests": 15,
+  "records": [
+    {
+      "test": "independent-EC/scalar-one",
+      "passed": true
+    },
+    {
+      "test": "independent-EC/scalar-n-minus-one",
+      "passed": true
+    },
+    {
+      "test": "independent-EC/causality",
+      "passed": true
+    },
+    {
+      "test": "independent-EC/synthetic",
+      "passed": true
+    },
+    {
+      "test": "known-generator-and-invalid-scalars",
+      "passed": true
+    },
+    {
+      "test": "planted-control/flower",
+      "passed": true
+    },
+    {
+      "test": "planted-control/causality",
+      "passed": true
+    },
+    {
+      "test": "planted-control/phase32-password",
+      "passed": true
+    },
+    {
+      "test": "planted-control/target-text",
+      "passed": true
+    },
+    {
+      "test": "planted-control/raw-url",
+      "passed": true
+    },
+    {
+      "test": "planted-control/whole-bit-reversed-url",
+      "passed": true
+    },
+    {
+      "test": "per-byte-reversal-is-not-whole-stream-reversal",
+      "passed": true
+    },
+    {
+      "test": "OpenSSL-primary-AES-and-wrong-password",
+      "passed": true
+    },
+    {
+      "test": "OpenSSL-synthetic-AES-to-both-address-serializations",
+      "passed": true
+    },
+    {
+      "test": "controls-are-distinct-from-prizes-and-open-door",
+      "passed": true
+    }
+  ],
+  "openssl": "OpenSSL 3.5.4 30 Sep 2025 (Library: OpenSSL 3.6.2 7 Apr 2026)",
+  "scope": "Synthetic controls validate the verifier; they are not puzzle discoveries."
+}

@@ -88,3 +88,51 @@
 - 2026-09-11 — Grid breakthrough (discoveries #42/#43, corrected by #52): live `/puzzle` re-fetch byte-identical (sha `38125bbd…`); 14x14 matrix pixel-grounded from ART-001 (75px lattice origin (0,0), rows y=0..1050, 196/196 cells classified by dominant fill K86/W86/B15/Y9) — down-first CCW spiral gives byte-exact `gsmg.io/theseedisplanted` + `0000` leftover with the B/Y frame byte-exact vs URL LSBs. The README matrix matches all 196 cells. A center-sample and temporary comparison-fixture error had produced the withdrawn K87/W85/0100 report. Bottom-left QR decodes to the prize-address URL (provenance only).
 
 Corrections to this timeline must be appended with the source artifact or experiment that caused the change.
+
+- 2026-10-13 — Fork continuation, discoveries #69–#72: repaired unfinished
+  experiment's import path; independently reproduced canonical B484/Y479 and
+  Architect `PRIVATEKEY` at offset 479; identified both blue-only zero subsets.
+  Bifid header census: 8/362880 square orders; forced odd alphabet proved
+  algebraically; 32 direct coordinate/BIP32 materials miss. Fifteen independent
+  verifier controls pass. Reconstructed 201 missing candidate records against
+  saved hashes; expanded 4240-material replay misses both targets and open door.
+  Corrected four-literal-versus-seven-resolved-password wording. Integrity and
+  both repository tests pass. Full report and continuation tree preserved under
+  `experiments/069-prime-balance-2026-10-13/`. Puzzle remains NOT SOLVED.
+
+- 2026-10-13 — Continuation070, discoveries #73–#75: independently reproduce
+  YOUWON subtraction and older KMODEST rail; extend reversed even285 endpoint
+  to SHAKMODEST. Exactly one key in the complete fixed 9! census has both
+  BTCSEED and SHAKMODEST, the LEAD-derived DBIFHCEGA. All 2^23 static raw-bit
+  maps in two directions miss (16,777,216 combinations); eight planted controls
+  and 318 full-run point checks pass. Prime/coupled predicates, 3,000 fixed
+  wallet-derived keys, 18 literal materials and 858 header-password materials
+  also miss. SHA identifier independently resolves shabef→sha256. Preserve raw
+  and all 15 snapshot069 file bindings; puzzle tests/integrity pass. Full pytest
+  collection fails on an unrelated pre-existing missing codex_accounts module.
+  Save full report, exact bytes, source/target hashes and continuation tree in
+  `experiments/070-binary-partitions-2026-10-13/`. Prize key still NOT FOUND.
+
+
+- 2026-10-14 — Continuation071, discovery76: confirm Bifid
+  BTCSEED7/block91-endingZ/suffix472 and joined479; recheck canonical B484/Y479
+  against Architect offsets472/479. Recover exact source spans49:285/334:570;
+  joined479 re-encoding has 148 symbols outside A..I. SourceH/H equals soleZ,
+  shared by four BTCSEED keys;1,024 conditional header assignments and35 toy
+  counting controls pass. Complete96 base25/AES,70 bridge and15 source/prime
+  readings: no exact match or structured plaintext. Base25 size baseline 97.003%.
+  Preserve raw and15/33 historical069/070 file bindings; puzzle tests pass.
+  Save protocols, full outputs, hashes, report and updated continuation tree.
+  Prime placement and SHA operand remain unresolved; prize key NOT FOUND.
+
+
+- 2026-10-14 — Continuation072, discovery77: reproduce even256 χ²≈415;
+  fixed SHA/Z prefix cuts leave 247/211 retained letters. Six 100,000-trial order
+  audits include selector-class-preserving legal-support controls. After Z,
+  conditional row has 64 exceedances (p≈0.000650); illustrative local 12×p≈0.00780.
+  No global significance or decoder claimed. Complete 5,328 distinct prime-indexed
+  bit materials: 0 exact hits/structured plaintexts; 391 noise paddings. All 1,776
+  packed streams lie outside either static-map direction. Dynamic same-letter,
+  independent bit/address/statistic controls pass. Raw integrity and puzzle tests
+  pass; all 15+33+23 historical069–071 bindings unchanged. Save protocols, code,
+  reports, current documentation hashes and route tree. Prize key NOT FOUND.

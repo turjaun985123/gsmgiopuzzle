@@ -1,0 +1,7 @@
+reverse: 1048576 / 8388608 partitions, 17.67 seconds
+reverse: 2097152 / 8388608 partitions, 35.08 seconds
+reverse: 3145728 / 8388608 partitions, 52.32 seconds
+reverse: 4194304 / 8388608 partitions, 69.60 seconds
+reverse: 5242880 / 8388608 partitions, 86.85 seconds
+reverse: 6291456 / 8388608 partitions, 104.09 seconds
+reverse: 7340032 / 8388608 partitions, 121.32 seconds
