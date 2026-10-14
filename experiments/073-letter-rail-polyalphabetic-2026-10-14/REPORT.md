@@ -14,7 +14,7 @@
 ## Probe A — polyalphabetic ciphers on the letter rail (`poly_probe.py`)
 The letter rail is the 285 letters at odd decoded positions (the even positions are the B/C/D/E selector rail). 
 Tested Vigenère / Beaufort / variant / autokey, forward and reversed, with 40 puzzle-vocabulary keys
-(MODEST, SHAKMODEST, BTCSEED, MATRIXSUMLIST, ARCHITECT, …) = 480 readings, scored by English-trigram count against 20,000 random-key nulls.
+(MODEST, SHAKMODEST, BTCSEED, MATRIXSUMLIST, ARCHITECT, …) = 352 readings, scored by English-trigram count against 20,000 random-key nulls.
 Best 4 vs null 99.9th percentile 4, null max 6. **Negative.**
 
 ## Probe B — selector/letter dependence (`mi_probe.py`, `mi_null.py`)
