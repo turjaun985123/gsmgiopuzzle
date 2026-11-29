@@ -19,3 +19,5 @@
 - `REPORT.md`, `CONTINUE.md`, this log
 - `.github/workflows/ci.yml` at repo root
 - `results/` — empty until CI runs
+
+| 2026-11-29 20:26 | CI run 46272777030 FAILED at Install step only: `pip install -e .` — pre-existing flat-layout setuptools error (multiple top-level packages raw/derived/experiments); no test/probe ran. Fix round 1: CI installs pyproject dependencies directly |
