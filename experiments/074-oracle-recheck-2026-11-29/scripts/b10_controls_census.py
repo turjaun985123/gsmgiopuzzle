@@ -380,7 +380,15 @@ def _family_scope(report, family: str):
                 walk(v)
 
     walk(report)
-    return found[0] if found else report
+    if not found:
+        return report
+    # Prefer a family result object carrying a "counts" sub-object over
+    # incidental mentions (e.g. B05's controls.a05_bifid_roundtrip, which
+    # document order would otherwise select first and hide the real counts).
+    for candidate in found:
+        if isinstance(candidate, dict) and isinstance(candidate.get("counts"), dict):
+            return candidate
+    return found[0]
 
 
 def _find_count(scope, keywords, expected):

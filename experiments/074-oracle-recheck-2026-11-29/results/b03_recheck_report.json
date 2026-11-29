@@ -1,0 +1,192 @@
+{
+  "agent": "B03",
+  "experiment": "074-oracle-recheck-2026-11-29",
+  "families": {
+    "A02_columnar": {
+      "checked": {
+        "address_derivations": 240,
+        "materials_checked": 120,
+        "target_comparisons": 480
+      },
+      "declared": {
+        "comparisons": 480,
+        "materials": 120,
+        "outputs": 30
+      },
+      "family": "A02_columnar",
+      "fidelity_vs_073": {
+        "candidate_materials_matches_073": true,
+        "declared_073_counts": {
+          "address_derivations": 240,
+          "candidate_materials": 120,
+          "target_comparisons": 480,
+          "transpositions": 30,
+          "valid_scalars": 120
+        },
+        "output_sha256_list_matches_073": true,
+        "source_073_report_present": true,
+        "target_comparisons_matches_073": true
+      },
+      "generated": {
+        "materials": 120,
+        "outputs": 30,
+        "valid_scalars": 120
+      },
+      "hit_count": 0,
+      "hits": [],
+      "material_set_hash_definition": "sha256 over lines 'width|key|direction|form|sha256(material)hex' in A02 generation order",
+      "material_set_sha256": "c9ffc4e54639a9cc9d0991a5edb93afdba9c2ebb7f0cd2e0ac6e5ff0085d5d88",
+      "outputs_sha256": [
+        "e63314e98cbae72707f81bba53c65fc07b0f96fc6fefa500c4fcec8a9a2e17c1",
+        "8529eb0e64dad6e96d3e89d57718c17be0a1f97849522270a782c52c2421dd24",
+        "5cd72d4a027d9383eaf35f07255a06f6c0a24957494f63bc8decdbb3add0edfe",
+        "977d8d316aa2448d7890a11831d407f17de1ed88ddc96ecf8b8f92af40d3c06b",
+        "89b6eb09ab477ad2c7ad7a74fd304a9296f21366a134b3304f44aa789e9e47c8",
+        "04bfd80498fbcf05acfe461f00a9db86242f59e808755596f8988feb012b408f",
+        "cc98b336bc948caf4bbdf5bfb48f86b69ad515f2026f5b006f1e5bdb0c51d20d",
+        "f65127b45554140116e8a09b24ae67c9a936431d0e3539198f780ac4f5416201",
+        "0a6afcab732cd72668f669b3408892bb9170101d353d90bd89461e9caf8a7478",
+        "25fcac7e67ef8e748a0929fa2000fafe933c06b8db29cf1f6f023d25bef4e5ad",
+        "be0ba1b094a4a3749be3f2af092adb4054b59abf89ddc15f6a30c60867ab796f",
+        "2ab2c466ac486c41972726df8c4ad234858056f1eb120772d4976998fdcc8ed5",
+        "9399135f2fc9691c9ddd7f8ac1abea4518306f3f63756a3e2099f91627f16d7a",
+        "1f45d85b0b218e1ac9090880a5183873ccba8f6cd0596d6ec8cbe5e2bd68a3eb",
+        "06bc0ceac929c264a3d28da958d3eb97fd5a34188449bdf18bdb64ce57fd6b3b",
+        "750918274052edb4098db2217db1ddd8a623e8211d3983755563c2d46e75a46e",
+        "10fe67284f44825b89d3ccb0ccd0feb04e36195699ee4868f71cf6aef60015a4",
+        "a2ed12dd67fa16cebf115a393bcee0fde4ddbd853ea454c0cb69d63d997abdef",
+        "0ae000a8f1b24ddd159286f59be78d293772e8ab8ad997763eecc8420adf2c2e",
+        "a3802b95bbe1e54c0fa151811616efd461607cfb90cf6d64527cc954920554aa",
+        "1d63f30a93eae3a7fe7176af9cfb9f2165a7b9c1951ffcdf884342fdb3c43dde",
+        "36c49767a79fb189ceb5fb2c92daef47b758afa31343716d236d667b55dd3955",
+        "aa607c236d6204e601d235383f3e98fe452a27a5d92e1c5b88458b13f4f108b7",
+        "4ff3ddbb0297fcf32bb16d3219a4234ee3da5fd6ba6dbf26174af2be3a623c84",
+        "0c0c9a2a3dbe8ff9a19f4e917fdb9b178b3ca6d6b816343d360445a1c8707bf3",
+        "1dfcfb9656a9d4389d777b9974d361c64acd55f568b6eba6df2ca268481c91fc",
+        "6e663763345ca5e6902c0b3ec70c81043291ad4c892449bee14e2ac901e83c98",
+        "90d6ffe1d78872b548114a37c2ee5f6b4fee05746bd55cabfd40e76890b1cc49",
+        "5ae81e32fe7766cbf459c62d647ce4c83dfaeda4be844206df44bd36847c7bb8",
+        "9fc27ec9354ce192fcf53ba2c96660ca428f962a45c3e118299407b762f1fd3e"
+      ]
+    },
+    "A03_routes": {
+      "checked": {
+        "address_derivations": 88,
+        "materials_checked": 44,
+        "target_comparisons": 176
+      },
+      "declared": {
+        "comparisons": 176,
+        "materials": 44,
+        "paths": 22,
+        "unique_materials": 28
+      },
+      "family": "A03_routes",
+      "fidelity_vs_073": {
+        "address_comparisons_matches_073": true,
+        "candidate_materials_matches_073": true,
+        "declared_073_counts": {
+          "address_comparisons": 176,
+          "candidate_materials_generated": 44,
+          "candidate_materials_unique_by_double_sha256": 28,
+          "hits": 0,
+          "invalid_scalars": 0,
+          "materials_per_output": 2,
+          "path_outputs": 22,
+          "paths": 22
+        },
+        "material_double_sha256_list_matches_073": true,
+        "source_073_report_present": true,
+        "unique_materials_matches_073": true
+      },
+      "generated": {
+        "invalid_scalars": 0,
+        "materials": 44,
+        "paths": 22,
+        "unique_materials_by_double_sha256": 28
+      },
+      "hit_count": 0,
+      "hits": [],
+      "material_double_sha256_list": [
+        "19fe8e18ca99da62a3db72363b7db2271bfb29a97766bb9f6ed5d844b6ab5165",
+        "cb36bc2628482a2e8550e6d7ba54f9732554aac5e1462f3167c9d54916409dea",
+        "990f939739d4daceebf7232f937e11bdaf2b7559a55736c0a00134825a754cd3",
+        "38a642b563fd5a1cae8be83dca390d7d9c92714e7c5d26a615f65e28a92149ab",
+        "f2e653bf11f511fe0f2ff6d868b45973fe4179dd0262f2426a2b6d9c0ccde6e8",
+        "5bc5fe0e265da7b16cb54ddfec7af615c9e2ca452a6eb8402c67d94b10bddf15",
+        "5bc5fe0e265da7b16cb54ddfec7af615c9e2ca452a6eb8402c67d94b10bddf15",
+        "f2e653bf11f511fe0f2ff6d868b45973fe4179dd0262f2426a2b6d9c0ccde6e8",
+        "9ebaa2a70bc269278e73279571f6cf7a9f5cf70442bccdf2b0f12193aa51a19b",
+        "f0110435e973fc072aee9a0c7830a0b3c21c43a1649ee06a7318f124260a4668",
+        "f0110435e973fc072aee9a0c7830a0b3c21c43a1649ee06a7318f124260a4668",
+        "9ebaa2a70bc269278e73279571f6cf7a9f5cf70442bccdf2b0f12193aa51a19b",
+        "d26d153e12574572de9d255a9f65b232151f9fb6b73c231f98df2accbbf93ce4",
+        "fa366e47edce964ed1e5379b1b300ddc164db4eb7be39ba8fce92d9736468511",
+        "fa366e47edce964ed1e5379b1b300ddc164db4eb7be39ba8fce92d9736468511",
+        "d26d153e12574572de9d255a9f65b232151f9fb6b73c231f98df2accbbf93ce4",
+        "80c7f0cdfb32f86f138386980f2e772451580134c0731f3ffdd87b51638c6761",
+        "7a7d3e2ee663b3f97df13bcdd8fbd5da9a7b01fb45b011fea8d3141962eeed4e",
+        "7a7d3e2ee663b3f97df13bcdd8fbd5da9a7b01fb45b011fea8d3141962eeed4e",
+        "80c7f0cdfb32f86f138386980f2e772451580134c0731f3ffdd87b51638c6761",
+        "7a4cd3cb17b42d0f2ecaf3bbcad23fef5c479c677ff3b03ee96f2e6103dc1d70",
+        "3c2d6fa8336728491169e6e85d1345d993fabec352a480b3da968a198a6adeb3",
+        "3c2d6fa8336728491169e6e85d1345d993fabec352a480b3da968a198a6adeb3",
+        "7a4cd3cb17b42d0f2ecaf3bbcad23fef5c479c677ff3b03ee96f2e6103dc1d70",
+        "6ae06b3640e13bd4bfcc7b46acce71ab730a9cb812821d3b3c3ac26dfb0112de",
+        "a830042549ae5715bb0cf19be62e22f430069378776bdfb47bbc9cd1e0743a81",
+        "a830042549ae5715bb0cf19be62e22f430069378776bdfb47bbc9cd1e0743a81",
+        "6ae06b3640e13bd4bfcc7b46acce71ab730a9cb812821d3b3c3ac26dfb0112de",
+        "d05a057a8f4efcc1355b2bc7a0fb30cd079fab0cfae4e9656cc22175cb3ecdf6",
+        "6374cdc5c1abb47c2b3f1b0a7c5ed11535d6b6b507f2088ac8cfd22578687446",
+        "6374cdc5c1abb47c2b3f1b0a7c5ed11535d6b6b507f2088ac8cfd22578687446",
+        "d05a057a8f4efcc1355b2bc7a0fb30cd079fab0cfae4e9656cc22175cb3ecdf6",
+        "befa94e4f279e6a44aceadec9b032cf31a29bc27697d0b3364fd661eeb28550a",
+        "0a39a310b2d4e142bfaff8445e1f8c1171810c92d38ede09ca50229186966077",
+        "0a39a310b2d4e142bfaff8445e1f8c1171810c92d38ede09ca50229186966077",
+        "befa94e4f279e6a44aceadec9b032cf31a29bc27697d0b3364fd661eeb28550a",
+        "b496a5f41d331112ef63bc428bf966acfbf9f1c99f9205c7a068d218df143e0f",
+        "7c20eaa4e2586cbccb60b00bb92ee3443afb03a9acdc9707b02b4e7e27da489b",
+        "d374083691bbebdb499e83c9f0c2987bdeb7250f5b440909a26d8c331057b0df",
+        "67b557ea59fff8adc0e83795e88e3ab5819220f22c0cfe3d7b794a3980fdc8ed",
+        "3455e2ce3b9721acd7023d4bb32a603ee6a0ce74f25e1fcf6293f6f4f975ed6e",
+        "3409d6a1321452fd4c7136c849d9c70998a2bc04e9c4b6306541e68b976375d7",
+        "a45167c189a4345f21ec0ef5c5164c60f9822b215760c5465f64d5245a329fd2",
+        "5867ac7f6770a4d9e4afd5c147098ad17843838d89f274b8a22c4ead35b51f73"
+      ],
+      "material_set_hash_definition": "sha256 over lines 'path|form|material_double_sha256' in A03 generation order",
+      "material_set_sha256": "b77edd7b2bd4cfe646db11fa6786918093dcd78a8a806481dc653918b95d8dcf"
+    }
+  },
+  "hits": [],
+  "oracle_note": "Every candidate check used ONLY the verified oracle (oracle_verified.py imported from this script's folder, accepted only after passing the k=1 control; local cryptography-library fallback if unavailable/unrecognised). The 073 stdlib EC derivation was not used for any check.",
+  "oracle_source": "oracle_verified.address_from_scalar",
+  "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+  "positive_control": {
+    "derived": {
+      "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"
+    },
+    "expected": {
+      "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"
+    },
+    "key": "1 (32-byte big-endian)",
+    "pass": true
+  },
+  "probe": "verified-oracle recheck of A02 columnar + A03 routes families",
+  "recheck_of": "073-positional-decoder-2026-11-29 (A02 + A03)",
+  "serializations": [
+    "compressed",
+    "uncompressed"
+  ],
+  "source": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "totals": {
+    "hits": 0,
+    "materials_generated": 164,
+    "target_comparisons": 656
+  }
+}

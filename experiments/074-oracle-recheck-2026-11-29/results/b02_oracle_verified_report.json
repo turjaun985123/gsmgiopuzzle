@@ -1,0 +1,126 @@
+{
+  "agent": "B02",
+  "probe": "oracle_verified self-check + primary-vs-stdlib agreement sweep",
+  "primary_implementation": "cryptography SECP256K1 (ec.derive_private_key)",
+  "cross_check_implementation": "stdlib EC copied from A10 / derive_address.py",
+  "self_check": {
+    "oracle": "oracle_verified (primary: cryptography SECP256K1; cross-check: stdlib EC copied from A10)",
+    "address_vectors": [
+      {
+        "key_label": "k=1",
+        "serialization": "compressed",
+        "expected_address": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+        "derived_address": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+        "pass": true
+      },
+      {
+        "key_label": "k=1",
+        "serialization": "uncompressed",
+        "expected_address": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+        "derived_address": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+        "pass": true
+      }
+    ],
+    "pubkey_x_vectors": [
+      {
+        "point_label": "2G",
+        "expected_pubkey_x": "c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+        "derived_pubkey_x": "c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+        "pass": true
+      },
+      {
+        "point_label": "3G",
+        "expected_pubkey_x": "f9308a019258c31049344f85f89d5229b531c845836f99b08601f113bce036f9",
+        "derived_pubkey_x": "f9308a019258c31049344f85f89d5229b531c845836f99b08601f113bce036f9",
+        "pass": true
+      }
+    ],
+    "cross_checks": [
+      {
+        "scalar": 1,
+        "agree_compressed": true,
+        "agree_uncompressed": true,
+        "agree": true
+      },
+      {
+        "scalar": 2,
+        "agree_compressed": true,
+        "agree_uncompressed": true,
+        "agree": true
+      },
+      {
+        "scalar": 3,
+        "agree_compressed": true,
+        "agree_uncompressed": true,
+        "agree": true
+      }
+    ],
+    "k2_derived_address_data_only": "1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP",
+    "k2_address_asserted": false,
+    "all_pass": true
+  },
+  "agreement_sweep_k1_to_k10": [
+    {
+      "scalar": 1,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 2,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 3,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 4,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 5,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 6,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 7,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 8,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 9,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    },
+    {
+      "scalar": 10,
+      "agree_compressed": true,
+      "agree_uncompressed": true,
+      "agree": true
+    }
+  ],
+  "agreement_sweep_all_agree": true,
+  "all_pass": true
+}

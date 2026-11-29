@@ -23,15 +23,18 @@
     {
       "key_label": "k=2",
       "serialization": "compressed",
-      "expected_address": "1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb",
-      "derived_address": "1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP",
-      "pass": false
+      "check_type": "pubkey_x",
+      "expected_address": null,
+      "derived_address_data_only": "1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP",
+      "expected_pubkey_x": "c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+      "derived_pubkey_x": "c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+      "pass": true
     }
   ],
-  "known_vectors_passed": 2,
+  "known_vectors_passed": 3,
   "known_vectors_total": 3,
   "causality_control": "omitted: 069 offline_oracle CONTROLS labels address 1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ as 'causality' but never states its exact key material; see agents/A10.md section 3",
-  "dependency_risk": "069 offline_oracle.py imports base58 and coincurve; neither is declared in pyproject.toml dependencies (cryptography is). This audit script is stdlib-only and unaffected.",
+  "dependency_risk": "069 offline_oracle.py imports base58 and coincurve; neither is declared in pyproject.toml dependencies (cryptography is). This audit script now derives via the Batch 002 verified oracle (experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py), whose primary implementation is the declared cryptography library; the stdlib EC code survives inside that module as a cross-check only.",
   "script_scan": [
     {
       "file": "a02_columnar.py",

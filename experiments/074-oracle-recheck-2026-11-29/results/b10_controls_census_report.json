@@ -1,0 +1,349 @@
+{
+  "agent": "B10",
+  "experiment": "074-oracle-recheck-2026-11-29",
+  "task": "controls for B07/B08 rule types + completeness census",
+  "created_utc": "2026-11-29T15:39:59.748581+00:00",
+  "errors": [],
+  "controls": {
+    "mapping": {
+      "B07_rule_type": "prime placement at original offsets -> reference: strip / reinsert at prime-numbered GLOBAL offsets of the synthetic TAIL-span analogue; side record keyed by original offsets",
+      "B08_rule_type": "hint-described zeroing -> reference: zero a declared global-offset position set to placeholder '0', detect the set, restore stored originals as the inverse step",
+      "independence_note": "Implemented from the rule types named in PROTOCOL.md only; does not import or read B07/B08 files (written in parallel)."
+    },
+    "synthetic_analogue": {
+      "full_length": 570,
+      "spans": [
+        [
+          49,
+          285
+        ],
+        [
+          334,
+          570
+        ]
+      ],
+      "span_offsets_total": 472,
+      "seed": 20261129
+    },
+    "vectors": {
+      "synthetic_random": {
+        "b07_prime_reinsertion": {
+          "span_total_chars": 472,
+          "planted_removed_count": 83,
+          "removed_offsets_all_prime": true,
+          "removed_offsets_are_global_not_reset": true,
+          "side_record_keyed_by_original_offsets": true,
+          "reinsertion_recovers_original_exactly": true,
+          "recovered_sha256": "142ffacc0ab3fa7ddeb52f9919ed3f34e2bae63c96d5aef20c157c6d89886954",
+          "original_sha256": "142ffacc0ab3fa7ddeb52f9919ed3f34e2bae63c96d5aef20c157c6d89886954",
+          "inverse_round_trip_strip_after_reinsert": true,
+          "negative_control_reset_offsets_fail": true,
+          "pass": true
+        },
+        "b08_zeroing": {
+          "planted_zeroed_count": 94,
+          "zeroed_positions_use_global_offsets": true,
+          "placeholder_absent_from_synthetic_alphabet": true,
+          "detector_recovers_planted_set_exactly": true,
+          "zeroing_actually_changes_input": true,
+          "inverse_restore_recovers_original_exactly": true,
+          "round_trip_zero_restore_zero": true,
+          "negative_control_off_by_one_restore_fails": true,
+          "recovered_sha256": "142ffacc0ab3fa7ddeb52f9919ed3f34e2bae63c96d5aef20c157c6d89886954",
+          "original_sha256": "142ffacc0ab3fa7ddeb52f9919ed3f34e2bae63c96d5aef20c157c6d89886954",
+          "pass": true
+        }
+      },
+      "known_phrase": {
+        "b07_prime_reinsertion": {
+          "span_total_chars": 472,
+          "planted_removed_count": 83,
+          "removed_offsets_all_prime": true,
+          "removed_offsets_are_global_not_reset": true,
+          "side_record_keyed_by_original_offsets": true,
+          "reinsertion_recovers_original_exactly": true,
+          "recovered_sha256": "411981360a9087bd7584280f4b04094690d2e4afe2bd98f5df53cddfda8e20db",
+          "original_sha256": "411981360a9087bd7584280f4b04094690d2e4afe2bd98f5df53cddfda8e20db",
+          "inverse_round_trip_strip_after_reinsert": true,
+          "negative_control_reset_offsets_fail": true,
+          "pass": true
+        },
+        "b08_zeroing": {
+          "planted_zeroed_count": 94,
+          "zeroed_positions_use_global_offsets": true,
+          "placeholder_absent_from_synthetic_alphabet": true,
+          "detector_recovers_planted_set_exactly": true,
+          "zeroing_actually_changes_input": true,
+          "inverse_restore_recovers_original_exactly": true,
+          "round_trip_zero_restore_zero": true,
+          "negative_control_off_by_one_restore_fails": true,
+          "recovered_sha256": "411981360a9087bd7584280f4b04094690d2e4afe2bd98f5df53cddfda8e20db",
+          "original_sha256": "411981360a9087bd7584280f4b04094690d2e4afe2bd98f5df53cddfda8e20db",
+          "pass": true
+        }
+      }
+    },
+    "pass": true
+  },
+  "census": {
+    "declared_073": {
+      "A02": {
+        "agent_family": "columnar",
+        "materials": 120,
+        "comparisons": 480
+      },
+      "A03": {
+        "agent_family": "routes",
+        "materials": 44,
+        "comparisons": 176,
+        "unique_materials_ci": 28
+      },
+      "A04": {
+        "agent_family": "selector-shift",
+        "materials": 132,
+        "derivations": 528
+      },
+      "A05": {
+        "agent_family": "bifid2",
+        "materials": 96,
+        "addresses": 192
+      },
+      "A06": {
+        "agent_family": "numeric",
+        "materials": 70,
+        "keys": 210,
+        "addresses_ci": 420,
+        "comparisons_declared_pre_ci": 840,
+        "discrepancy": "073 REPORT section 1 declares A06 as 70 materials -> 210 keys -> 840 comparisons, but the CI-verdict table records 420 addresses (210 keys). 420 = 210 keys x 2 serializations; 840 = 210 x 2 serializations x 2 targets. The census therefore checks the CI figure (420 addresses) as the recheck target and flags the declared 840 as a counting-basis discrepancy in the 073 paperwork, NOT as a missing recheck."
+      },
+      "A07": {
+        "agent_family": "digitstreams",
+        "materials": 12,
+        "checks": 48
+      },
+      "A08": {
+        "agent_family": "half-split",
+        "materials_ci": 54
+      }
+    },
+    "a06_discrepancy_note": "073 REPORT section 1 declares A06 as 70 materials -> 210 keys -> 840 comparisons, but the CI-verdict table records 420 addresses (210 keys). 420 = 210 keys x 2 serializations; 840 = 210 x 2 serializations x 2 targets. The census therefore checks the CI figure (420 addresses) as the recheck target and flags the declared 840 as a counting-basis discrepancy in the 073 paperwork, NOT as a missing recheck.",
+    "recheck_reports": {
+      "B03": {
+        "file": "b03_recheck_report.json",
+        "families": [
+          "A02",
+          "A03"
+        ],
+        "status": "PRESENT",
+        "report_sha256": "7fbc90c3f147e594ddd5359e2694d83ae21935caec757349e9d5a5203b3779e1"
+      },
+      "B04": {
+        "file": "b04_recheck_report.json",
+        "families": [
+          "A04"
+        ],
+        "status": "PRESENT",
+        "report_sha256": "1073240a21b6e85d7d523dccb35aa8dce3929fdd070643c29b6c730d7147e2e3"
+      },
+      "B05": {
+        "file": "b05_recheck_report.json",
+        "families": [
+          "A05",
+          "A06"
+        ],
+        "status": "PRESENT",
+        "report_sha256": "39c9fa86aa1062f69a82462a1da36e83066f2ff360e4408dd6c0def77b811cbc"
+      },
+      "B06": {
+        "file": "b06_recheck_report.json",
+        "families": [
+          "A07",
+          "A08"
+        ],
+        "status": "PRESENT",
+        "report_sha256": "f04a36e9320cdb28bd1e00a63f6651680a788cd7f2975f027ff9d20aa7afaf57"
+      }
+    },
+    "families": {
+      "A02": {
+        "recheck_agent": "B03",
+        "status": "CHECKED",
+        "metrics": {
+          "materials": {
+            "expected": 120,
+            "found_values": [
+              120
+            ],
+            "matched": true,
+            "matched_path": "checked.materials_checked"
+          },
+          "comparisons": {
+            "expected": 480,
+            "found_values": [
+              480
+            ],
+            "matched": true,
+            "matched_path": "checked.target_comparisons"
+          }
+        },
+        "matched": true
+      },
+      "A03": {
+        "recheck_agent": "B03",
+        "status": "CHECKED",
+        "metrics": {
+          "materials": {
+            "expected": 44,
+            "found_values": [
+              2,
+              28,
+              44
+            ],
+            "matched": true,
+            "matched_path": "checked.materials_checked"
+          },
+          "comparisons": {
+            "expected": 176,
+            "found_values": [
+              176
+            ],
+            "matched": true,
+            "matched_path": "checked.target_comparisons"
+          },
+          "unique_materials_ci": {
+            "expected": 28,
+            "found_values": [
+              28
+            ],
+            "matched": true,
+            "matched_path": "declared.unique_materials"
+          }
+        },
+        "matched": true
+      },
+      "A04": {
+        "recheck_agent": "B04",
+        "status": "CHECKED",
+        "metrics": {
+          "materials": {
+            "expected": 132,
+            "found_values": [
+              132
+            ],
+            "matched": true,
+            "matched_path": "counts.materials_total"
+          },
+          "derivations": {
+            "expected": 528,
+            "found_values": [
+              528
+            ],
+            "matched": true,
+            "matched_path": "counts.derivations_total"
+          }
+        },
+        "matched": true
+      },
+      "A05": {
+        "recheck_agent": "B05",
+        "status": "CHECKED",
+        "metrics": {
+          "materials": {
+            "expected": 96,
+            "found_values": [],
+            "matched": false,
+            "matched_path": null
+          },
+          "addresses": {
+            "expected": 192,
+            "found_values": [],
+            "matched": false,
+            "matched_path": null
+          }
+        },
+        "matched": false
+      },
+      "A06": {
+        "recheck_agent": "B05",
+        "status": "CHECKED",
+        "metrics": {
+          "materials": {
+            "expected": 70,
+            "found_values": [
+              70
+            ],
+            "matched": true,
+            "matched_path": "counts.total_materials"
+          },
+          "keys": {
+            "expected": 210,
+            "found_values": [
+              210
+            ],
+            "matched": true,
+            "matched_path": "counts.candidate_keys_checked"
+          },
+          "addresses_ci": {
+            "expected": 420,
+            "found_values": [
+              420,
+              840
+            ],
+            "matched": true,
+            "matched_path": "counts.addresses_derived"
+          }
+        },
+        "matched": true
+      },
+      "A07": {
+        "recheck_agent": "B06",
+        "status": "CHECKED",
+        "metrics": {
+          "materials": {
+            "expected": 12,
+            "found_values": [
+              12,
+              256,
+              347,
+              826
+            ],
+            "matched": true,
+            "matched_path": "counts.materials"
+          },
+          "checks": {
+            "expected": 48,
+            "found_values": [
+              48
+            ],
+            "matched": true,
+            "matched_path": "counts.address_checks"
+          }
+        },
+        "matched": true
+      },
+      "A08": {
+        "recheck_agent": "B06",
+        "status": "CHECKED",
+        "metrics": {
+          "materials_ci": {
+            "expected": 54,
+            "found_values": [
+              54
+            ],
+            "matched": true,
+            "matched_path": "counts.materials"
+          }
+        },
+        "matched": true
+      }
+    },
+    "reports_present": 4,
+    "reports_expected": 4,
+    "verdict": "INCOMPLETE",
+    "verdict_rule": "COMPLETE only if all four B03-B06 recheck reports are present and every itemised count matches the Batch 001 declared/CI counts."
+  },
+  "overall": {
+    "controls_pass": true,
+    "census_verdict": "INCOMPLETE"
+  }
+}

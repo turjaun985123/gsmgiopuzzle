@@ -70,3 +70,13 @@ CI checklist for the parent: repo tests pass; B01 report `verdict` names a defec
 - Edited: `experiments/073-positional-decoder-2026-11-29/scripts/a10_oracle_audit.py` (B02, minimal), `scripts/analyze_salphaseion.py` (B09, one slice + comment)
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated), `INVESTIGATION_PROGRAM.md` §5 register row added
 - `results/` — empty until CI runs
+
+## CI verdict — Batch 002 (run 46279662103, head 3b33511) — CI SUCCESS, 17s
+
+All steps success: repository tests, phase-1 probes, phase-2 census step.
+
+- **Priority-0 SETTLED:** B01 verdict (CI): `embedded_A10_k2_compressed_known_vector_defective_no_implementation_defective`. X/Y pubkeys identical for all 12 scalars; Z addresses agree; B02 oracle self-check all-pass, k=1..10 agreement all true; fixed A10 now reports **vectors 3/3**.
+- **Batch 001 negatives are now VERIFIED:** rechecks with the verified oracle — B03 A02 120/480 hits 0, A03 44/176 hits 0; B04 A04 132/528 hits 0, score-gate passes 0; B05 A05 96/192 + A06 70/210 keys/420 addresses hits 0; B06 A07 12/48 + A08 54/216 hits 0.
+- **New families negative:** B07 prime reinsertion 16 materials / 48 scalars, hits 0; B08 zeroing/yin-yang 58 materials / 116 checks, yin-yang reached 0, hits 0.
+- **B09 slice regression PASS:** source slice [195,765], LEAD91/TAIL570 hashes OK, old slice hashes differ.
+- **B10 census INCOMPLETE — paperwork defect, not a missing recheck:** all 4 recheck reports present, controls pass, 6/7 families matched. A05 unmatched only because the census scope picker selected `controls.a05_bifid_roundtrip` (document order) instead of `families.a05_bifid2.counts` (materials 96, addresses_derived 192 — both correct in B05's report). Fix round: scope picker now prefers a dict carrying `counts`; census re-verified in the next CI run.

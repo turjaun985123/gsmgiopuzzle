@@ -1,0 +1,1984 @@
+{
+  "experiment": "074-oracle-recheck-2026-11-29",
+  "agent": "B04",
+  "recheck_of": "A04 (073-positional-decoder-2026-11-29)",
+  "method": "selector-shift + primary-word Vigenere/Beaufort/autokey (regenerated exactly as in 073; verified-oracle recheck)",
+  "oracle": {
+    "source": "oracle_verified.privkey_to_address",
+    "note": "All address checks use oracle_verified.py from this experiment's scripts/ directory when importable; otherwise the local cryptography-library SECP256K1 fallback recorded in 'source' is used. The 073 stdlib derivation is never used for checking unless the source string says local_stdlib_last_resort."
+  },
+  "source": {
+    "order_report": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+    "primary_sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "source_protocol_sha256": "89dd0253b40d1460dd9fa2488f2ac1d91238cdea376d05a78ca9850dbd8c5926",
+    "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "selector_sha256": "70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f",
+    "payload_length": 256,
+    "selector_length": 256
+  },
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "positive_control": {
+    "compressed": {
+      "address": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "expected": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "match": true
+    },
+    "uncompressed": {
+      "address": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+      "expected": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+      "match": true
+    },
+    "pass": true
+  },
+  "scoring": {
+    "digraph_set_size": 30,
+    "digraph_gate_min": 40,
+    "vowel_ratio_gate": [
+      0.35,
+      0.5
+    ],
+    "note": "Score-gate pass alone is not a solution; PROTOCOL gate 2 also requires a planted/inverse control."
+  },
+  "counts": {
+    "family_S": 6,
+    "family_W": 45,
+    "family_C": 15,
+    "variants_total": 66,
+    "materials_total": 132,
+    "derivations_total": 528,
+    "derivations_planned": 528
+  },
+  "generated": 66,
+  "checked_materials": 132,
+  "derivations": 528,
+  "hits": [],
+  "plaintext_score_gate_passes": [],
+  "variants": [
+    {
+      "variant_id": "V001",
+      "family": "S",
+      "params": {
+        "map": "rank",
+        "op": "add"
+      },
+      "output_sha256": "778184947bfbe5aa311de9ca8f8566399d5854ea350e900ed06a01d0e5bd3f4e",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 21,
+        "vowel_count": 54,
+        "vowel_ratio": 0.2109375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "bf6295b1d20b74a947d18cc4a7198f2b04472ae25650ab6e09f558cbd10c4fd6",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "d2a558c53f2642fc20351a629a1e642b1f42cea5470d54cabd36a85d6b25fc1f",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V002",
+      "family": "S",
+      "params": {
+        "map": "rank",
+        "op": "sub"
+      },
+      "output_sha256": "132dbb8b62fd924bb08b5d52e4fcf8ef6fcf7e4726bd8044af67de44a90ac262",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 5,
+        "vowel_count": 47,
+        "vowel_ratio": 0.18359375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "6138f42a583fcbb021c9b6d4aea397fa77066c560a82ae42fe473c4f01ca9e5b",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "2908d881e527b60ec9b4c9a5268aa1fcfafdfe96f88daf68747d3c309ac9cd15",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V003",
+      "family": "S",
+      "params": {
+        "map": "letter_value",
+        "op": "add"
+      },
+      "output_sha256": "a960b2d2255ac382d3e6d94662fdd1a20913cd64549e1e1e1e4438c2d5290d54",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 17,
+        "vowel_count": 56,
+        "vowel_ratio": 0.21875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "4e7d57db77686d59be3babbc234e74b389595d973b84be7bf493945eb5e4e3ac",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "06e4b1c35dcb17de2d76573c87a6842b4a687d6f1f28b20ab230ee1e6d0d2aea",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V004",
+      "family": "S",
+      "params": {
+        "map": "letter_value",
+        "op": "sub"
+      },
+      "output_sha256": "865070bb80cb65e46ef8bf10064c6cfb43e77fef7b598cdbd6bdbf85e428302e",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 13,
+        "vowel_count": 56,
+        "vowel_ratio": 0.21875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "7b16281ed85573e2454b45e070ed7bbdd60fb20660aa1098f249f40763db35ba",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "41d94b31b716b56cdc85952fea1762c86054cba5d0f3b6cfca287be0ec5e3454",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V005",
+      "family": "S",
+      "params": {
+        "map": "prime",
+        "op": "add"
+      },
+      "output_sha256": "00f0ad8fc378ede5575e208125204db2da3e2d3f5f84bdd705425fc9351099c7",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 14,
+        "vowel_count": 51,
+        "vowel_ratio": 0.19921875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "60b9bd98dc28f9babc478ce9dc41e45bb791bcf30176386974209102f9af9a75",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "a64b95e8ed72c6dce2e12c8ba79c10fc3bb1d0b856bb49e6b1d92a08729d63ba",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V006",
+      "family": "S",
+      "params": {
+        "map": "prime",
+        "op": "sub"
+      },
+      "output_sha256": "2cb335b5bea5e7eb90af9d6fb5825c658a0e0b3481b795ebc371733222448fb9",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 4,
+        "vowel_count": 44,
+        "vowel_ratio": 0.171875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "30a5c42b9ab6f65eb00d234503eb3732723da59e5aa06a669c11b2af82ebefbe",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "963526eb4a121ddea3958b8d2fa27d74efc6ab34b9480a0a2b7c52af64fc4fd9",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V007",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "repeating",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "387b3e748ebe1154b0ebf7ac5a9be2cf540d879a47fe946210130f9a09693cfa",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 9,
+        "vowel_count": 49,
+        "vowel_ratio": 0.19140625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "32bc1d353a5f544714aca619cebfe5701759b5b8c64bd05c87d9cc3342282597",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "072058bb9930848b25168bad47af33e60d720695ea9f16446889d2192661dec1",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V008",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "repeating",
+        "formula": "beaufort"
+      },
+      "output_sha256": "cbbf86bc91ff87d80bc09b5191c33b9bcbe84ece85309551507d3e956115757c",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 14,
+        "vowel_count": 55,
+        "vowel_ratio": 0.21484375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "bc04d7351289964d56539c6e013769563511a6603319933240d3eacc7fd7ec51",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "b0c00b850f5a7d1024fe49841cb450c50cc23819c15ed4b61fef77d9d206193f",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V009",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "repeating",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "fe8f8f04f67294d1961b90b8df740de4f183fbad64db82ebf89491a63507af2d",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 9,
+        "vowel_count": 53,
+        "vowel_ratio": 0.20703125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "666d7b2221418b932930301199c3a99f96986e404b7350f2bb2f267eee2c20cf",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "580cc234918f1131da6c4562b06657debc6e89fda6f3e21a609b46439d1be956",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V010",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "autokey_plaintext",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "7ccb953eae4cc19827c02f2c73c9fe59155f6014df0887a74e928c2558aff268",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 19,
+        "vowel_count": 41,
+        "vowel_ratio": 0.16015625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "8fee302469ba37ee79a6f42b4e3b25df07bdfe99fa74e3c1252972a17ab4af00",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "8d42dfbf23f34061fdbd54a7d7b6542513f9197a666963545bfbf0bdbbd2cce3",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V011",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "autokey_plaintext",
+        "formula": "beaufort"
+      },
+      "output_sha256": "db892427951a3477c850dabfd468a8b78e518125de16044771825a226cc7bc86",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 17,
+        "vowel_count": 50,
+        "vowel_ratio": 0.1953125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "c722fcff19e8d54239c0c16ac671d5b90ee374046d4d85f7ba5b31c200886898",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "dd24ca4aab7a840ab566412fd78a8f37d2178549e5f6e5dfb5fd44d7d8eddd42",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V012",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "autokey_plaintext",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "78046ae428709d882ebb001a9a3e0a434571d74a526131db5d11442b78c8f975",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 13,
+        "vowel_count": 60,
+        "vowel_ratio": 0.234375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "8376e174744aa9462bbb9ff24996334f62e5c6060b952b8e8aa67be7b2c62d0d",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "34a5d380e5e79ba2a1a471809fab585efe6570a3e7a6c6e3c16a40149afa39e2",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V013",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "autokey_output",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "5d29243bd580aec41b2308e50d0d535ae1bd4cbcd57b7ca4f39387337d3d1e1d",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 15,
+        "vowel_count": 56,
+        "vowel_ratio": 0.21875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "55f07314fb26c4e49deb9d4cdb0d3672e4db50017808ba1ee86f8077e9fd2657",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "a58155de502d2a8a92503c98754560718bc543a483fe31059ec481d7f1425f10",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V014",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "autokey_output",
+        "formula": "beaufort"
+      },
+      "output_sha256": "5284e16ae61532fef3a36b9a45109ee757866747728fbb871d4de1d5bf484d5c",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 18,
+        "vowel_count": 49,
+        "vowel_ratio": 0.19140625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "288c2e7c40f21d3b6b7e18c8cfb971ad97a271aeca873610194ca9586e111a15",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "53a82a46b802c359e0cb5d476cfed22d42b5e20a71d112fe7d854f404f042aba",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V015",
+      "family": "W",
+      "params": {
+        "key": "LEAD",
+        "stream": "autokey_output",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "eb5fa65b6cbe0ce709e30d171f9eac9fbc08b13eb6a7404755788a05efb25a41",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 11,
+        "vowel_count": 55,
+        "vowel_ratio": 0.21484375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "60e70327287e429861fca3a2c4e79d80429bd3377488a69e824038fd287036c3",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "d9777508a3d42ed7e10f2e3da162ef32e5f45c649060650addc296c6349c3398",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V016",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "repeating",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "c650a3133d94293cc142547c899ed24224d735d7a1c45803c0c0fca7ba225878",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 11,
+        "vowel_count": 49,
+        "vowel_ratio": 0.19140625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "a4939c2debb62ebb240aa876f27994d4789c17bdd559694fd1f88b5b6285b2ab",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "1b36f0d363fbf0f41f7d96262c6493713f0cc5d9658bdb252627b03a64c542cd",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V017",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "repeating",
+        "formula": "beaufort"
+      },
+      "output_sha256": "2892659fb7b0aec846f67505b753277643e3ecc750b250b014782b1c558eee55",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 5,
+        "vowel_count": 38,
+        "vowel_ratio": 0.1484375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "a0dcb383adecb21fe43f6b13b91f011c091f0d3f0db9965ae2f69b44c53c5fde",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "ef7aa2aa904394824e56edde7c3d901926e7d8dbcc0ef8d0e585408fd52cbc73",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V018",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "repeating",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "caf14c10d9c0f676a31ccc2c454cd1637051be9b457d580b67a4d40a76d737d2",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 12,
+        "vowel_count": 61,
+        "vowel_ratio": 0.23828125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "59097b1af42e96d1f5e4483cfabd231b8ea523a8a51e6a20d9d45bbd519f3a5b",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "efae38cf4004ee297d6216878adeed9f3b05e6951db913b2e7b5620cb33afef8",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V019",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "autokey_plaintext",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "685311bb0fa756bd69cb0b24de93acc3bc1904f10c70f5ec4c347808cc07df1b",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 8,
+        "vowel_count": 40,
+        "vowel_ratio": 0.15625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "b30ba7fed523f4cf29711a05bf0b1fae6cb4904dc655f20362bde02f155de307",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "7741d4a75fa7bfb610757d71f7680b93fa143e3bde5859a24d7b767aa9a0d9ae",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V020",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "autokey_plaintext",
+        "formula": "beaufort"
+      },
+      "output_sha256": "b093fcb213d676498e474a0463f03824173321b73d4f1ff73a1646845406eff3",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 8,
+        "vowel_count": 54,
+        "vowel_ratio": 0.2109375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "f131b2fdd34bbd418fd2c24fc788fc88ffe109fd43d3bb09256b38283ca45c98",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "e765fc22b0918651569ec875cd34700226478082e63928b1cde2e1a1e8d7b1ea",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V021",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "autokey_plaintext",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "121dc16cb7e9550acd620d9b05fbb5bc19334c2010e95dd960d71f3eb4cee128",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 11,
+        "vowel_count": 53,
+        "vowel_ratio": 0.20703125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "d204f60aa81cef663dff0cf58f03d355a97836769f0d3945638fbc1e38901379",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "d6a1622415e1c144864ccbc23ddb50e7830658823a3476da947d27a90ade152a",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V022",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "autokey_output",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "8d94f0e2c5817472627b5b90117bed8964c7bb9d6db2b6d6afe9bbe3bc1d719c",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 11,
+        "vowel_count": 59,
+        "vowel_ratio": 0.23046875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "08b5fecf4362fbca2fe95d10bcebe1fbc5e9aec2b9382cb761e3b2e026d3caa7",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "81f3df78a1dbdb215f3e1cc8bc4732727a91db1a03ef28c93dfdd64d18b719a7",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V023",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "autokey_output",
+        "formula": "beaufort"
+      },
+      "output_sha256": "96833de519c9469ca0b4b007bced30d34ba3ae5ed205135c10a829b15da9d8f8",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 11,
+        "vowel_count": 45,
+        "vowel_ratio": 0.17578125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "0ec3ed9bb006c3503583b309aeea3d6ca12227a88b3d6297d6c2cacc968ef401",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "b75e14ad9356e46cd55955fe230d7b6c24a056db624500789600dd0d133c7c97",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V024",
+      "family": "W",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "autokey_output",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "ca37ac02ffeac17c81ae58b23d51af4dd7f88e87eadc9bc22d232a13820c29c8",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 12,
+        "vowel_count": 40,
+        "vowel_ratio": 0.15625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "77112d13cd62625bf16806133622cdcd1e2f6576cbed56c4cd2c697e004fe2a7",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "3996fb1ea5061e75dbae8cf2c0ace80d71b9933f6dcc23fd3ad48e0b51dd5972",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V025",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "repeating",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "be7d30ef003ae4e205f159c249844c54d9acb9bfa1df77ade6a4897cdf5e773a",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 15,
+        "vowel_count": 40,
+        "vowel_ratio": 0.15625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "fe42960982de605d72809daf77e42da44d2b7b252460cb2cc69a07011c120e79",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "390ef49a2f3cfb584cf8850281f27ce6148049a8734d8262b136f50eabcef7f0",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V026",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "repeating",
+        "formula": "beaufort"
+      },
+      "output_sha256": "ef2edbf3ba434cd2b218ef8b4ce51efce37f71e7088bbc6578cf6b70c6249071",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 13,
+        "vowel_count": 57,
+        "vowel_ratio": 0.22265625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "38ba645c05e073ea32a03536facd15144ccf050fbc671d2028411c880b86ad08",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "4ca8d82e97988c6d0290f082b2faf072234a7bdfcec8b44629351c9b1b99c619",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V027",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "repeating",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "829179c3aba088c5b3797a0e27e4ea2f550694b1cdf2de1bf4004cd5827f6fa0",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 10,
+        "vowel_count": 46,
+        "vowel_ratio": 0.1796875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "a20d17723af387a12a81f13b99d0cf477fab137993125fed2e0306205b018feb",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "15a86d824a4f65724748b6d1f699227f26c3db59a4272dfbeae2ea840de609fd",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V028",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "autokey_plaintext",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "369fc544bd4ab3a61f0aee629c821f025ba89222c5daff985b669ba6479c368f",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 22,
+        "vowel_count": 49,
+        "vowel_ratio": 0.19140625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "9a507e55a372fadf96650b92e42758d709cdcf9bac859b908e4e1cacfd9b2a9d",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "e832cdda9cdcef02d07e94d9b15072e213423896b253ab65adeaf675e940e229",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V029",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "autokey_plaintext",
+        "formula": "beaufort"
+      },
+      "output_sha256": "e55ac683c9f2cf314db4c5bd875516827e8a5b792ea446389f6f8a7bf458e9fa",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 15,
+        "vowel_count": 49,
+        "vowel_ratio": 0.19140625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "bb67d187f45bd9d7d4cafab7bbeff2cbb614926e2bfb6bf12edea7cec6abea59",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "8e18b4a3c28d3f716442d6909369256e623a5248f9b05cb7ade9d6d90c462f6a",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V030",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "autokey_plaintext",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "cff8398ba2aed9ca6b35b6fe519ef8f2bb0a7329e719aee5831de51a7c36bc9d",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 14,
+        "vowel_count": 56,
+        "vowel_ratio": 0.21875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "c46b3e4a03d9e9e3c9f3dc04de1427c4afe5faed5df53d47ebc21c9b4e7bdf21",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "10e1709373a35a84f53c015e37e5f50a1438a764fb053540df075dfc0744532a",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V031",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "autokey_output",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "5ea034fc41b80f5a78f2f2a0f6c26241636fccc19bd0cff403cd167efd3a292d",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 9,
+        "vowel_count": 41,
+        "vowel_ratio": 0.16015625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "1e4b8896dd754b03e5d73eb026afb6a28099d398fa302fdd6bbed54df8792dd8",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "66e9b1681304144d986686ab080f4139f4b503a75135831adc7829f4ddd84f5c",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V032",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "autokey_output",
+        "formula": "beaufort"
+      },
+      "output_sha256": "33ec62f85b87537e6fdc2023dbd70f85a69795386142b0d584c6c507afc88b5e",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 15,
+        "vowel_count": 54,
+        "vowel_ratio": 0.2109375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "4ffe1f250887acb58c0f5343e782bbcd2cfad2bef8f130d39e8f97f7b18c74a3",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "63f30c34f9e473081af59ab65279840db2c1ee9aa6b3137479dd179b93b4eba2",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V033",
+      "family": "W",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "autokey_output",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "3f8ffba9bdb22ec35e4de53c8d8776fd12c5a7911b9276f8b586efdebb036072",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 13,
+        "vowel_count": 56,
+        "vowel_ratio": 0.21875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "d71f048999ab57a58c4481fb185ef8b86bbe877e499c5f33139bd8a47c26c84f",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "3c6c79d29219444371ca988ff655ae4fcde9af1f94cca9592999be1e1abfa19f",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V034",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "repeating",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "632f9b4b7a1e3d09ba6384857e6efe33e9239d1bed59932a0eb44ed7452836a9",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 9,
+        "vowel_count": 41,
+        "vowel_ratio": 0.16015625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "07b114b612b775a2c55f18faa79b4344023ba86bc96fc7b1ca5698d375e55cb7",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "c31f559da7d6021e91aeae1ea57d3394f7c444baa2564f871b11d882facb882c",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V035",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "repeating",
+        "formula": "beaufort"
+      },
+      "output_sha256": "484528bf8b9c97d4f6cc258c3e5d4d7faa75a83dd7961ddc4959ab1cf28977ab",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 12,
+        "vowel_count": 55,
+        "vowel_ratio": 0.21484375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "e06ee1111e32514a3e794987b956ef01352cf953489eaa65d449a568d6757dfc",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "79f15b735c0f02cadc270eb66d06f5acd452e6b0cd8be56900c761754e292465",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V036",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "repeating",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "ab1e5c6b413cebfb06d90e4114321def6bd665cb2c425a21cbb8492f9a75b399",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 20,
+        "vowel_count": 44,
+        "vowel_ratio": 0.171875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "6e7b5060963454f5a07c12ee8667ca3d2e6332be035dc39305098b3c54463f62",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "d00b28415d5b6ecf762e0f397f0b2e9ee355ba330a93e8f4f58aa05899b0d7db",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V037",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "autokey_plaintext",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "876cafe2fb57cef5ec5d6d29efd589da3bd8abc5d40cb79fd5a54831089c5c1e",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 9,
+        "vowel_count": 36,
+        "vowel_ratio": 0.140625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "be21e59e6720251f7e08175b36d50a69cb72c9dbfd7b41ef50e91dad4a6fe450",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "80a0f3332fc174115e6c4e7fba18e2a4ce5152def66b0a301418c40e6e14f5a6",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V038",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "autokey_plaintext",
+        "formula": "beaufort"
+      },
+      "output_sha256": "5ef3cfe583d1fea104c2f0cbf9f94f2b121a545cc64389b1ceb5485e572dc93c",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 4,
+        "vowel_count": 42,
+        "vowel_ratio": 0.1640625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "708aa7a1ec05931b43d67b82fae8ade4a632c8a1618a7200e275305de3227510",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "6feb8d3a578ef0adaefe458f138ef1b8d5861d6a570bed973b055b29f3d433a7",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V039",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "autokey_plaintext",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "ef356061a7d871ed7eeefa89238155785c4a7a5d3c73768f0bba6c15edfa9b63",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 10,
+        "vowel_count": 56,
+        "vowel_ratio": 0.21875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "0ee811d1c175b3de6e2f6e350f5a0d9e465c79f2634cc12a4d7a08b59bc0ad1d",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "5567dba73badf7a9af3d4256a12eb498334aa40d65c1bb3142f815ce0f3db62a",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V040",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "autokey_output",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "ce588f39d23360a64c776ed8d1e8da3e8f649a839dfc0cf6877002bc5cdd533a",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 11,
+        "vowel_count": 40,
+        "vowel_ratio": 0.15625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "0004fff40f7cb9fa8fa5c5f981d9ac108b67708be8b2b4e7e9c0a82461bd9dc1",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "78501000e37f0b4ea508f16ae67787dfa49f944627698b1da12cc3b7a033d117",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V041",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "autokey_output",
+        "formula": "beaufort"
+      },
+      "output_sha256": "865ec5fa79f8c8f8b4ba31021fc3d2333175a6a6f6a082c87796046880ea630d",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 15,
+        "vowel_count": 54,
+        "vowel_ratio": 0.2109375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "348ea629aab1f947c25c2912749a8902bd4de3294ea12e87279bcdd0a178535c",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "1ce994c2deff2bb0d0717644edfafdf7be98ac2bda9e3fd6f004f00f0b0ce88d",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V042",
+      "family": "W",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "autokey_output",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "6c9275714a372331125bc2e6fa4b9c9ebca1f6f7bd69b15927563112c5a5639c",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 13,
+        "vowel_count": 44,
+        "vowel_ratio": 0.171875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "5ea19a791047f50ea90349c83923424b1da9fa464e941183ed0c985d3e42b182",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "761d2dacfc72674388a16ebb23e70b874de925ad7663ed12ea82a1e85cf347d8",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V043",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "repeating",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "261d23f6ae3eaed802353bfa645e2b6c6452dfa77c34383414b44946fffd8e92",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 10,
+        "vowel_count": 54,
+        "vowel_ratio": 0.2109375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "970fea5a69ef0395322cfe6b985f014b99d71e9018f0d7d95bd7e3a84f027e9d",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "3173fbcf555da71a2bda5be3cff6e6e0d2770b55b0142416292108ed82c4e74a",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V044",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "repeating",
+        "formula": "beaufort"
+      },
+      "output_sha256": "5d579eae90aefea6a3a3044c2ac1fdbbe125f8a20f96dcaed0114b73d316c364",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 15,
+        "vowel_count": 53,
+        "vowel_ratio": 0.20703125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "381add8adc89b97e378807279721c0221c22cd8903462f631f0123eac54178e4",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "2b2f36957813b22290f118a1d997f136c21f3b44872fbfe110cee85ca9c74278",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V045",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "repeating",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "b7b734f20b3bb1639d1a39a75c7c4e1b697d1df7232483fd30809ea53e57ce8f",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 12,
+        "vowel_count": 65,
+        "vowel_ratio": 0.25390625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "e7a1824c219912c12a056704302416995e243336c8a5f73cae95f67977db6b3a",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "403ab06ffe4563c3518561815fb06b86e13fcacef9547b109682b7e12d77cd65",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V046",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "autokey_plaintext",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "6ec058d553169e8fb31f2ac7ba120beaa1c28e04b34d058b269fefb3a9d3b6e7",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 6,
+        "vowel_count": 39,
+        "vowel_ratio": 0.15234375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "19b97ed243f3e2f7aef66beb0de9fb69804719107c22177b135d3026913685fb",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "852f6f94dc33a3d4a110db4d461d2f78cf42b3f98f769217d95f681f182ae978",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V047",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "autokey_plaintext",
+        "formula": "beaufort"
+      },
+      "output_sha256": "cda52620b87c4882f07c703faacf8308fb3b61adebce4fba9eaa584ce85c20aa",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 10,
+        "vowel_count": 54,
+        "vowel_ratio": 0.2109375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "aec89ab42160e55cf5a47baf3c25c8a300931d286ffa51eeb9040a1f9c671668",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "b67cfdc96220b1af6927c2cbea3dc0d0eab11dc48d41be15a3348f0f9ae6c989",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V048",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "autokey_plaintext",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "f5df8a1c4c121a340bf336af1b8e39cfefe5834de48e2e668b04e2fb2e8d2904",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 10,
+        "vowel_count": 49,
+        "vowel_ratio": 0.19140625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "bc3a960bcf0ee0ee1e049eefd2bb589f7de7a349bd22624771fdb521270c1a9f",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "ee012de03cabea0e65a566399b467fdabda573d43999ffd940a07a3551293530",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V049",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "autokey_output",
+        "formula": "vigenere_add"
+      },
+      "output_sha256": "075564b95eae2a3a29aa6e5319354e05932acfc388fa708771e60e63c70c470b",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 12,
+        "vowel_count": 47,
+        "vowel_ratio": 0.18359375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "a04631e3e2a97ecb2957a4985ee7c7bf0c872759bafcc1f448d6230d23917ea1",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "e1cdfe21b90bea94513d51936b07b11a6302a6d9cfcc07583d6b22ebf0dc86fc",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V050",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "autokey_output",
+        "formula": "beaufort"
+      },
+      "output_sha256": "76f7f0b4e45ecf84f7288edec00b73abfda79bc4f0ea7b73a24d8f3efe4f3c1f",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 9,
+        "vowel_count": 59,
+        "vowel_ratio": 0.23046875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "b0685ee6c09c02ae919a8a511c8657db6b50f7b0e54986ff1ce2d4fea4955e6d",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "53b6bc9ef75db0015fb0d8ea27f6d669a90896b8f5d642077db3be6c7c3a1e47",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V051",
+      "family": "W",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "autokey_output",
+        "formula": "variant_beaufort"
+      },
+      "output_sha256": "4448194d024a11000b484854fad18e7c7d7b8466c27cbd602c552011fc2d8ddf",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 14,
+        "vowel_count": 52,
+        "vowel_ratio": 0.203125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "90dd7719555376fa0eedf55db3b5b6a917effa187b0aa748df189328db08fc1e",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "2473c95f4d3366ab0c914fd7afe1f43a705c4c930875090d92923c44c438031d",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V052",
+      "family": "C",
+      "params": {
+        "key": "LEAD",
+        "stream": "repeating",
+        "formula": "vigenere_add",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "4113a7c760cbd955759e381ba913b42a0d4b103f26f1c01b89a847c3dbcede4c",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 10,
+        "vowel_count": 35,
+        "vowel_ratio": 0.13671875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "6d78213247dac172da60d4a13c0f71def7bba2c532353f3212e568daa8a1c990",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "bafd21e3a899537e48c6837de744117b043d5cd2b6bf6e9d0eb53a57c1cfe8a9",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V053",
+      "family": "C",
+      "params": {
+        "key": "LEAD",
+        "stream": "repeating",
+        "formula": "beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "b0e5007029ee84c6b6c0cbd360977da7c58fd5457181dcef07c619619143f522",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 16,
+        "vowel_count": 41,
+        "vowel_ratio": 0.16015625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "8da0dc9520af2117727f5f50136e9c74e8c92c90d1f11fb4eb2691b5119d0a58",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "b4933c69966781efc6b407d2871e956fc9e48b27fba34e2c6563fad3a3a68157",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V054",
+      "family": "C",
+      "params": {
+        "key": "LEAD",
+        "stream": "repeating",
+        "formula": "variant_beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "e5eadeefc4606711ce5fc8cf3e4a415a3f96b14f0e3f8d27d7ee607ea0800334",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 14,
+        "vowel_count": 51,
+        "vowel_ratio": 0.19921875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "42ab8b07eecf7200e886509b5157818ca165dea3027624e4766f8ab82e9583c9",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "8e70899e9c520d69882dba9dc5a7a128aff56a647f8755474817a43005c0053f",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V055",
+      "family": "C",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "repeating",
+        "formula": "vigenere_add",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "fdbf5b662e610a5dfc2ea04ad27d4c4d11edf7d3585289b78639625a3c6381e0",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 6,
+        "vowel_count": 39,
+        "vowel_ratio": 0.15234375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "e6fba1a5bfd3090a3af0811f025b079ed1a1c8571d769bb09ae6231bc88ed65c",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "b51885d51f737a106c7633ef3f705dd08f626636e9722dbd537d297b16250af1",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V056",
+      "family": "C",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "repeating",
+        "formula": "beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "f6344b6c4d3ea0bc6fe7599639e241700a5ec28b6b9f5812ab02dc57f90b8ab6",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 8,
+        "vowel_count": 46,
+        "vowel_ratio": 0.1796875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "334c9126706dfb181bc18bc5488942cc3e260697720bd2888e422a88670813d8",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "d0116cea604de8d4627ec99fecffb658c7244b75eb72b58e58c3795cdfcb060c",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V057",
+      "family": "C",
+      "params": {
+        "key": "BTCSEED",
+        "stream": "repeating",
+        "formula": "variant_beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "2d9954dd74208e3d4e5f2d81b1bd6730ad0386a425179d736d18cc40bf545002",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 10,
+        "vowel_count": 44,
+        "vowel_ratio": 0.171875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "be781ac26bd618187dabb69249af5c0b319bf0fbd692ec364a3f7d164bf6d9c8",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "867d794f3fbf00329b6186c909b8e0be76b6c9472dae5f6eae4c9a3a4dd9b4ad",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V058",
+      "family": "C",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "repeating",
+        "formula": "vigenere_add",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "5b10eb9c0b450ba271343cc3029e4691abf29c292b3d26e2d7e73f1dd2898fd5",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 14,
+        "vowel_count": 53,
+        "vowel_ratio": 0.20703125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "448d8099e97180d47c847e5eef833e00e0a391deec2411c4d5274b2f47be2998",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "54bfe2ea3605715eb2efc9b417ed048ca9242d59041aad7a94a5e943ea61fb46",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V059",
+      "family": "C",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "repeating",
+        "formula": "beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "b255f528720f12a2c811c764f67096349e83281eae1c9669c3f88c44dcc9de65",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 15,
+        "vowel_count": 55,
+        "vowel_ratio": 0.21484375,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "8ce47b197999d19c9b2b68f17470aec26c161e40b41a0bb57067a5535725d942",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "664f43c4d1ffe580823776eddbf204fee8e14f0af0bef93a6199b173e21cc86a",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V060",
+      "family": "C",
+      "params": {
+        "key": "SHAKMODEST",
+        "stream": "repeating",
+        "formula": "variant_beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "6a1b8526cc48fe04692fc0a858f7585b5bc75dc09df616357c0670bf9ac5654c",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 18,
+        "vowel_count": 58,
+        "vowel_ratio": 0.2265625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "ef3323b1d80271abff50a38d790f0c91f19edb9568826949a8dc31f53c5d3ab4",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "5d512a44206c75f743c16f09496e3fa4c87252bf198e73f9411a458e07fe02c0",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V061",
+      "family": "C",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "repeating",
+        "formula": "vigenere_add",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "e53bd6a52ae2dd1e15a8c5676512905452d87f8acb5f6a18e12685c4e578c704",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 8,
+        "vowel_count": 44,
+        "vowel_ratio": 0.171875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "0d772360567e0da5bf03ea7b1bf44a5f2c44c6840387df638f8676d89058336a",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "7163a6e74c52ddd0b402ee3494cf8b2b35a8ce3959b211435cb7483e569a9b9f",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V062",
+      "family": "C",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "repeating",
+        "formula": "beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "d69f80416ae38dbbdb4f5b27d87f25fdcb52d7f39cfed9f4097185f024ea32e9",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 8,
+        "vowel_count": 41,
+        "vowel_ratio": 0.16015625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "c517bfcff4d002afb7f16f760213dce806e0b4082ea29e9e8b89eaa2bed5bcca",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "d6793339cba1036eaf2cc977c5a8e2ebbe81e1807316d76b88963fa0a3298fa8",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V063",
+      "family": "C",
+      "params": {
+        "key": "CAUSALITY",
+        "stream": "repeating",
+        "formula": "variant_beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "0a68e405479845902a78fa889a91e855ce3fad6300d644a340c28c64b8879e96",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 16,
+        "vowel_count": 58,
+        "vowel_ratio": 0.2265625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "c2347a355cdc8c9f56a91a72451c63f4433a56296e9262d6c7f7bb28c5c76a9e",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "e35e31d277dcde2c6eeae4d090a3fedec909efe648dc2b9b1bc1ee5c7066ac88",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V064",
+      "family": "C",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "repeating",
+        "formula": "vigenere_add",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "85a43b36c88d358a348f5f36fa1cb92a17f1602de5dc2675d1206979c6b9b82a",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 5,
+        "vowel_count": 34,
+        "vowel_ratio": 0.1328125,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "9d03a46f4d5ca9a383b40ce45642c1120628b30c6e90fc38c16b973fdd9cf278",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "da112d0d372902905db8c6741e13386a5bf6eb4d0ad59ad3103eb188255b202b",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V065",
+      "family": "C",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "repeating",
+        "formula": "beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "cf9e30fb49b61fea19097393e927e6a75931363a055da3eee3d2ae9c076a0c34",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 9,
+        "vowel_count": 44,
+        "vowel_ratio": 0.171875,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "30560f16b031f92bbdfc2bbd1c5761f3e70ca8359aa1d8034176ebb34032368d",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "1cacc46a093b932395c9f573bbb35eb6bfb49a7e17cce11ff90aa95cb75f41b5",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    },
+    {
+      "variant_id": "V066",
+      "family": "C",
+      "params": {
+        "key": "THESEEDISPLANTED",
+        "stream": "repeating",
+        "formula": "variant_beaufort",
+        "selector_shift": "rank_added_to_keystream"
+      },
+      "output_sha256": "c9f4b64142ccbaf0d9390b32e9c288fa71a5cc9c4e716f33a423cc9f573bd61b",
+      "output_length": 256,
+      "score": {
+        "digraph_count": 11,
+        "vowel_count": 57,
+        "vowel_ratio": 0.22265625,
+        "passes_plaintext_score_gate": false
+      },
+      "materials": {
+        "sha256_output": {
+          "material_fingerprint_sha256": "7bcd89e5478eb82bc2b57efd89942b13899b9e4909c2ce811ebc255ac589d5d1",
+          "valid_scalar": true,
+          "hits": []
+        },
+        "sha256_reversed_output": {
+          "material_fingerprint_sha256": "1fb91bb51f40d99dd2bef9bbb0a56b9399903b0425212541bc819c59818f7be3",
+          "valid_scalar": true,
+          "hits": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "agent": "B07",
+  "experiment": "074-oracle-recheck-2026-11-29",
+  "assignment": "Prime-basics reinsertion I: placement of {2,3,5,7} into TAIL[49:285]+TAIL[334:570], offsets preserved",
+  "oracle_used": "oracle_verified (B02, control-verified)",
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "serializations": [
+    "compressed",
+    "uncompressed"
+  ],
+  "positive_control": {
+    "key": "1 (32-byte big-endian)",
+    "derived": {
+      "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"
+    },
+    "expected": {
+      "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"
+    },
+    "pass": true
+  },
+  "source": {
+    "tail570_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "spans": [
+      [
+        49,
+        285
+      ],
+      [
+        334,
+        570
+      ]
+    ],
+    "removed_blocks": [
+      [
+        0,
+        49
+      ],
+      [
+        285,
+        334
+      ]
+    ],
+    "retained_length": 472,
+    "prime_basics": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "basic_letters_a1_to_i9": [
+      "b",
+      "c",
+      "e",
+      "g"
+    ]
+  },
+  "scalar_forms": [
+    "sha256",
+    "double_sha256",
+    "sha256_reversed_bytes"
+  ],
+  "material_forms": [
+    "letter_ascii",
+    "digit_ascii"
+  ],
+  "counts": {
+    "rules": 8,
+    "materials": 16,
+    "scalars_checked": 48,
+    "addresses_derived": 96,
+    "hits": 0
+  },
+  "records": [
+    {
+      "rule": "R1_both",
+      "family": "R1",
+      "params": {
+        "blocks": "both"
+      },
+      "output_length": 511,
+      "output_sha256": "eef27b9cb2254f7b5e592f7d2a36e3c199c2d27a7ce7918055be947dde37b51e",
+      "inserted_symbols": 0,
+      "reinserted_removed_symbols": 39,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 511,
+          "material_sha256": "eef27b9cb2254f7b5e592f7d2a36e3c199c2d27a7ce7918055be947dde37b51e",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 511,
+          "material_sha256": "134a2430b2150ce6ec7606fe68f9e6a5216e3a5a29462ffb3fdfc537486eb22c",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    },
+    {
+      "rule": "R1_first",
+      "family": "R1",
+      "params": {
+        "blocks": "first"
+      },
+      "output_length": 496,
+      "output_sha256": "5d42a3a7c30363be3480436b5defe0c7cebc6c13a3ffab61aa805147f086bca6",
+      "inserted_symbols": 0,
+      "reinserted_removed_symbols": 24,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 496,
+          "material_sha256": "5d42a3a7c30363be3480436b5defe0c7cebc6c13a3ffab61aa805147f086bca6",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 496,
+          "material_sha256": "757beab7357ce12ccbb4e8ffefb92f44209461ec15d7d1bbef69a47e1804f999",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    },
+    {
+      "rule": "R1_second",
+      "family": "R1",
+      "params": {
+        "blocks": "second"
+      },
+      "output_length": 487,
+      "output_sha256": "d843fe3970126268ff8e3a10480161d498cf4954bfe533ab03978d09b3520ed1",
+      "inserted_symbols": 0,
+      "reinserted_removed_symbols": 15,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 487,
+          "material_sha256": "d843fe3970126268ff8e3a10480161d498cf4954bfe533ab03978d09b3520ed1",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 487,
+          "material_sha256": "b38349f9350f21d0b77639e4d80cc46c61924b3229fb88276dc0d886b0ff4efa",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    },
+    {
+      "rule": "R2_junction",
+      "family": "R2",
+      "params": {
+        "where": "junction"
+      },
+      "output_length": 476,
+      "output_sha256": "bbd11b864a5148658babd29629644cc5d09dc8f156d42c4b185f2b381570bd03",
+      "inserted_symbols": 4,
+      "reinserted_removed_symbols": 0,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 476,
+          "material_sha256": "bbd11b864a5148658babd29629644cc5d09dc8f156d42c4b185f2b381570bd03",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 476,
+          "material_sha256": "2a76926514e943038689516d21ed8f23b36efe8ea0dfb661086287d09197650d",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    },
+    {
+      "rule": "R2_start",
+      "family": "R2",
+      "params": {
+        "where": "start"
+      },
+      "output_length": 476,
+      "output_sha256": "ba55f735887206fb28b90f5abddf0186ae9f62ebacc2c021f9bad3042426a723",
+      "inserted_symbols": 4,
+      "reinserted_removed_symbols": 0,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 476,
+          "material_sha256": "ba55f735887206fb28b90f5abddf0186ae9f62ebacc2c021f9bad3042426a723",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 476,
+          "material_sha256": "9f0340092cd98d0a26127d4c7e7bfd75a2e8a6d3ee381b6b8b41e5522e99fe8e",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    },
+    {
+      "rule": "R2_end",
+      "family": "R2",
+      "params": {
+        "where": "end"
+      },
+      "output_length": 476,
+      "output_sha256": "c25d2730abbb9ffb8abfa763049a881bb1a4e4ee10acb75ff7e78afdad27aced",
+      "inserted_symbols": 4,
+      "reinserted_removed_symbols": 0,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 476,
+          "material_sha256": "c25d2730abbb9ffb8abfa763049a881bb1a4e4ee10acb75ff7e78afdad27aced",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 476,
+          "material_sha256": "5806827bcfa5ee5d2cc8e5a7e9d29c437dbc1071f299239f55cd9b3bfa8bc660",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    },
+    {
+      "rule": "R3_base1",
+      "family": "R3",
+      "params": {
+        "base": 1
+      },
+      "output_length": 476,
+      "output_sha256": "a05cead705baab7be6278103044085e249db13d3b915e746b6ce89afcc37aef8",
+      "inserted_symbols": 4,
+      "reinserted_removed_symbols": 0,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 476,
+          "material_sha256": "a05cead705baab7be6278103044085e249db13d3b915e746b6ce89afcc37aef8",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 476,
+          "material_sha256": "22b78e2555807277c947324b97b972ab0b5a10a59f3873baa98eb8e863a4f307",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    },
+    {
+      "rule": "R3_base0",
+      "family": "R3",
+      "params": {
+        "base": 0
+      },
+      "output_length": 476,
+      "output_sha256": "12c9e29bc84931732dd51ddb453469953e911fcfcff9041a82a4e12caf836699",
+      "inserted_symbols": 4,
+      "reinserted_removed_symbols": 0,
+      "materials": [
+        {
+          "material": "letter_ascii",
+          "length": 476,
+          "material_sha256": "12c9e29bc84931732dd51ddb453469953e911fcfcff9041a82a4e12caf836699",
+          "scalars_checked": 3
+        },
+        {
+          "material": "digit_ascii",
+          "length": 476,
+          "material_sha256": "215c269db0d32059f17c308ed11e44001009cc616142bd12dbb0cf238698271a",
+          "scalars_checked": 3
+        }
+      ],
+      "material_count": 2
+    }
+  ],
+  "hits": []
+}

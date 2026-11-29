@@ -1,0 +1,73 @@
+{
+  "experiment": "074-oracle-recheck-2026-11-29",
+  "agent": "B09",
+  "assignment": "Regression probe for the analyze_salphaseion.py digit-stream slice correction [194:764] -> [195:765]",
+  "sources": {
+    "primary_capture": "raw/web/live/salphaseion/response.bin",
+    "region_map": "experiments/sal_final_search/sal_regions.json",
+    "analysis_script": "scripts/analyze_salphaseion.py",
+    "authority": "sal_regions.json registry -> A07 byte-for-byte re-derivation in experiment 073 -> CI run 46272963883 confirmation -> this fix in experiment 074"
+  },
+  "compact_length": 1075,
+  "slices": {
+    "analyze_salphaseion_digit_stream_source_slice": [
+      195,
+      765
+    ],
+    "corrected_registry_slice": [
+      195,
+      765
+    ],
+    "old_slice": [
+      194,
+      764
+    ],
+    "lead91_slice": [
+      0,
+      91
+    ]
+  },
+  "streams": {
+    "LEAD91": {
+      "length": 91,
+      "raw_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "expected_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+    },
+    "TAIL570_from_source_slice": {
+      "length": 570,
+      "raw_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "expected_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+    },
+    "TAIL570_registry_slice": {
+      "length": 570,
+      "raw_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+    },
+    "digit_stream_old_slice": {
+      "length": 570,
+      "raw_sha256": "b1a6cd2090df56f94fcc0a82789647ee3418d740f9e0b409906b1a41313c64b5",
+      "differs_from_corrected": true,
+      "differing_positions_vs_corrected": 496,
+      "first_differing_position_vs_corrected": 0
+    }
+  },
+  "checks": {
+    "compact_length_is_1075": true,
+    "source_slice_is_corrected_registry_slice": true,
+    "source_slice_matches_registry_token_range": true,
+    "lead91_length": true,
+    "lead91_sha256_matches_a07_ci_confirmed": true,
+    "lead91_matches_registry_raw_and_sha256": true,
+    "lead91_slice_matches_registry_token_range": true,
+    "tail570_from_source_slice_length": true,
+    "tail570_from_source_slice_sha256_matches_a07_ci_confirmed": true,
+    "tail570_from_source_slice_matches_registry_raw_and_sha256": true,
+    "tail570_registry_slice_sha256_matches_a07_ci_confirmed": true,
+    "old_slice_length_also_570_so_length_alone_cannot_catch_it": true,
+    "old_slice_sha256_differs_from_a07_ci_confirmed": true,
+    "old_slice_differs_from_corrected_slice": true,
+    "old_slice_prepends_mid104_final_character": true,
+    "old_slice_drops_tail570_final_character": true
+  },
+  "failures": [],
+  "status": "PASS"
+}
