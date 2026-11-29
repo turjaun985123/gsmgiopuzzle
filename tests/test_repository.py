@@ -3,8 +3,27 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from scripts.paths import MANIFESTS, RAW
+from scripts.paths import MANIFESTS, RAW, ROOT
 from scripts.provenance import sha256_of
+
+
+def _resolve_manifest_path(recorded: str) -> Path:
+    """Resolve a manifest path portably.
+
+    Historical manifest entries record absolute paths from the capture
+    machine (e.g. /home/kali/gsmgiopuzzle/raw/...). If such a path does not
+    exist locally, re-anchor its `raw/...` suffix at this repository root.
+    Relative entries are resolved against the repository root as well.
+    """
+    path = Path(recorded)
+    if path.exists():
+        return path
+    parts = path.parts
+    if "raw" in parts:
+        return ROOT.joinpath(*parts[parts.index("raw"):])
+    if not path.is_absolute():
+        return ROOT / path
+    return path
 
 
 def test_manifest_hashes_match_files() -> None:
@@ -16,7 +35,7 @@ def test_manifest_hashes_match_files() -> None:
             if not line.strip():
                 continue
             record = json.loads(line)
-            path = Path(record["path"])
+            path = _resolve_manifest_path(record["path"])
             assert path.exists(), f"missing {path}"
             assert sha256_of(path) == record["sha256"], f"hash mismatch {path}"
 

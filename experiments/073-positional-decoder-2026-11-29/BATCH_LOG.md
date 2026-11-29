@@ -21,3 +21,4 @@
 - `results/` — empty until CI runs
 
 | 2026-11-29 20:26 | CI run 46272777030 FAILED at Install step only: `pip install -e .` — pre-existing flat-layout setuptools error (multiple top-level packages raw/derived/experiments); no test/probe ran. Fix round 1: CI installs pyproject dependencies directly |
+| 2026-11-29 20:27 | CI run 46272841574: Install PASS, Repository tests FAIL (pre-existing): all 280 raw_manifest.jsonl paths are absolute /home/kali/... from the capture machine, test used them literally. Fix round 2: test resolves raw/... suffix at repo root (same files, same hash checks). Probes were skipped, not failed |
