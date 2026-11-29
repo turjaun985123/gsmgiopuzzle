@@ -69,6 +69,7 @@ with CI-verified statements.
 | Batch | Experiment | Focus | Agents | CI | Result |
 |---|---|---|---|---|---|
 | 001 | 073-positional-decoder-2026-11-29 | Primary-supported positional decoder on even256 / paired source, using exact TAIL source spans and residual order signal | 10 | run 46272963883: tests PASS, all 9 probes ran, hits=0; A10 k=2 oracle vector FAIL (integrity item) | closed — all negative (provisional pending oracle cross-check); NOT a wave |
+| 002 | 074-oracle-recheck-2026-11-29 | Priority-0 oracle cross-check (pubkey-byte level), verified-oracle recheck of all Batch 001 families, prime-basics reinsertion, analyze_salphaseion slice fix | 10 | pending | written, awaiting CI — files: `experiments/074-oracle-recheck-2026-11-29/{REPORT.md, CONTINUE.md, BATCH_LOG.md, agents/B01–B10.md, scripts/oracle_verified.py + b01–b10 probes}`; Priority-0 leaning (UNVERIFIED): embedded k=2 vector wrong, stdlib derivation correct; 528 Batch 001 materials rechecked; B07 8 rules / B08 30 non-vacuous ops new; no promising discovery pre-CI |
 
 A batch is promoted to a "wave" in this register only when its REPORT.md
 records a promising discovery verified in CI (exact gate progress, a new

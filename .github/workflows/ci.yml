@@ -37,24 +37,35 @@ jobs:
       - name: Repository tests
         run: python -m pytest tests/test_repository.py -q
 
-      - name: Run Experiment 073 probes in parallel (Batch 001)
+      - name: Run probes phase 1 in parallel (073 A10 + 074 except census)
         if: always()
         run: |
           pids=""
-          for probe in experiments/073-*/scripts/*.py; do
-            echo "=== $probe ==="
-            python "$probe" > "/tmp/$(basename "$probe").log" 2>&1 &
+          run_probe() {
+            echo "=== $1 ==="
+            python "$1" > "/tmp/$(basename "$1").log" 2>&1 &
             pids="$pids $!"
+          }
+          run_probe experiments/073-positional-decoder-2026-11-29/scripts/a10_oracle_audit.py
+          for probe in experiments/074-*/scripts/*.py; do
+            [ "$(basename "$probe")" = "b10_controls_census.py" ] && continue
+            run_probe "$probe"
           done
           status=0
           for pid in $pids; do wait "$pid" || status=1; done
-          for log in /tmp/a*.py.log; do echo "----- $log -----"; cat "$log"; done
+          for log in /tmp/*.py.log; do echo "----- $log -----"; cat "$log"; done
           exit $status
+
+      - name: Run census phase 2 (074 B10, after recheck reports exist)
+        if: always()
+        run: python experiments/074-oracle-recheck-2026-11-29/scripts/b10_controls_census.py
 
       - name: Upload probe result reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: experiment-073-results
-          path: experiments/073-*/results/*.json
+          name: experiment-073-074-results
+          path: |
+            experiments/073-*/results/*.json
+            experiments/074-*/results/*.json
           if-no-files-found: warn

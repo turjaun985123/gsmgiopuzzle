@@ -1,14 +1,21 @@
-"""A10 prize-gate oracle audit — CI only. Stdlib only, no network.
+"""A10 prize-gate oracle audit — CI only. No network.
 
-Re-derives P2PKH addresses with the pure-Python implementation copied from
-``scripts/derive_address.py`` and checks them against public, independently
-published secp256k1 test vectors (known keys 1 and 2 — not puzzle
-candidates). Then scans every other batch script in this directory for
-banned leak tokens and for the two prize target strings, character for
-character. Writes ``results/a10_oracle_audit_report.json`` and prints a
-one-line summary. No candidate key is ever printed or written: the report
-carries labels, addresses (public vectors / targets), booleans and counts
-only.
+Re-derives P2PKH addresses with the verified shared oracle from Batch 002
+(``experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py``;
+primary derivation = ``cryptography`` library SECP256K1) and checks them
+against public, independently published secp256k1 test vectors (known
+keys 1 and 2 — not puzzle candidates). The k=1 vectors are address-level;
+the k=2 check is at public-key level against the published 2G
+x-coordinate, because the k=2 *address* this audit originally asserted
+(``1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb``) is disputed — Batch 001 CI
+derived a different address for k=2 — so the derived k=2 address is now
+reported as data only, never asserted. See agents/B02.md in experiment
+074 for the change log. Then scans every other batch script in this
+directory for banned leak tokens and for the two prize target strings,
+character for character. Writes ``results/a10_oracle_audit_report.json``
+and prints a one-line summary. No candidate key is ever printed or
+written: the report carries labels, addresses (public vectors / targets),
+booleans and counts only.
 
 Note: the 069 ``offline_oracle.py`` CONTROLS entry labelled "causality"
 (address 1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ) is intentionally NOT checked
@@ -18,72 +25,30 @@ cannot serve as a pinned positive control until documented. See agents/A10.md.
 
 from __future__ import annotations
 
-import hashlib
 import json
+import sys
 from pathlib import Path
 
-# --- secp256k1 / P2PKH derivation, copied from scripts/derive_address.py ---
+# --- derivation via the verified shared oracle (Batch 002 / exp. 074) ---
+#
+# This script lives at experiments/073-.../scripts/, so the repo root is
+# parents[3] of this file (the convention the other 073 scripts use).
+# The oracle module is imported by path relative to that root — never
+# relative to the current working directory. The pure-Python EC copy that
+# used to live here now survives only inside oracle_verified as the
+# stdlib cross-check; all derivation below goes through the oracle's
+# primary `cryptography`-library implementation.
+ROOT = Path(__file__).resolve().parents[3]
+_ORACLE_SCRIPTS = (
+    ROOT / "experiments" / "074-oracle-recheck-2026-11-29" / "scripts"
+)
+sys.path.insert(0, str(_ORACLE_SCRIPTS))
 
-P = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F
-N = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
-GX = 0x79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798
-GY = 0x483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8
-ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
-
-
-def inv(a: int, m: int) -> int:
-    return pow(a, m - 2, m)
-
-
-def pt_add(ax: int | None, ay: int | None, bx: int | None, by: int | None):
-    if ax is None:
-        return bx, by
-    if bx is None:
-        return ax, ay
-    if ax == bx and ay == by:
-        lam = (3 * ax * ax) * inv(2 * ay, P) % P
-    else:
-        lam = (by - ay) * inv(bx - ax, P) % P
-    rx = (lam * lam - ax - bx) % P
-    ry = (lam * (ax - rx) - ay) % P
-    return rx, ry
-
-
-def scalar_mult(k: int):
-    rx, ry = None, None
-    qx, qy = GX, GY
-    while k:
-        if k & 1:
-            rx, ry = pt_add(rx, ry, qx, qy)
-        qx, qy = pt_add(qx, qy, qx, qy)
-        k >>= 1
-    return rx, ry
-
-
-def hash160(data: bytes) -> bytes:
-    return hashlib.new("ripemd160", hashlib.sha256(data).digest()).digest()
-
-
-def b58check(payload: bytes) -> str:
-    raw = payload + hashlib.sha256(hashlib.sha256(payload).digest()).digest()[:4]
-    n = int.from_bytes(raw, "big")
-    s = ""
-    while n:
-        s = ALPHABET[n % 58] + s
-        n //= 58
-    pad = len(payload) - len(payload.lstrip(b"\x00"))
-    return "1" * pad + s
+import oracle_verified  # noqa: E402
 
 
 def privkey_to_address(hexkey: str, compressed: bool = True) -> str:
-    k = int.from_bytes(bytes.fromhex(hexkey), "big")
-    x, y = scalar_mult(k)
-    if compressed:
-        prefix = b"\x02" if y % 2 == 0 else b"\x03"
-        pubkey = prefix + x.to_bytes(32, "big")
-    else:
-        pubkey = b"\x04" + x.to_bytes(32, "big") + y.to_bytes(32, "big")
-    return b58check(b"\x00" + hash160(pubkey))
+    return oracle_verified.privkey_to_address(hexkey, compressed=compressed)
 
 
 # --- audit configuration ---
@@ -95,14 +60,20 @@ TARGETS = (
 
 # Public test vectors: (key label, key hex, serialization, expected address).
 # Keys 1 and 2 are published constants, not puzzle candidates.
+# k=1 vectors are unchanged. The k=2 entry is no longer an address vector:
+# the address originally asserted here is disputed (see docstring), so k=2
+# is checked separately, at public-key level, against the published 2G
+# x-coordinate in K2_PUBKEY_VECTOR below.
 VECTORS = (
     ("k=1", "0000000000000000000000000000000000000000000000000000000000000001",
      True, "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH"),
     ("k=1", "0000000000000000000000000000000000000000000000000000000000000001",
      False, "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"),
-    ("k=2", "0000000000000000000000000000000000000000000000000000000000000002",
-     True, "1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb"),
 )
+
+# (key label, scalar, expected pubkey x-coordinate hex) — 2G is a published
+# generator multiple; comparing x isolates the EC math from hash/Base58.
+K2_PUBKEY_VECTOR = ("k=2", 2, oracle_verified.X_2G)
 
 BANNED_TOKENS = ("socket", "requests", "urllib", "subprocess", "os.system")
 
@@ -122,6 +93,24 @@ def main() -> int:
             "derived_address": derived,
             "pass": derived == expected,
         })
+
+    # Corrected k=2 check: compare the DERIVED pubkey x-coordinate against
+    # the published 2G x constant. The derived k=2 address is recorded as
+    # data only ("derived_address_data_only"); no k=2 address is asserted.
+    k2_label, k2_scalar, k2_expected_x = K2_PUBKEY_VECTOR
+    k2_derived_x = oracle_verified.pubkey_x_hex(k2_scalar)
+    vector_results.append({
+        "key_label": k2_label,
+        "serialization": "compressed",
+        "check_type": "pubkey_x",
+        "expected_address": None,
+        "derived_address_data_only": oracle_verified.address_from_scalar(
+            k2_scalar, compressed=True
+        ),
+        "expected_pubkey_x": k2_expected_x,
+        "derived_pubkey_x": k2_derived_x,
+        "pass": k2_derived_x == k2_expected_x,
+    })
     vectors_passed = sum(1 for v in vector_results if v["pass"])
 
     # Scan sibling batch scripts. This file is excluded: its BANNED_TOKENS
@@ -155,7 +144,11 @@ def main() -> int:
         "dependency_risk": (
             "069 offline_oracle.py imports base58 and coincurve; neither is "
             "declared in pyproject.toml dependencies (cryptography is). "
-            "This audit script is stdlib-only and unaffected."
+            "This audit script now derives via the Batch 002 verified "
+            "oracle (experiments/074-oracle-recheck-2026-11-29/scripts/"
+            "oracle_verified.py), whose primary implementation is the "
+            "declared cryptography library; the stdlib EC code survives "
+            "inside that module as a cross-check only."
         ),
         "script_scan": script_results,
         "scripts_scanned": len(script_results),

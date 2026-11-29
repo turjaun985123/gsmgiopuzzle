@@ -96,7 +96,9 @@ def main(argv: list[str] | None = None) -> int:
     analysis["next103_abba"] = abba_to_ascii(next103) if re.fullmatch(r"[ab]+", next103) else None
 
     # Following 570 symbols over {a..i,o} -> a1z26/hex decode.
-    digit_stream = full[194:764]
+    # Slice corrected to registry [195:765] per experiments 073 (A07, CI-confirmed)
+    # and 074 (B09); authority: experiments/sal_final_search/sal_regions.json.
+    digit_stream = full[195:765]
     analysis["digit_stream_sample"] = digit_stream[:60]
     analysis["digit_stream_a1zhex"] = decode_a1z26_hex(digit_stream)
 
