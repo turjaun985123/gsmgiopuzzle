@@ -299,7 +299,7 @@ def load_blobs() -> dict[str, bytes]:
     if not PHASE3_BLOB_TXT.is_file():
         fail(f"missing phase3 blob text: {PHASE3_BLOB_TXT}")
     blobs["phase3_blob"] = _b64_decode(
-        PHASE3_BLOB_TXT.read_text(encoding="utf-8", "replace"), "phase3_blob"
+        PHASE3_BLOB_TXT.read_text(encoding="utf-8", errors="replace"), "phase3_blob"
     )
 
     if len(blobs) != 8:
