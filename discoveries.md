@@ -1640,3 +1640,50 @@ both orientations of the earlier static-map family. Independent bit/address
 plants and indexing checks pass. This closes that finite hypothesis, not the
 whole dynamic mechanism space. Raw integrity, puzzle tests and all 71 historical
 snapshot file bindings pass. Saved report and tree supersede prior priorities.
+
+
+## Discovery #78 — Corrected k=2 vector provenance; oracle settled
+
+Date: 2026-11-29. Experiment: `experiments/074-oracle-recheck-2026-11-29/`.
+CI runs: 46279662103 and 46279764748 (both SUCCESS).
+
+The Batch 001 A10 oracle audit failure is resolved, and the defective side
+was the embedded known vector, not any derivation implementation. B01's
+CI verdict is
+`embedded_A10_k2_compressed_known_vector_defective_no_implementation_defective`.
+The address the A10 vector set claimed for k=2 (compressed),
+`1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb`, is in fact derived by k=3; the
+compressed address actually derived for k=2 by all three implementations
+is `1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP`. The Batch 001 stdlib derivation was
+therefore correct.
+
+The cross-check was at pubkey-byte level: X (stdlib, copied from the 073
+A10 audit), Y (`cryptography` SECP256K1), and Z (repo
+`scripts/derive_address.py`, address level) agree for all 12 tested scalars
+(k=1..10, k=2^128+1, and sha256("causality") as a scalar) — X/Y compressed
+and uncompressed pubkeys identical for every scalar, and X/Y/Z addresses
+agree in both serializations. B02's verified oracle pins k=2 to the
+published 2G x-coordinate
+`c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5`,
+isolating the EC result from the hash/Base58 pipeline; the fixed A10 audit
+reports vectors 3/3.
+
+Oracle settlement: `oracle_verified.py` (experiment 074) is the single
+permitted derivation path from Batch 003 onward; no new probe may implement
+its own EC math. Batch 001's negatives are no longer provisional: the
+B03–B06 rechecks with the verified oracle cover all 528 Batch 001 materials
+with zero hits — B03: A02 columnar 120 materials / 480 comparisons, A03
+routes 44 materials / 176 comparisons; B04: A04 selector-shift 132
+materials / 528 derivations, plaintext-gate passes 0; B05: A05 bifid2 96
+materials / 192 addresses, A06 numeric 70 materials / 210 keys / 420
+addresses; B06: A07 digitstreams 12 materials / 48 checks, A08 half-split
+54 materials / 216 checks. B10's completeness census is COMPLETE (CI run
+46279764748, after the census scope-picker fix round following run
+46279662103).
+
+Status: corrected k=2 vector provenance `CONFIRMED` (CI-verified);
+Batch 001's 528 materials `VERIFIED NEGATIVE`; oracle settled on
+`oracle_verified.py` (074) as the only permitted derivation path from
+Batch 003 onward. The puzzle is NOT SOLVED.
+
+Reproducible script: `experiments/074-oracle-recheck-2026-11-29/scripts/b01_oracle_crosscheck.py`, `experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py`, `experiments/074-oracle-recheck-2026-11-29/scripts/b03_recheck_a02_a03.py`, `experiments/074-oracle-recheck-2026-11-29/scripts/b04_recheck_a04.py`, `experiments/074-oracle-recheck-2026-11-29/scripts/b05_recheck_a05_a06.py`, `experiments/074-oracle-recheck-2026-11-29/scripts/b06_recheck_a07_a08.py`, `experiments/074-oracle-recheck-2026-11-29/scripts/b10_controls_census.py`; CI reports under `experiments/074-oracle-recheck-2026-11-29/results/`.

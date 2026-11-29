@@ -549,3 +549,49 @@ These observations came from read-only web retrieval and are not yet represented
   the open door and all three primary envelopes; 391 padding-only records.
 - Controls: dynamic same-letter plant, independent address implementation,
   shifted bits versus explicit binary-string indexing and byte identities.
+
+
+### CLM-049 — Batch 002 oracle cross-check and Batch 001 recheck (CI-observed)
+
+- Source: CI runs 46279662103 and 46279764748 (both SUCCESS), dated
+  2026-11-29, and the CI-produced reports under
+  `experiments/074-oracle-recheck-2026-11-29/results/`.
+- What CI ran (run 46279662103): repository tests, the fixed 073 A10 oracle
+  audit, and all experiment 074 probes in phase 1, with the B10 census in a
+  sequential phase 2; all steps succeeded. Run 46279764748 re-ran the set
+  after the B10 census scope-picker fix round and also succeeded.
+- B01 report contents (`b01_oracle_crosscheck_report.json`): verdict field
+  is `embedded_A10_k2_compressed_known_vector_defective_no_implementation_defective`;
+  `agreement.x_y_pubkeys_identical_all_scalars` is true;
+  `agreement.z_addresses_match_x_y_all_scalars` is true; the tested scalar
+  set has 12 entries (k=1..10, k=2^128+1, sha256("causality")).
+- B01 report contents, k=2/k=3 records: for k=2 the X, Y, and Z compressed
+  addresses are all `1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP` and the pubkey
+  x-coordinate is
+  `c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5`;
+  the A10-claimed k=2 compressed address
+  `1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb` does not match X/Y/Z at k=2
+  (`claimed_matches_x_y_z_at_k2` is false), and the report's
+  `claimed_address_actually_derived_by_tested_scalars` list contains
+  exactly `k=3`, whose X/Y/Z compressed addresses are all
+  `1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb`.
+- B02 report contents: the `oracle_verified.py` self-check passes, the
+  k=1..10 agreement sweep is all true, and k=2 is pinned to the published
+  2G x-coordinate `c6047f…709ee5` above; the fixed A10 audit reports
+  vectors 3/3.
+- Recheck report contents (hits in every case 0): B03 — A02 120 materials /
+  480 comparisons, A03 44 materials / 176 comparisons; B04 — A04 132
+  materials / 528 derivations, plaintext-gate passes 0; B05 — A05 96
+  materials / 192 addresses, A06 70 materials / 210 keys / 420 addresses;
+  B06 — A07 12 materials / 48 checks, A08 54 materials / 216 checks. The
+  rechecked Batch 001 total is 528 materials.
+- B10 report contents: in run 46279662103 the census was INCOMPLETE, with
+  all four recheck reports present and controls passing; the sole unmatched
+  family was A05, because the census scope picker selected
+  `controls.a05_bifid_roundtrip` instead of `families.a05_bifid2.counts`
+  (materials 96, addresses_derived 192, both correct in B05's report). In
+  run 46279764748, after the scope-picker fix, the census verdict is
+  COMPLETE.
+- Status: the CI runs and the report contents above are `CONFIRMED` as
+  observed facts. Any interpretation of these facts is recorded separately
+  in `discoveries.md` (Discovery #78), not in this entry.

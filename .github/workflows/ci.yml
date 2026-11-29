@@ -51,21 +51,28 @@ jobs:
             [ "$(basename "$probe")" = "b10_controls_census.py" ] && continue
             run_probe "$probe"
           done
+          for probe in experiments/075-*/scripts/*.py; do
+            [ "$(basename "$probe")" = "c10_oracle_guard_census.py" ] && continue
+            run_probe "$probe"
+          done
           status=0
           for pid in $pids; do wait "$pid" || status=1; done
           for log in /tmp/*.py.log; do echo "----- $log -----"; cat "$log"; done
           exit $status
 
-      - name: Run census phase 2 (074 B10, after recheck reports exist)
+      - name: Run census phase 2 (074 B10, then 075 C10)
         if: always()
-        run: python experiments/074-oracle-recheck-2026-11-29/scripts/b10_controls_census.py
+        run: |
+          python experiments/074-oracle-recheck-2026-11-29/scripts/b10_controls_census.py
+          python experiments/075-digitstream-blobs-2026-11-29/scripts/c10_oracle_guard_census.py
 
       - name: Upload probe result reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: experiment-073-074-results
+          name: experiment-073-074-075-results
           path: |
             experiments/073-*/results/*.json
             experiments/074-*/results/*.json
+            experiments/075-*/results/*.json
           if-no-files-found: warn

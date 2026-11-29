@@ -434,3 +434,11 @@ records are noise. Independent dynamic/indexing/address controls pass.
 Status: `NEGATIVE IN FIXED SCOPE`. The 1,776 packed bitstreams fall outside the
 completed static-map family; this is an additional finite dynamic family, not an
 exhaustive census. New bit orders, cipher paths or placements need new evidence.
+
+## Dead End #47 — Prime-basics reinsertion / zeroing at the 074 enumerated sets (B07/B08 closure)
+
+Date: 2026-11-29. Experiments: `074-oracle-recheck-2026-11-29` (agents B07/B08), closure audit `075-digitstream-blobs-2026-11-29` (agent C07). CI runs: `46279662103` + `46279764748` — SUCCESS.
+
+- B07 prime reinsertion: 8 rules / 16 materials / 48 scalars / 96 derived addresses (both targets, both serializations, verified oracle) — hits 0, positive control PASS. The B07 CI JSON records no plaintext score, best-score, or prefix-match field, so no near-miss metric exists for this family; the negative is uniform at the enumerated set.
+- B08 zeroing + yin-yang: 42 enumerated operations (12 vacuous by construction, 30 testable) / 29 distinct streams / 58 materials / 116 address checks — hits 0, positive control PASS, all 58 materials valid scalars. The pre-registered yin-yang observable (≥1 zeroed char, even length, exactly equal A1Z26 half-sums) was reached by 0 operations: of the 25 operations recording half-sums, 0 pairs are equal; absolute half-sum differences range 82–260 (min 82 at `tail_spans472/V_value_prime_basic/delete`, pair [652, 734]; median 158; mean 163.76), and the closest relative difference is ≈2.91% (`bifid570/P_pos_prime_basics_base1/zero_char`, pair [2317, 2186]). No near-equality tail exists in the recorded distribution.
+- Status: `CLOSED` at the enumerated sets. Closure scope, exactly: B07's 8 rules / B08's 42 ops at their enumerated sets are closed; this does not close prime-basics interpretations outside those enumerated sets.

@@ -84,4 +84,4 @@ gives `TAIL[49:285] + TAIL[334:570]`; those spans must keep their source
 offsets. Before proposing a decoding rule, an agent must state how it uses
 source position and why its key, index base, and period follow from primary
 instructions. Indices are **not** reset after diagnostic cuts.
-| 003 | 075-digitstream-blobs-2026-11-29 | Wrong-stream ([194:764]) rerun + digit-stream/final-blob branch + prime-basics closure | 10 | pending | running |
+| 003 | 075-digitstream-blobs-2026-11-29 | Wrong-stream ([194:764]) rerun + digit-stream/final-blob branch + prime-basics closure | 10 | pending | written, awaiting CI — 10/10 agents ran; files: `experiments/075-digitstream-blobs-2026-11-29/{REPORT.md, CONTINUE.md, BATCH_LOG.md, agents/C01–C10.md, scripts/c01–c10 (9 probes; C08 records-only)}`; root appends discoveries #78 / evidence CLM-049 / dead_ends #47; C02 changed conclusions are value-only (NO new decoding step); declared scope: C04 392 combos / 156 attempts, C05 640 outputs, C06 1 included combination / 12 attempts; no promising discovery pre-CI |
