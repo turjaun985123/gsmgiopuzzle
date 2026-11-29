@@ -287,7 +287,7 @@ def load_blobs() -> dict[str, bytes]:
     if not TEXTAREA1_TXT.is_file():
         fail(f"missing textarea_1 transcription: {TEXTAREA1_TXT}")
     blobs["cosmic_textarea1"] = _b64_decode(
-        TEXTAREA1_TXT.read_text(encoding="utf-8", "replace"), "cosmic_textarea1"
+        TEXTAREA1_TXT.read_text(encoding="utf-8", errors="replace"), "cosmic_textarea1"
     )
 
     registry = json.loads(REGIONS.read_text(encoding="utf-8"))

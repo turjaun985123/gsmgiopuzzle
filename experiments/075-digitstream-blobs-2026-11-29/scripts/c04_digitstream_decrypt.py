@@ -323,6 +323,15 @@ def b64decode_strict(text: str, label: str) -> bytes:
         fail(f"{label}: base64 decode failed: {exc}")
 
 
+def b64decode_padded(text: str) -> bytes:
+    """Decode a base64 string whose length is not a multiple of 4 by adding
+    the missing padding. Used only for B6: the literal A+B concatenation is
+    127 chars, so strict decoding is arithmetically impossible; the padded
+    decode lets the applicability logic record it as not block-aligned
+    instead of aborting the whole probe."""
+    return base64.b64decode(text + "=" * (-len(text) % 4), validate=True)
+
+
 def build_blobs(regions: dict) -> list[dict]:
     blobs: list[dict] = []
 
@@ -389,10 +398,12 @@ def build_blobs(regions: dict) -> list[dict]:
     add("B5_blob128_AzB", "Small-blob assembly A+z+B (region BLOB128)",
         "experiments/sal_final_search/sal_regions.json BLOB128 (base64-decoded)",
         b64decode_strict(frag_a + z_blob + frag_b, "B5 blob128"))
-    add("B6_blob127_AB_literal", "Small-blob literal concatenation A+B",
+    add("B6_blob127_AB_literal", "Small-blob literal concatenation A+B "
+        "(127 base64 chars — non-canonical length, padded decode; "
+        "applicability logic records it as not block-aligned)",
         "experiments/sal_final_search/sal_regions.json R3B64A_63+R4B64B_64 "
         "(base64-decoded)",
-        b64decode_strict(frag_a + frag_b, "B6 blob127"))
+        b64decode_padded(frag_a + frag_b))
     add("B7_fragment_B64B", "Textarea base64 fragment B alone",
         "experiments/sal_final_search/sal_regions.json R4B64B_64 "
         "(base64-decoded)",

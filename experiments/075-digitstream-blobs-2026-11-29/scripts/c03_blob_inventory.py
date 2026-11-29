@@ -169,7 +169,7 @@ def main() -> int:
                 "Assembly frag1 + 'z' separator + frag2: 96 bytes, 80 ct, block-aligned")
 
     # p32 lock: Salted__ base64 starting at phase3.2.txt line 11 + following line
-    p32_lines = (ROOT / "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase3-assets/phase3.2.txt").read_text().splitlines()
+    p32_lines = (ROOT / "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase3-assets/phase3.2.txt").read_bytes().decode("utf-8", "replace").splitlines()
     start = next(i for i, ln in enumerate(p32_lines) if "U2FsdGVkX1" in ln)
     p32_b64 = p32_lines[start].strip() + p32_lines[start + 1].strip()
     p32 = add_decoded("decoded:p32_lock", b64_decode_padded(p32_b64),
