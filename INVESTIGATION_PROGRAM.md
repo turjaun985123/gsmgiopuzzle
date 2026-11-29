@@ -68,8 +68,8 @@ with CI-verified statements.
 
 | Batch | Experiment | Focus | Agents | CI | Result |
 |---|---|---|---|---|---|
-| 001 | 073-positional-decoder-2026-11-29 | Primary-supported positional decoder on even256 / paired source, using exact TAIL source spans and residual order signal | 10 | run 46272963883: tests PASS, all 9 probes ran, hits=0; A10 k=2 oracle vector FAIL (integrity item) | closed — all negative (provisional pending oracle cross-check); NOT a wave |
-| 002 | 074-oracle-recheck-2026-11-29 | Oracle cross-check (Priority-0) + verified recheck of all Batch 001 families + prime-basics reinsertion | 10 | run 46279662103 SUCCESS (17s): Priority-0 settled (vector defective, derivation correct); rechecks all hits=0; census fix round pending | closing — verified negatives; NOT a wave |
+| 001 | 073-positional-decoder-2026-11-29 | Primary-supported positional decoder on even256 / paired source, using exact TAIL source spans and residual order signal | 10 | run 46272963883: tests PASS, all 9 probes ran, hits=0; A10 k=2 oracle vector FAIL (integrity item) | closed — all negative (oracle cross-check settled in Batch 002 — negatives VERIFIED); NOT a wave |
+| 002 | 074-oracle-recheck-2026-11-29 | Oracle cross-check (Priority-0) + verified recheck of all Batch 001 families + prime-basics reinsertion | 10 | runs 46279662103 + 46279764748 SUCCESS: Priority-0 settled (vector defective, derivation correct); rechecks all hits=0; census COMPLETE | closed — Batch 001 negatives VERIFIED; NOT a wave |
 
 A batch is promoted to a "wave" in this register only when its REPORT.md
 records a promising discovery verified in CI (exact gate progress, a new
@@ -84,3 +84,4 @@ gives `TAIL[49:285] + TAIL[334:570]`; those spans must keep their source
 offsets. Before proposing a decoding rule, an agent must state how it uses
 source position and why its key, index base, and period follow from primary
 instructions. Indices are **not** reset after diagnostic cuts.
+| 003 | 075-digitstream-blobs-2026-11-29 | Wrong-stream ([194:764]) rerun + digit-stream/final-blob branch + prime-basics closure | 10 | pending | running |

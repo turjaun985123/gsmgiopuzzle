@@ -2,7 +2,7 @@
   "agent": "B10",
   "experiment": "074-oracle-recheck-2026-11-29",
   "task": "controls for B07/B08 rule types + completeness census",
-  "created_utc": "2026-11-29T15:39:59.748581+00:00",
+  "created_utc": "2026-11-29T15:41:05.047075+00:00",
   "errors": [],
   "controls": {
     "mapping": {
@@ -250,18 +250,23 @@
         "metrics": {
           "materials": {
             "expected": 96,
-            "found_values": [],
-            "matched": false,
-            "matched_path": null
+            "found_values": [
+              96
+            ],
+            "matched": true,
+            "matched_path": "counts.materials"
           },
           "addresses": {
             "expected": 192,
-            "found_values": [],
-            "matched": false,
-            "matched_path": null
+            "found_values": [
+              192,
+              384
+            ],
+            "matched": true,
+            "matched_path": "counts.addresses_derived"
           }
         },
-        "matched": false
+        "matched": true
       },
       "A06": {
         "recheck_agent": "B05",
@@ -339,11 +344,11 @@
     },
     "reports_present": 4,
     "reports_expected": 4,
-    "verdict": "INCOMPLETE",
+    "verdict": "COMPLETE",
     "verdict_rule": "COMPLETE only if all four B03-B06 recheck reports are present and every itemised count matches the Batch 001 declared/CI counts."
   },
   "overall": {
     "controls_pass": true,
-    "census_verdict": "INCOMPLETE"
+    "census_verdict": "COMPLETE"
   }
 }
