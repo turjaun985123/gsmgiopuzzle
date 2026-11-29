@@ -1,0 +1,408 @@
+{
+  "agent": "C07",
+  "all_assertions_pass": true,
+  "assignment": "Prime-basics closure audit of 074 B07/B08 from CI JSONs only",
+  "b07": {
+    "counts": {
+      "addresses_derived": 96,
+      "hits": 0,
+      "materials": 16,
+      "rules": 8,
+      "scalars_checked": 48
+    },
+    "hits_recorded": 0,
+    "inserted_symbols_distribution": {
+      "max": 4,
+      "mean": 2.5,
+      "median": 4.0,
+      "min": 0,
+      "n": 8,
+      "values_sorted": [
+        0,
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "output_length_distribution": {
+      "max": 511,
+      "mean": 484.25,
+      "median": 476.0,
+      "min": 476,
+      "n": 8,
+      "values_sorted": [
+        476,
+        476,
+        476,
+        476,
+        476,
+        487,
+        496,
+        511
+      ]
+    },
+    "per_rule": [
+      {
+        "inserted_symbols": 0,
+        "material_count": 2,
+        "output_length": 511,
+        "reinserted_removed_symbols": 39,
+        "rule": "R1_both"
+      },
+      {
+        "inserted_symbols": 0,
+        "material_count": 2,
+        "output_length": 496,
+        "reinserted_removed_symbols": 24,
+        "rule": "R1_first"
+      },
+      {
+        "inserted_symbols": 0,
+        "material_count": 2,
+        "output_length": 487,
+        "reinserted_removed_symbols": 15,
+        "rule": "R1_second"
+      },
+      {
+        "inserted_symbols": 4,
+        "material_count": 2,
+        "output_length": 476,
+        "reinserted_removed_symbols": 0,
+        "rule": "R2_junction"
+      },
+      {
+        "inserted_symbols": 4,
+        "material_count": 2,
+        "output_length": 476,
+        "reinserted_removed_symbols": 0,
+        "rule": "R2_start"
+      },
+      {
+        "inserted_symbols": 4,
+        "material_count": 2,
+        "output_length": 476,
+        "reinserted_removed_symbols": 0,
+        "rule": "R2_end"
+      },
+      {
+        "inserted_symbols": 4,
+        "material_count": 2,
+        "output_length": 476,
+        "reinserted_removed_symbols": 0,
+        "rule": "R3_base1"
+      },
+      {
+        "inserted_symbols": 4,
+        "material_count": 2,
+        "output_length": 476,
+        "reinserted_removed_symbols": 0,
+        "rule": "R3_base0"
+      }
+    ],
+    "positive_control_pass": true,
+    "reinserted_removed_symbols_distribution": {
+      "max": 39,
+      "mean": 9.75,
+      "median": 0.0,
+      "min": 0,
+      "n": 8,
+      "values_sorted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        24,
+        39
+      ]
+    },
+    "score_fields_note": "The B07 JSON contains no plaintext score, best-score, prefix-match or per-address field; no score distribution exists to extract.",
+    "score_fields_present": false
+  },
+  "b08": {
+    "closest_pair_by_abs_diff": {
+      "abs_diff": 82,
+      "half_sums_a1z26": [
+        652,
+        734
+      ]
+    },
+    "closest_pair_by_relative_diff": {
+      "half_sums_a1z26": [
+        2317,
+        2186
+      ],
+      "relative_diff": 0.029092
+    },
+    "counts": {
+      "address_checks": 116,
+      "distinct_materials": 58,
+      "distinct_streams": 29,
+      "enumerated_operations": 42,
+      "hits": 0,
+      "nonvacuous_operations": 30,
+      "vacuous_operations": 12,
+      "yinyang_reached_operations": 0
+    },
+    "equal_half_sum_pairs": 0,
+    "half_sum_abs_diff_distribution": {
+      "max": 260,
+      "mean": 163.76,
+      "median": 158,
+      "min": 82,
+      "n": 25,
+      "values_sorted": [
+        82,
+        131,
+        132,
+        140,
+        141,
+        141,
+        142,
+        142,
+        143,
+        144,
+        157,
+        158,
+        158,
+        163,
+        165,
+        167,
+        171,
+        182,
+        184,
+        186,
+        195,
+        195,
+        205,
+        210,
+        260
+      ]
+    },
+    "half_sum_pairs": [
+      [
+        1600,
+        1340
+      ],
+      [
+        1672,
+        1467
+      ],
+      [
+        1653,
+        1486
+      ],
+      [
+        1662,
+        1467
+      ],
+      [
+        1643,
+        1486
+      ],
+      [
+        1670,
+        1486
+      ],
+      [
+        1668,
+        1486
+      ],
+      [
+        1684,
+        1474
+      ],
+      [
+        1672,
+        1486
+      ],
+      [
+        1669,
+        1474
+      ],
+      [
+        1657,
+        1486
+      ],
+      [
+        652,
+        734
+      ],
+      [
+        621,
+        765
+      ],
+      [
+        1875,
+        1710
+      ],
+      [
+        1874,
+        1711
+      ],
+      [
+        2323,
+        2181
+      ],
+      [
+        2318,
+        2186
+      ],
+      [
+        2322,
+        2181
+      ],
+      [
+        2317,
+        2186
+      ],
+      [
+        2344,
+        2186
+      ],
+      [
+        2344,
+        2186
+      ],
+      [
+        2328,
+        2185
+      ],
+      [
+        2327,
+        2186
+      ],
+      [
+        2327,
+        2185
+      ],
+      [
+        2326,
+        2186
+      ]
+    ],
+    "half_sum_pairs_recorded": 25,
+    "hits_recorded": 0,
+    "materials": 58,
+    "materials_valid_scalar_true": 58,
+    "nonvacuous_output_length_distribution": {
+      "max": 570,
+      "mean": 397.8333,
+      "median": 283.0,
+      "min": 209,
+      "n": 30,
+      "values_sorted": [
+        209,
+        234,
+        252,
+        252,
+        254,
+        254,
+        255,
+        255,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        256,
+        310,
+        472,
+        566,
+        566,
+        568,
+        568,
+        569,
+        569,
+        570,
+        570,
+        570,
+        570,
+        570,
+        570,
+        570
+      ]
+    },
+    "operations_total": 42,
+    "operations_with_empty_half_sums": 5,
+    "operations_with_no_half_sums_field": 12,
+    "positive_control_status": "PASS",
+    "score_fields_note": "Apart from the pre-registered yin-yang observable (half_sums_a1z26 / yinyang_reached), the B08 JSON records no plaintext score, best-score or prefix-match field; no other score distribution exists to extract.",
+    "score_fields_present": false,
+    "streams": 29,
+    "yinyang_definition_field": "yinyang_definition",
+    "zeroed_count_distribution": {
+      "max": 260,
+      "mean": 27.2857,
+      "median": 2.0,
+      "min": 0,
+      "n": 42,
+      "values_sorted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        47,
+        47,
+        238,
+        238,
+        260,
+        260
+      ]
+    }
+  },
+  "ci_runs": [
+    "46279662103",
+    "46279764748"
+  ],
+  "closure": {
+    "b07_hits": 0,
+    "b08_hits": 0,
+    "near_structure_found": false,
+    "scope": "B07's 8 rules and B08's 42 operations at their enumerated sets only; prime-basics interpretations outside those enumerated sets are NOT closed by this audit.",
+    "yinyang_reached_operations": 0
+  },
+  "experiment": "075-digitstream-blobs-2026-11-29",
+  "sources": [
+    "experiments/074-oracle-recheck-2026-11-29/results/b07_prime_reinsertion_report.json",
+    "experiments/074-oracle-recheck-2026-11-29/results/b08_zeroing_yinyang_report.json"
+  ]
+}

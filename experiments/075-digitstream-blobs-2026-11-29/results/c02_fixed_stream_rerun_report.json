@@ -1,0 +1,178 @@
+{
+  "experiment": "075-digitstream-blobs-2026-11-29",
+  "agent": "C02",
+  "assignment": "Rerun analyses that consumed the wrong [194:764] stream with the fixed [195:765] stream; byte-level diff; changed vs standing conclusions",
+  "sources": {
+    "primary_capture": "raw/web/live/salphaseion/response.bin",
+    "producer_script": "scripts/analyze_salphaseion.py",
+    "committed_artifact": "derived/transcriptions/salphaseion/region_analysis.json",
+    "oracle": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py (imported by path; only derivation path used)"
+  },
+  "slices": {
+    "old": [
+      194,
+      764
+    ],
+    "fixed": [
+      195,
+      765
+    ],
+    "lead91": [
+      0,
+      91
+    ]
+  },
+  "streams": {
+    "LEAD91": {
+      "length": 91,
+      "sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+    },
+    "old_194_764": {
+      "length": 570,
+      "sha256": "b1a6cd2090df56f94fcc0a82789647ee3418d740f9e0b409906b1a41313c64b5"
+    },
+    "fixed_195_765_TAIL570": {
+      "length": 570,
+      "sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+    },
+    "stream_byte_diff": {
+      "old_length": 570,
+      "new_length": 570,
+      "byte_identical": false,
+      "differing_positions_over_overlap": 496,
+      "length_delta": 0,
+      "total_differing_positions_incl_length": 496,
+      "first_differing_position": 0
+    }
+  },
+  "controls": {
+    "compact_length_is_1075": true,
+    "lead91_sha256_matches_ci_confirmed": true,
+    "fixed_tail570_sha256_matches_ci_confirmed": true,
+    "old_stream_sha256_matches_b09_ci_value": true,
+    "old_stream_hash_differs_from_fixed": true,
+    "old_stream_is_fixed_shifted_by_one": true,
+    "oracle_self_check_all_pass": true
+  },
+  "fidelity_vs_committed_region_analysis": {
+    "committed_region_analysis_present": true,
+    "old_regen_reproduces_committed_digit_stream_sample": true,
+    "old_regen_reproduces_committed_digit_stream_a1zhex": true,
+    "old_regen_reproduces_committed_structural_fields": true
+  },
+  "analyses_identified": 5,
+  "analyses_rerun": 3,
+  "analyses_not_rerun": 2,
+  "analyses": [
+    {
+      "id": "A1",
+      "analysis": "region_analysis.json: digit_stream_sample (analyze_salphaseion.py)",
+      "rerun": true,
+      "old_output_sha256": "cccfc1caf06b2487d9a754699cba1310610c7d3bbdee6ba1480235c7f000e0a0",
+      "fixed_output_sha256": "f5562cc7040995ad021a4c3e811b9e9c8dcc8ab0a5024c0596c9130153b7c764",
+      "byte_diff": {
+        "old_length": 60,
+        "new_length": 60,
+        "byte_identical": false,
+        "differing_positions_over_overlap": 52,
+        "length_delta": 0,
+        "total_differing_positions_incl_length": 52,
+        "first_differing_position": 0
+      },
+      "conclusion_changed": true,
+      "conclusion_note": "The committed sample is the shifted stream's first 60 chars (prepended MID104-final 'a'); the fixed sample is TAIL570's first 60 chars. Value-level correction only."
+    },
+    {
+      "id": "A2",
+      "analysis": "region_analysis.json: digit_stream_a1zhex = decode_a1z26_hex(stream)",
+      "rerun": true,
+      "old_output_sha256_bytes": "0d1b2cea4951d2c7e5419d3cf2ede755cbe61ed73a73af8a7db29273a5b7efdc",
+      "fixed_output_sha256_bytes": "70a3fd94b582e302086f6a78d21b0b444b50d319919e9dcef9e6c21f07495620",
+      "old_output_sha256_str_utf8": "0d1b2cea4951d2c7e5419d3cf2ede755cbe61ed73a73af8a7db29273a5b7efdc",
+      "fixed_output_sha256_str_utf8": "70a3fd94b582e302086f6a78d21b0b444b50d319919e9dcef9e6c21f07495620",
+      "byte_diff_on_predecode_bytes": {
+        "old_length": 285,
+        "new_length": 285,
+        "byte_identical": false,
+        "differing_positions_over_overlap": 282,
+        "length_delta": 0,
+        "total_differing_positions_incl_length": 282,
+        "first_differing_position": 0
+      },
+      "conclusion_changed": true,
+      "conclusion_note": "The committed a1zhex string is a decode of the shifted stream, not of TAIL570: the prepended digit shifts every two-digit pairing. It was never TAIL570's decode; no downstream repo conclusion consumed this string (census)."
+    },
+    {
+      "id": "A3",
+      "analysis": "region_analysis.json: structural fields (compact_length, first91_abba, next103_abba, abba_spans, digit_spans, region3_head)",
+      "rerun": true,
+      "old_output_sha256": "b1be987e130289e0af685ef637d6c69372123983a4ef6ba99dfc3cccfc67788d",
+      "fixed_output_sha256": "b1be987e130289e0af685ef637d6c69372123983a4ef6ba99dfc3cccfc67788d",
+      "byte_diff": {
+        "old_length": 296,
+        "new_length": 296,
+        "byte_identical": true,
+        "differing_positions_over_overlap": 0,
+        "length_delta": 0,
+        "total_differing_positions_incl_length": 0,
+        "first_differing_position": null
+      },
+      "conclusion_changed": false,
+      "conclusion_note": "Stream-independent by construction; regenerated values are identical for both streams and match the committed file, so every conclusion resting on them (incl. discoveries.md #2 span/divergence claims) STANDS."
+    },
+    {
+      "id": "A4",
+      "analysis": "discoveries.md Discovery #2 prose (spans/divergence; reproducible script analyze_salphaseion.py)",
+      "rerun": false,
+      "not_rerun_reason": "Prose conclusion with no deterministic output artifact of its own; its underlying numeric claims are exactly A3's structural fields, rerun in A3 and unchanged, so the conclusion is assessed as STANDS via A3 rather than rerun.",
+      "conclusion_changed": false
+    },
+    {
+      "id": "A5",
+      "analysis": "FINAL_SOLUTION.md / FULL_SUMMARY.md reproduction-procedure listings of analyze_salphaseion.py",
+      "rerun": false,
+      "not_rerun_reason": "The listings invoke the script but quote no digit-stream-derived value; there is no output to regenerate or diff. The procedure itself is unchanged (script already fixed by B09).",
+      "conclusion_changed": false
+    }
+  ],
+  "candidate_gate_supplementary": {
+    "scope": "supplementary only -- not an earlier analysis",
+    "materials": [
+      {
+        "form": "old_stream_sha256:sha256(stream_ascii)",
+        "material_sha256": "f53e87f2b78de86c49d5a2edb556686433aedd430fcc502e8ccace21b8cc3ea8",
+        "length": 32
+      },
+      {
+        "form": "old_stream_sha256:sha256(a1zhex_bytes)",
+        "material_sha256": "34e0ff2284a46cc5321e0e2c6899d63f36f14a5b0250c62e0dd4d7a56de4a651",
+        "length": 32
+      },
+      {
+        "form": "fixed_stream_sha256:sha256(stream_ascii)",
+        "material_sha256": "a46781b3628bf4e31b50e0bf9cd2eca9d15edd002db7341e7fff315b648c9ac1",
+        "length": 32
+      },
+      {
+        "form": "fixed_stream_sha256:sha256(a1zhex_bytes)",
+        "material_sha256": "bf30b124d3c1dbbfca90f10cba7e48e51b1869d4f3b7e9a5dcc73cd75d7ec666",
+        "length": 32
+      }
+    ],
+    "comparisons": 16,
+    "hits": [],
+    "hit_count": 0
+  },
+  "changed_conclusions": [
+    "A1 digit_stream_sample value changes (committed sample was the shifted stream, not TAIL570).",
+    "A2 digit_stream_a1zhex value changes (committed decode was of the shifted stream, not TAIL570; every two-digit pairing shifts)."
+  ],
+  "standing_conclusions": [
+    "A3 structural fields identical -- discoveries.md #2 span/divergence conclusions stand.",
+    "No downstream analysis consumed region_analysis.json / digit_stream_a1zhex (census-negative), so no puzzle decoding conclusion changes.",
+    "Registry-based TAIL570 analyses (069/070/071, sal_final_search, 073 A07, 074 B06) used [195:765] all along -- unaffected, not rerun."
+  ],
+  "changed_conclusion_opens_new_testable_decoding_step": false,
+  "failures": [],
+  "status": "PASS"
+}

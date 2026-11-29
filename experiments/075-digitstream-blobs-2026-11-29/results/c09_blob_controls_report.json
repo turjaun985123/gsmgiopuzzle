@@ -1,0 +1,97 @@
+{
+  "agent": "C09",
+  "experiment": "075-digitstream-blobs-2026-11-29",
+  "task": "controls for C04 (AES/EVP digit-derived password) and C05 (position-0 XOR digit stream) method families, incl. shift-by-one negative controls",
+  "created_utc": "2026-11-29T15:50:12.941649+00:00",
+  "construction": {
+    "synthetic_and_worthless_by_construction": true,
+    "plaintext_length": 256,
+    "plaintext_sha256": "da185545b43789b71ec99c1058d12ab12df3ea1a8283f1773cc3a3dc34470307",
+    "digit_stream_length": 570,
+    "digit_stream_sha256": "bfe308e97f2719ece7a085eca1d4c30e5b40142b03af492b474c3b3ff7695a6a",
+    "password_form": "sha256(digit_stream) hex, ASCII bytes",
+    "salt_hex": "43303953414c5421",
+    "evp_form": "EVP_BytesToKey, digest sha256, key 32 + IV 16",
+    "blob_form": "OpenSSL Salted__ || salt || AES-256-CBC/PKCS#7",
+    "xor_keystream_form": "period-2 digit stream '09' repeated, position 0 aligned",
+    "gate_source": "073 A04 score_output (30 digraphs, min 40, vowel ratio 0.35-0.50), byte wrapper enforcing its 256-char A-Z presupposition"
+  },
+  "controls": {
+    "evp_known_vector": {
+      "pass": true,
+      "source": "scripts/crypto_vectors.py evp_md5_key known-answer control"
+    },
+    "aes_planted": {
+      "pass": true,
+      "recovered_exactly": true,
+      "recovered_sha256": "da185545b43789b71ec99c1058d12ab12df3ea1a8283f1773cc3a3dc34470307",
+      "planted_sha256": "da185545b43789b71ec99c1058d12ab12df3ea1a8283f1773cc3a3dc34470307",
+      "gate": {
+        "length": 256,
+        "non_a_z_count": 0,
+        "score": {
+          "digraph_count": 145,
+          "vowel_count": 110,
+          "vowel_ratio": 0.4296875,
+          "passes_plaintext_score_gate": true
+        },
+        "passes_gate": true,
+        "failure_reason": null
+      },
+      "failure_mode": null,
+      "blob_length": 288,
+      "blob_sha256": "87d139ae00827b1d540e6b0a9a2067aea2919e89032a5741f8cbf93cdd9b2e21"
+    },
+    "xor_planted": {
+      "pass": true,
+      "recovered_exactly": true,
+      "recovered_sha256": "da185545b43789b71ec99c1058d12ab12df3ea1a8283f1773cc3a3dc34470307",
+      "planted_sha256": "da185545b43789b71ec99c1058d12ab12df3ea1a8283f1773cc3a3dc34470307",
+      "gate": {
+        "length": 256,
+        "non_a_z_count": 0,
+        "score": {
+          "digraph_count": 145,
+          "vowel_count": 110,
+          "vowel_ratio": 0.4296875,
+          "passes_plaintext_score_gate": true
+        },
+        "passes_gate": true,
+        "failure_reason": null
+      },
+      "blob_length": 256,
+      "blob_sha256": "99c97a3d829300f88a547f0b73b8c692bac41f12d9ffa85a5257968628ac2bc9"
+    },
+    "neg_aes_password_shifted_by_one_digit": {
+      "pass": true,
+      "shifted_recovery_passes_gate": false,
+      "shifted_recovery_exact": false,
+      "gate": null,
+      "failure_mode": "ValueError: invalid PKCS#7 padding"
+    },
+    "neg_aes_blob_shifted_by_one_byte": {
+      "pass": true,
+      "shifted_recovery_passes_gate": false,
+      "shifted_recovery_exact": false,
+      "gate": null,
+      "failure_mode": "ValueError: not an OpenSSL Salted__ blob"
+    },
+    "neg_xor_keystream_shifted_by_one_position": {
+      "pass": true,
+      "shifted_recovery_passes_gate": false,
+      "shifted_recovery_exact": false,
+      "gate": {
+        "length": 256,
+        "non_a_z_count": 73,
+        "score": null,
+        "passes_gate": false,
+        "failure_reason": "bytes outside A-Z (A04 presupposition)"
+      },
+      "failure_mode": "bytes outside A-Z (A04 presupposition)",
+      "expected_uniform_delta": "0x09 (0x30 XOR 0x39, incl. wrap position)"
+    }
+  },
+  "overall": {
+    "all_pass": true
+  }
+}

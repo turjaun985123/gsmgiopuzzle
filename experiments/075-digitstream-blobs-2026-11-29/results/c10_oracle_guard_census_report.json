@@ -1,0 +1,266 @@
+{
+  "agent": "C10",
+  "experiment": "075-digitstream-blobs-2026-11-29",
+  "task": "oracle guard (all 075 probes) + completeness census (C04-C06)",
+  "created_utc": "2026-11-29T15:50:15.994124+00:00",
+  "errors": [],
+  "guard_self_tests": {
+    "a_local_scalar_mult_flagged": {
+      "expected": "at least one violation",
+      "violations_found": [
+        {
+          "pattern": "V1_def_scalar_mult",
+          "line": 1
+        }
+      ],
+      "pass": true
+    },
+    "b_oracle_import_passes": {
+      "expected": "zero violations and oracle import detected",
+      "violations_found": [],
+      "oracle_import_detected": true,
+      "oracle_call_sites": [
+        "address_from_material",
+        "addresses_from_material"
+      ],
+      "pass": true
+    },
+    "pass": true
+  },
+  "oracle_guard": {
+    "oracle_module": "oracle_verified",
+    "oracle_path": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "oracle_api_recognised": [
+      "pubkey_bytes",
+      "pubkey_x_hex",
+      "address_from_scalar",
+      "address_from_material",
+      "addresses_from_material",
+      "address_from_pubkey",
+      "key_bytes_to_address",
+      "privkey_to_address",
+      "scalar_from_material",
+      "is_valid_scalar",
+      "cross_check_scalar",
+      "assert_agreement",
+      "self_check",
+      "hash160",
+      "b58check"
+    ],
+    "pattern_list": [
+      {
+        "pattern": "V1_def_scalar_mult",
+        "regex": "\\bdef\\s+(scalar_mult|scalar_multiplication|ec_mult|ec_mul|point_mult|double_and_add)\\b"
+      },
+      {
+        "pattern": "V1_def_point_add",
+        "regex": "\\bdef\\s+(pt_add|point_add|ec_add|point_double|pt_double|ec_double|double_point)\\b"
+      },
+      {
+        "pattern": "V1_def_modinv",
+        "regex": "\\bdef\\s+(modinv|mod_inv|inv_mod|modular_inverse)\\b"
+      },
+      {
+        "pattern": "V2_field_prime_tail",
+        "regex": "FFFFFC2F"
+      },
+      {
+        "pattern": "V2_group_order_mid",
+        "regex": "BAAEDCE6AF48A03B"
+      },
+      {
+        "pattern": "V2_group_order_tail",
+        "regex": "D0364141"
+      },
+      {
+        "pattern": "V2_generator_x_head",
+        "regex": "79BE667EF9DCBBAC"
+      },
+      {
+        "pattern": "V2_generator_x_tail",
+        "regex": "5B16F81798"
+      },
+      {
+        "pattern": "V2_generator_y_head",
+        "regex": "483ADA7726A3C465"
+      },
+      {
+        "pattern": "V2_generator_y_tail",
+        "regex": "08FFB10D4B8"
+      },
+      {
+        "pattern": "V2_curve_equation_const",
+        "regex": "\\bSECP256K1\\b\\s*=\\s*ec\\.SECP256K1"
+      },
+      {
+        "pattern": "V3_import_coincurve",
+        "regex": "\\b(import\\s+coincurve|from\\s+coincurve\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_secp256k1_lib",
+        "regex": "\\b(import\\s+secp256k1\\b|from\\s+secp256k1\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_ecdsa",
+        "regex": "\\b(import\\s+ecdsa|from\\s+ecdsa\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_base58",
+        "regex": "\\b(import\\s+base58|from\\s+base58\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_bitcoin_lib",
+        "regex": "\\b(import\\s+bitcoin\\b|from\\s+bitcoin\\s+import|import\\s+bit\\b|from\\s+bit\\s+import)\\b"
+      },
+      {
+        "pattern": "V4_cryptography_secp256k1",
+        "regex": "\\bec\\.SECP256K1\\s*\\("
+      },
+      {
+        "pattern": "V4_cryptography_derive_private_key",
+        "regex": "\\bec\\.derive_private_key\\s*\\("
+      },
+      {
+        "pattern": "V4_cryptography_ec_import",
+        "regex": "from\\s+cryptography\\.hazmat\\.primitives\\.asymmetric\\s+import\\s+.*\\bec\\b"
+      },
+      {
+        "pattern": "V5_def_privkey_to_address",
+        "regex": "\\bdef\\s+privkey_to_address\\b"
+      },
+      {
+        "pattern": "V5_def_key_bytes_to_address",
+        "regex": "\\bdef\\s+key_bytes_to_address\\b"
+      },
+      {
+        "pattern": "V5_def_address_from",
+        "regex": "\\bdef\\s+(address_from_scalar|address_from_material|address_from_pubkey|addresses_from_material)\\b"
+      },
+      {
+        "pattern": "V5_def_pubkey_bytes",
+        "regex": "\\bdef\\s+pubkey_bytes\\b"
+      },
+      {
+        "pattern": "V5_def_derive_address",
+        "regex": "\\bdef\\s+(derive_address|derive_addresses)\\b"
+      },
+      {
+        "pattern": "V6_import_derive_address_module",
+        "regex": "\\b(import\\s+derive_address\\b|from\\s+derive_address\\s+import)\\b"
+      },
+      {
+        "pattern": "V6_stdlib_oracle_helpers",
+        "regex": "\\b(_stdlib_scalar_mult|_stdlib_pt_add|pubkey_bytes_stdlib|address_from_scalar_stdlib)\\b"
+      }
+    ],
+    "legitimate_non_ec_not_flagged": [
+      "hashlib / hmac (hashing, incl. sha256-based key forms)",
+      "AES via cryptography: Cipher, algorithms.AES, modes.CBC/GCM, padding",
+      "base64 / binascii encoding helpers",
+      "json, re, pathlib, collections and other stdlib plumbing",
+      "import of oracle_verified by path + oracle_verified.<API> call sites"
+    ],
+    "limits": "Lexical scan only (A10/B10 tradition): proves pattern presence, not derivation semantics. EC math avoiding every listed name/constant would not be caught; hits in comments or literals are recorded, not suppressed, for coordinator review. Files that derive without importing the oracle but also without any listed pattern are surfaced via the per-file oracle_import_detected / oracle_call_sites fields.",
+    "self_exclusion": "This script (c10_oracle_guard_census.py, matched by resolved path) is excluded from the scan because it contains the banned-pattern strings as inert scanner data.",
+    "files": {
+      "c01_wrong_stream_census.py": {
+        "status": "CLEAN",
+        "sha256": "3e88a5cb4299bd5935b55f74abf2ce16063b8971a200abc9914a31b210b1ded0",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "violations": []
+      },
+      "c02_fixed_stream_rerun.py": {
+        "status": "CLEAN",
+        "sha256": "4a7bdc283da3535f1c76854fd2aa65b51da93b00632c8c00ce633a0a9d053784",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "violations": []
+      },
+      "c03_blob_inventory.py": {
+        "status": "CLEAN",
+        "sha256": "08dd7f02fa9306d774dff1b23f3c1f3615d637316f286d3b91e8b06ebfd85e28",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "violations": []
+      },
+      "c04_digitstream_decrypt.py": {
+        "status": "CLEAN",
+        "sha256": "ec62162083e9210972be314a2f86a4f585c55ffd78b91eca9beda006d6f452e8",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "violations": []
+      },
+      "c05_digitstream_positional.py": {
+        "status": "CLEAN",
+        "sha256": "b4f975fddd44f795ca8a67af6940e7cb1b3d98451acd5902d37f0e98a3ea80fe",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "violations": []
+      },
+      "c06_smallblob_fragment.py": {
+        "status": "CLEAN",
+        "sha256": "bb82557662eb09ffefedaf43622e3d92321a884c4b759820013b75cf2a475f8f",
+        "oracle_import_detected": true,
+        "oracle_call_sites": [
+          "addresses_from_material",
+          "is_valid_scalar",
+          "self_check"
+        ],
+        "violations": []
+      },
+      "c07_prime_closure_audit.py": {
+        "status": "CLEAN",
+        "sha256": "099c4d1d070daeb25168203aa5f19c00574b81365ba4de846d6782c2795fb72f",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "violations": []
+      },
+      "c09_blob_controls.py": {
+        "status": "CLEAN",
+        "sha256": "98c056d03fb1cbfb88e598d82021c6ec0c9bac96ed251b2bb5aec1d7bb7ef5d2",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "violations": []
+      },
+      "c10_oracle_guard_census.py": {
+        "status": "EXCLUDED_SELF"
+      }
+    },
+    "files_scanned": 8,
+    "files_failed": [],
+    "verdict": "PASS"
+  },
+  "census": {
+    "ordering_requirement": "This census reads the C04-C06 reports, so this script MUST run in a CI phase AFTER the C04-C06 probes in the same run (see agents/C10.md). Run earlier or in parallel, present reports are indistinguishable from absent ones and are recorded MISSING.",
+    "agents": {
+      "C04": {
+        "status": "ERROR",
+        "error": "TypeError(\"'int' object is not subscriptable\")",
+        "matched": false
+      },
+      "C05": {
+        "status": "ERROR",
+        "error": "TypeError(\"'int' object is not subscriptable\")",
+        "matched": false
+      },
+      "C06": {
+        "status": "ERROR",
+        "error": "TypeError(\"'int' object is not subscriptable\")",
+        "matched": false
+      }
+    },
+    "reports_present": 0,
+    "reports_expected": 3,
+    "verdict": "INCOMPLETE",
+    "verdict_rule": "COMPLETE only if all three C04/C05/C06 reports are present and readable and every count declared inside each report is matched by an equal executed count in the same report."
+  },
+  "overall": {
+    "guard_verdict": "PASS",
+    "guard_files_failed": [],
+    "self_tests_pass": true,
+    "census_verdict": "INCOMPLETE",
+    "verdict": "INCOMPLETE",
+    "verdict_rule": "COMPLETE only if the guard passes, both self-tests pass, and the census is COMPLETE."
+  }
+}

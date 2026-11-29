@@ -1,0 +1,931 @@
+{
+  "agent": "C01",
+  "assignment": "Census of artifacts that consumed analyze_salphaseion.py output or the wrong [194:764] SalPhaseIon digit stream",
+  "counts_by_category": {
+    "a_literal_wrong_stream": 1,
+    "a_literal_wrong_stream_output": 1,
+    "b_used_analyze_output": 4,
+    "c_mention_correct_data": 38
+  },
+  "experiment": "075-digitstream-blobs-2026-11-29",
+  "findings": [
+    {
+      "artifact": "FINAL_SOLUTION.md",
+      "category": "b_used_analyze_output",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        112,
+        153
+      ]
+    },
+    {
+      "artifact": "FULL_SUMMARY.md",
+      "category": "b_used_analyze_output",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        274,
+        544
+      ]
+    },
+    {
+      "artifact": "INVESTIGATION_PROGRAM.md",
+      "category": "a_literal_wrong_stream",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        87
+      ]
+    },
+    {
+      "artifact": "derived/transcriptions/salphaseion/region_analysis.json",
+      "category": "a_literal_wrong_stream_output",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": false,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        40,
+        41
+      ]
+    },
+    {
+      "artifact": "discoveries.md",
+      "category": "b_used_analyze_output",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        46
+      ]
+    },
+    {
+      "artifact": "experiments/069-prime-balance-2026-10-13/bifid_audit.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        57
+      ]
+    },
+    {
+      "artifact": "experiments/070-binary-partitions-2026-10-13/header_audit.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        102
+      ]
+    },
+    {
+      "artifact": "experiments/070-binary-partitions-2026-10-13/probe.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        27
+      ]
+    },
+    {
+      "artifact": "experiments/071-endpoint-instructions-2026-10-14/bridge_probe.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        110
+      ]
+    },
+    {
+      "artifact": "experiments/071-endpoint-instructions-2026-10-14/source_probe.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        13
+      ]
+    },
+    {
+      "artifact": "experiments/073-positional-decoder-2026-11-29/CONTINUE.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        25
+      ]
+    },
+    {
+      "artifact": "experiments/073-positional-decoder-2026-11-29/REPORT.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        16,
+        39,
+        89,
+        90
+      ]
+    },
+    {
+      "artifact": "experiments/073-positional-decoder-2026-11-29/agents/A07.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        25,
+        33,
+        50,
+        65,
+        66,
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "artifact": "experiments/073-positional-decoder-2026-11-29/scripts/a07_digitstreams.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        20,
+        73
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/BATCH_LOG.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        8,
+        10
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/CONTINUE.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        57
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/PROTOCOL.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        31
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/README.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        20
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/REPORT.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        18,
+        70
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/agents/B01.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        117
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/agents/B06.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        26
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/agents/B08.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        111
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/agents/B09.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        1,
+        4,
+        13,
+        18,
+        19,
+        21,
+        24,
+        28,
+        33,
+        50,
+        54,
+        55,
+        70,
+        74,
+        77,
+        79,
+        83,
+        92,
+        101,
+        102,
+        112,
+        120,
+        121
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/results/b08_zeroing_yinyang_report.json",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        36
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/results/b09_salphaseion_slice_regression_report.json",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        4,
+        8,
+        13
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/scripts/b06_recheck_a07_a08.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        6,
+        235
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/scripts/b07_prime_reinsertion.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        348
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/scripts/b08_zeroing_yinyang.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        40,
+        321,
+        323,
+        385
+      ]
+    },
+    {
+      "artifact": "experiments/074-oracle-recheck-2026-11-29/scripts/b09_salphaseion_slice_regression.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon",
+          "wrong_slice_tuple"
+        ]
+      },
+      "matching_lines": [
+        2,
+        10,
+        14,
+        20,
+        24,
+        26,
+        29,
+        32,
+        55,
+        76,
+        90,
+        98,
+        105,
+        113,
+        117,
+        135,
+        214,
+        215,
+        220,
+        229
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/CONTINUE.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        76,
+        77
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/PROTOCOL.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        7,
+        8
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/README.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": false,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        14
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/REPORT.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        6,
+        12,
+        13,
+        25,
+        26,
+        27,
+        29,
+        52
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/agents/C01.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon",
+          "wrong_slice_tuple"
+        ]
+      },
+      "matching_lines": [
+        1,
+        10,
+        14,
+        15,
+        20,
+        27,
+        28,
+        30,
+        43,
+        44,
+        45,
+        49,
+        53,
+        54,
+        56,
+        59,
+        68,
+        69,
+        70,
+        76,
+        77,
+        78,
+        79,
+        81,
+        82,
+        83,
+        84,
+        85,
+        89,
+        95,
+        104,
+        109,
+        111,
+        113,
+        114,
+        127,
+        138,
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/agents/C02.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        1,
+        7,
+        9,
+        15,
+        16,
+        24,
+        25,
+        28,
+        29,
+        30,
+        32,
+        34,
+        35,
+        39,
+        42,
+        47,
+        52,
+        58,
+        60,
+        72,
+        73,
+        74,
+        75,
+        76,
+        93,
+        96,
+        103,
+        108,
+        109,
+        110,
+        127,
+        130
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/agents/C04.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        10,
+        48
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/agents/C05.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        10,
+        29,
+        55
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/agents/C06.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        9,
+        10,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/scripts/c01_wrong_stream_census.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon",
+          "wrong_slice_tuple"
+        ]
+      },
+      "matching_lines": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        13,
+        14,
+        18,
+        20,
+        22,
+        23,
+        25,
+        26,
+        46,
+        47,
+        50,
+        51,
+        52,
+        53,
+        80,
+        136,
+        137,
+        139,
+        140,
+        141,
+        143,
+        155,
+        156,
+        164
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/scripts/c02_fixed_stream_rerun.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": true,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon",
+          "wrong_slice_tuple"
+        ]
+      },
+      "matching_lines": [
+        2,
+        3,
+        8,
+        9,
+        12,
+        13,
+        14,
+        16,
+        19,
+        25,
+        26,
+        28,
+        33,
+        34,
+        36,
+        40,
+        45,
+        49,
+        66,
+        68,
+        89,
+        100,
+        145,
+        168,
+        229,
+        230,
+        275,
+        276,
+        277,
+        279,
+        280,
+        294,
+        296,
+        297,
+        299,
+        300,
+        302,
+        311,
+        315,
+        316,
+        328,
+        346,
+        358,
+        405,
+        408,
+        409,
+        420,
+        427,
+        428,
+        432
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/scripts/c05_digitstream_positional.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        3
+      ]
+    },
+    {
+      "artifact": "experiments/075-digitstream-blobs-2026-11-29/scripts/c06_smallblob_fragment.py",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": [
+          "wrong_slice_bracket",
+          "wrong_slice_colon"
+        ]
+      },
+      "matching_lines": [
+        5,
+        379,
+        385
+      ]
+    },
+    {
+      "artifact": "experiments/sal_final_search/REPORT.md",
+      "category": "c_mention_correct_data",
+      "hits": {
+        "affected_fields": false,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": false,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        14
+      ]
+    },
+    {
+      "artifact": "scripts/analyze_salphaseion.py",
+      "category": "b_used_analyze_output",
+      "hits": {
+        "affected_fields": true,
+        "analyze_ref": false,
+        "correct_slice": true,
+        "region_ref": true,
+        "wrong_slice": []
+      },
+      "matching_lines": [
+        99,
+        101,
+        102,
+        103,
+        112
+      ]
+    }
+  ],
+  "notes": [
+    "raw/ is excluded: primary captures are data, not consumers.",
+    "073/074/075 records are classified (c): they document the wrong slice but their probes used the correct [195:765] stream.",
+    "Category assignment for root docs is refined manually in agents/C01.md (procedural vs substantive consumption)."
+  ],
+  "positive_controls": {
+    "PC1_a07_names_wrong_slice": true,
+    "PC2_b09_quotes_prefix_line": true,
+    "PC3_region_sample_is_shifted_afaedg": true,
+    "PC4_analyze_now_fixed_195_765": true
+  },
+  "positive_controls_all_pass": true
+}

@@ -466,8 +466,8 @@ def _agent_census(agent: str, spec: dict) -> dict:
         rep["status"] = "READ"
         rep["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
         declared, executed = _split_declared_executed(data)
-        rep["declared_counts"] = {k: v[1] for k, (_p, v) in sorted(declared.items())}
-        rep["executed_counts"] = {k: v[1] for k, (_p, v) in sorted(executed.items())}
+        rep["declared_counts"] = {k: v for k, (_p, v) in sorted(declared.items())}
+        rep["executed_counts"] = {k: v for k, (_p, v) in sorted(executed.items())}
         metrics = {}
         rep_ok = bool(declared)  # no declared basis -> cannot verify
         for metric, (dpath, dval) in sorted(declared.items()):

@@ -1,0 +1,305 @@
+{
+  "agent": "C06",
+  "arithmetic_table": [
+    {
+      "b64_chars": 63,
+      "b64_chars_mod4": 3,
+      "b64_sha256": "f9b49c9d67043c46372224c1944c52fc4659c8d52438eec10be7757f23f10f62",
+      "ciphertext_bytes": 31,
+      "ciphertext_mod16": 15,
+      "combination": "A alone",
+      "decoded_bytes": 47,
+      "raw_bytes_if_no_header": null,
+      "raw_mod16_if_no_header": null,
+      "salt_hex": "3ab585348552415d",
+      "salted_header": true,
+      "verdict": "excluded-by-arithmetic",
+      "why": "CT 31 bytes, 31 % 16 = 15: not block-aligned."
+    },
+    {
+      "b64_chars": 64,
+      "b64_chars_mod4": 0,
+      "b64_sha256": "c6dac12b9935e1f2e294bfdf963526d21009c029254f5d5b799a809769fa1b57",
+      "ciphertext_bytes": null,
+      "ciphertext_mod16": null,
+      "combination": "B alone",
+      "decoded_bytes": 48,
+      "raw_bytes_if_no_header": 48,
+      "raw_mod16_if_no_header": 0,
+      "salt_hex": null,
+      "salted_header": false,
+      "verdict": "excluded-by-form",
+      "why": "48 raw bytes (48 % 16 = 0) but no Salted__ header/salt; no established OpenSSL EVP Salted form applies; region record classes B as a mid-blob chunk, not a standalone blob."
+    },
+    {
+      "b64_chars": 127,
+      "b64_chars_mod4": 3,
+      "b64_sha256": "d46625aed0c25be18881828c0861586914eb86806ee6af129a9674b187a87212",
+      "ciphertext_bytes": 79,
+      "ciphertext_mod16": 15,
+      "combination": "A+B (#108 literal concatenation)",
+      "decoded_bytes": 95,
+      "raw_bytes_if_no_header": null,
+      "raw_mod16_if_no_header": null,
+      "salt_hex": "3ab585348552415d",
+      "salted_header": true,
+      "verdict": "excluded-by-arithmetic",
+      "why": "CT 79 bytes, 79 % 16 = 15: not block-aligned. This is the FINAL_SOLUTION.md / dead_ends.md #1 record."
+    },
+    {
+      "b64_chars": 127,
+      "b64_chars_mod4": 3,
+      "b64_sha256": "d46625aed0c25be18881828c0861586914eb86806ee6af129a9674b187a87212",
+      "ciphertext_bytes": 79,
+      "ciphertext_mod16": 15,
+      "combination": "A(#108-substituted)+B",
+      "decoded_bytes": 95,
+      "raw_bytes_if_no_header": null,
+      "raw_mod16_if_no_header": null,
+      "salt_hex": "3ab585348552415d",
+      "salted_header": true,
+      "verdict": "excluded-by-arithmetic",
+      "why": "Byte-identical to A+B (substitution is a no-op); CT 79, mod 15."
+    },
+    {
+      "b64_chars": 64,
+      "b64_chars_mod4": 0,
+      "b64_sha256": "6d4e51e06278649828373d4d01ffb5cf46173a7ec66661768c53c032ad43d0e9",
+      "ciphertext_bytes": 32,
+      "ciphertext_mod16": 0,
+      "combination": "A+z (first 64-char line only)",
+      "decoded_bytes": 48,
+      "raw_bytes_if_no_header": null,
+      "raw_mod16_if_no_header": null,
+      "salt_hex": "3ab585348552415d",
+      "salted_header": true,
+      "verdict": "excluded-by-justification",
+      "why": "CT 32 bytes, 32 % 16 = 0 (aligned), but no primary source names the first wrapped line alone as a blob; the region map defines the blob as A+z+B only."
+    },
+    {
+      "b64_chars": 65,
+      "b64_chars_mod4": 1,
+      "b64_sha256": "a0eac4d11c75d9844ed8cadf0479193182e494f139e362132bf43f4e7ab8fb63",
+      "ciphertext_bytes": null,
+      "ciphertext_mod16": null,
+      "combination": "z+B",
+      "decoded_bytes": null,
+      "raw_bytes_if_no_header": null,
+      "raw_mod16_if_no_header": null,
+      "salt_hex": null,
+      "salted_header": false,
+      "verdict": "excluded-by-arithmetic",
+      "why": "65 Base64 chars, 65 % 4 = 1: invalid Base64 length, undecodable."
+    },
+    {
+      "b64_chars": 127,
+      "b64_chars_mod4": 3,
+      "b64_sha256": "a054a513db4c522ecde75027366f3b605172ef3a6469b693e6771fca708b33da",
+      "ciphertext_bytes": null,
+      "ciphertext_mod16": null,
+      "combination": "B+A (reversed)",
+      "decoded_bytes": 95,
+      "raw_bytes_if_no_header": 95,
+      "raw_mod16_if_no_header": 15,
+      "salt_hex": null,
+      "salted_header": false,
+      "verdict": "excluded-by-arithmetic",
+      "why": "95 decoded bytes with no leading Salted__ header; nominal CT 79, mod 15; also unjustified ordering."
+    },
+    {
+      "b64_chars": 128,
+      "b64_chars_mod4": 0,
+      "b64_sha256": "f8b89da595f868906e14d254d8079d70033153f1dfaa603821dcc641987836d0",
+      "ciphertext_bytes": 80,
+      "ciphertext_mod16": 0,
+      "combination": "A+z+B",
+      "decoded_bytes": 96,
+      "raw_bytes_if_no_header": null,
+      "raw_mod16_if_no_header": null,
+      "salt_hex": "3ab585348552415d",
+      "salted_header": true,
+      "verdict": "INCLUDED-tested",
+      "why": "128 chars -> 96 bytes -> Salted__ + salt + 80 CT bytes, 80 % 16 = 0. Justified by the corrected region boundaries: ZBLOB958 is blob data, R4A40 'enter' is the encoded 64-column line break between the two 64-char lines."
+    },
+    {
+      "b64_chars": 128,
+      "b64_chars_mod4": 0,
+      "b64_sha256": "f8b89da595f868906e14d254d8079d70033153f1dfaa603821dcc641987836d0",
+      "ciphertext_bytes": 80,
+      "ciphertext_mod16": 0,
+      "combination": "A(#108-substituted)+z+B",
+      "decoded_bytes": 96,
+      "raw_bytes_if_no_header": null,
+      "raw_mod16_if_no_header": null,
+      "salt_hex": "3ab585348552415d",
+      "salted_header": true,
+      "verdict": "INCLUDED-same-object-as-A+z+B",
+      "why": "Substitution no-op: byte-identical to A+z+B; counted once."
+    }
+  ],
+  "assignment": "small-blob / second-fragment branch; issue #108 re-examination under corrected [195:765]-era region boundaries",
+  "controls": {
+    "aes_phase2_established_form": {
+      "form": "password=sha256('causality') hex, EVP-SHA256, AES-256-CBC",
+      "padding_valid": true,
+      "pass": true,
+      "readable_prefix_match": true
+    },
+    "fragment_identity": {
+      "A_equals_small_blob_b64": true,
+      "A_plus_z_plus_B_equals_BLOB128_region": true,
+      "decode_A_equals_small_blob_bin": true,
+      "decode_A_equals_small_blob_fixed_bin": true,
+      "pass": true
+    },
+    "issue108_positions": {
+      "expected_index_18": "J",
+      "expected_index_51": "s",
+      "index_18_char": "J",
+      "index_51_char": "s",
+      "note": "0-based indices, per dead_ends.md Dead End #1 wording",
+      "pass": true,
+      "substituted_sha256_equals_original": true,
+      "substitution_is_noop": true
+    },
+    "oracle_self_check": {
+      "all_pass": true
+    }
+  },
+  "controls_pass": true,
+  "corrected_boundaries_note": "The [194:764]->[195:765] slice fix moves the TAIL570 window +1 at both ends (length 570 either way); blob regions at tokens 895-1063 are disjoint from either window, so fragment boundaries/lengths/hashes are unchanged. FINAL_SOLUTION.md's 79-CT-byte statement holds only for the wrong assembly A+B; the region-map assembly A+z+B is block-aligned.",
+  "counts": {
+    "combinations_tabulated": 9,
+    "combinations_tested": 1,
+    "decrypt_attempts": 12,
+    "padding_valid": 1,
+    "plaintext_gate_passes": 0,
+    "prize_hits": 0
+  },
+  "decrypt_attempts": [
+    {
+      "candidate": "causality",
+      "evp_digest": "sha256",
+      "padding_valid": false,
+      "password_form": "hexdigest"
+    },
+    {
+      "candidate": "causality",
+      "evp_digest": "md5",
+      "padding_valid": false,
+      "password_form": "hexdigest"
+    },
+    {
+      "candidate": "causality",
+      "evp_digest": "sha256",
+      "padding_valid": false,
+      "password_form": "direct"
+    },
+    {
+      "candidate": "causality",
+      "evp_digest": "md5",
+      "padding_valid": false,
+      "password_form": "direct"
+    },
+    {
+      "candidate": "five_token_concat_first5_final_order",
+      "evp_digest": "sha256",
+      "padding_valid": false,
+      "password_form": "hexdigest"
+    },
+    {
+      "candidate": "five_token_concat_first5_final_order",
+      "evp_digest": "md5",
+      "padding_valid": false,
+      "password_form": "hexdigest"
+    },
+    {
+      "candidate": "five_token_concat_first5_final_order",
+      "evp_digest": "sha256",
+      "padding_valid": false,
+      "password_form": "direct"
+    },
+    {
+      "candidate": "five_token_concat_first5_final_order",
+      "evp_digest": "md5",
+      "padding_valid": true,
+      "password_form": "direct",
+      "plaintext_length": 79,
+      "plaintext_sha256": "1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf",
+      "prize_gate": [
+        {
+          "addresses": {
+            "compressed": "1CWsFKe5E3o72cmiJz3871shMC6RC1FPtu",
+            "uncompressed": "1G1MftpocbhQqnzjRJUrR6shMyCLwM5dXo"
+          },
+          "reading": "sha256(pt)",
+          "valid_scalar": true
+        },
+        {
+          "addresses": {
+            "compressed": "14zJ3RHPxiRJAmYHUNTvPoCTxhFB6gACgf",
+            "uncompressed": "1GKJzHQkgTBwwEGeXetsTMDoUzvwzs9yb4"
+          },
+          "reading": "first32",
+          "valid_scalar": true
+        },
+        {
+          "addresses": {
+            "compressed": "14fvj5brvYcgdGnGNcjhQC7eavitFjUoEC",
+            "uncompressed": "1PhX6oStPVoX5G5xuiE7eSGj4vqEqt2h8K"
+          },
+          "reading": "last32",
+          "valid_scalar": true
+        },
+        {
+          "addresses": {
+            "compressed": "15cYdg9V9ciD1UG6cBBpERFjhN6boKqFGU",
+            "uncompressed": "1EfJPe6gtXVHPqe44Hh7g5yk9YoUMHHgmg"
+          },
+          "reading": "sha256(first64)",
+          "valid_scalar": true
+        }
+      ],
+      "structured_score": {
+        "coverage": 0.0,
+        "covered_chars": 0,
+        "max_char_fraction": 0.16666666666666666,
+        "passes_scoring_half_only": false,
+        "scored_length": 18,
+        "threshold_coverage": 0.65,
+        "threshold_min_length": 128
+      }
+    },
+    {
+      "candidate": "seven_token_concat_order",
+      "evp_digest": "sha256",
+      "padding_valid": false,
+      "password_form": "hexdigest"
+    },
+    {
+      "candidate": "seven_token_concat_order",
+      "evp_digest": "md5",
+      "padding_valid": false,
+      "password_form": "hexdigest"
+    },
+    {
+      "candidate": "seven_token_concat_order",
+      "evp_digest": "sha256",
+      "padding_valid": false,
+      "password_form": "direct"
+    },
+    {
+      "candidate": "seven_token_concat_order",
+      "evp_digest": "md5",
+      "padding_valid": false,
+      "password_form": "direct"
+    }
+  ],
+  "experiment": "075-digitstream-blobs-2026-11-29",
+  "hits": [],
+  "issue108_verdict": "Unchanged: substitutions already present (no-op); literal A+B assembly excluded-by-arithmetic (79 CT bytes, mod 16 = 15); claimed 79-byte plaintext / K_C1 / K_C2 / E_C not reproduced.",
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ]
+}
