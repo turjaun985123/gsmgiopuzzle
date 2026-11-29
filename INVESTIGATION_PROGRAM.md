@@ -85,4 +85,4 @@ offsets. Before proposing a decoding rule, an agent must state how it uses
 source position and why its key, index base, and period follow from primary
 instructions. Indices are **not** reset after diagnostic cuts.
 | 003 | 075-digitstream-blobs-2026-11-29 | Wrong-stream rerun + digit-stream/final-blob branch + prime-basics closure | 10 | runs 46280426604-46280774435, final SUCCESS: all verified negative, census COMPLETE, guard PASS | closed — Branch 4; NOT a wave |
-| 004 | 076-order-signal-2026-11-29 | even256 order-signal localisation + LEAD91↔TAIL570 + Chain-4/Cosmic logic | 10 | pending | running |
+| 004 | 076-order-signal-2026-11-29 | even256 order-signal localisation + LEAD91↔TAIL570 + Chain-4/Cosmic logic | 10 | pending | running — 10/10 agents returned, synthesis complete (REPORT.md + CONTINUE.md written, Dead End #48 recorded); localisation verdict awaits CI; NOT a wave |

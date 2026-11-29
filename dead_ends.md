@@ -442,3 +442,13 @@ Date: 2026-11-29. Experiments: `074-oracle-recheck-2026-11-29` (agents B07/B08),
 - B07 prime reinsertion: 8 rules / 16 materials / 48 scalars / 96 derived addresses (both targets, both serializations, verified oracle) — hits 0, positive control PASS. The B07 CI JSON records no plaintext score, best-score, or prefix-match field, so no near-miss metric exists for this family; the negative is uniform at the enumerated set.
 - B08 zeroing + yin-yang: 42 enumerated operations (12 vacuous by construction, 30 testable) / 29 distinct streams / 58 materials / 116 address checks — hits 0, positive control PASS, all 58 materials valid scalars. The pre-registered yin-yang observable (≥1 zeroed char, even length, exactly equal A1Z26 half-sums) was reached by 0 operations: of the 25 operations recording half-sums, 0 pairs are equal; absolute half-sum differences range 82–260 (min 82 at `tail_spans472/V_value_prime_basic/delete`, pair [652, 734]; median 158; mean 163.76), and the closest relative difference is ≈2.91% (`bifid570/P_pos_prime_basics_base1/zero_char`, pair [2317, 2186]). No near-equality tail exists in the recorded distribution.
 - Status: `CLOSED` at the enumerated sets. Closure scope, exactly: B07's 8 rules / B08's 42 ops at their enumerated sets are closed; this does not close prime-basics interpretations outside those enumerated sets.
+
+## Dead End #48 — Digit streams as final-blob keys / positional streams (075 C04/C05/C06 closure)
+
+Date: 2026-11-29. Experiment: `075-digitstream-blobs-2026-11-29` (agents C04/C05/C06), closure record `076-order-signal-2026-11-29` (agent D01). CI runs: `46280601977` + `46280774435` — SUCCESS, census COMPLETE, guard PASS.
+
+- C04 digit-stream decrypt: 392 declared combinations / 156 attempted / 236 skipped (per-combination reasons recorded) — plaintext gate passes 0, hits 0, controls PASS.
+- C05 digit-stream positional: 640 outputs / 2,560 address checks — hits 0; the planted-XOR control was recovered exactly.
+- C06 small-blob A+z+B: 9 combinations tabulated / 1 tested / 12 attempts — hits 0. The single padding-valid attempt scored coverage 0.0 — chance padding, not plaintext.
+- Wrong-stream question closed by C01/C02: 1 producer, 1 derived output, 0 downstream consumers; 2 values corrected, no conclusion changed.
+- Status: `CLOSED` at the pre-registered forms of Experiment 075. Closure scope, exactly: the C04 digit-stream decryption forms, the C05 positional forms, and the C06 A+z+B combination at their enumerated parameters in Experiment 075; this does not close digit-stream or final-blob interpretations outside those pre-registered forms.
