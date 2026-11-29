@@ -1,0 +1,112 @@
+{
+  "agent": "A10",
+  "audit": "prize-gate oracle audit",
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "known_vectors": [
+    {
+      "key_label": "k=1",
+      "serialization": "compressed",
+      "expected_address": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "derived_address": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "pass": true
+    },
+    {
+      "key_label": "k=1",
+      "serialization": "uncompressed",
+      "expected_address": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+      "derived_address": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+      "pass": true
+    },
+    {
+      "key_label": "k=2",
+      "serialization": "compressed",
+      "expected_address": "1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb",
+      "derived_address": "1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP",
+      "pass": false
+    }
+  ],
+  "known_vectors_passed": 2,
+  "known_vectors_total": 3,
+  "causality_control": "omitted: 069 offline_oracle CONTROLS labels address 1Jqq37KkZEt4F3Dt6qXdtyiMEFBBdawbkJ as 'causality' but never states its exact key material; see agents/A10.md section 3",
+  "dependency_risk": "069 offline_oracle.py imports base58 and coincurve; neither is declared in pyproject.toml dependencies (cryptography is). This audit script is stdlib-only and unaffected.",
+  "script_scan": [
+    {
+      "file": "a02_columnar.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    },
+    {
+      "file": "a03_routes.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    },
+    {
+      "file": "a04_selector_shift.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    },
+    {
+      "file": "a05_bifid2.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    },
+    {
+      "file": "a06_numeric.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    },
+    {
+      "file": "a07_digitstreams.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    },
+    {
+      "file": "a08_halfsplit.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    },
+    {
+      "file": "a09_controls.py",
+      "banned_tokens_found": [],
+      "targets_present": {
+        "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe": true,
+        "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa": true
+      },
+      "both_targets_present": true
+    }
+  ],
+  "scripts_scanned": 8,
+  "scripts_with_banned_tokens": 0,
+  "scripts_with_both_targets": 8
+}

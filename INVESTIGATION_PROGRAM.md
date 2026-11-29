@@ -68,7 +68,7 @@ with CI-verified statements.
 
 | Batch | Experiment | Focus | Agents | CI | Result |
 |---|---|---|---|---|---|
-| 001 | 073-positional-decoder-2026-11-29 | Primary-supported positional decoder on even256 / paired source, using exact TAIL source spans and residual order signal | 10 | pending | written, awaiting CI — files: `experiments/073-positional-decoder-2026-11-29/{REPORT.md, CONTINUE.md, BATCH_LOG.md, agents/A01–A10.md, scripts/a02–a10 (9 probes)}`, `.github/workflows/ci.yml`; ≥566 declared candidate materials, both targets × both serializations, controls in every probe; no promising discovery pre-CI (A07 off-by-one stream correction flagged, unverified) |
+| 001 | 073-positional-decoder-2026-11-29 | Primary-supported positional decoder on even256 / paired source, using exact TAIL source spans and residual order signal | 10 | run 46272963883: tests PASS, all 9 probes ran, hits=0; A10 k=2 oracle vector FAIL (integrity item) | closed — all negative (provisional pending oracle cross-check); NOT a wave |
 
 A batch is promoted to a "wave" in this register only when its REPORT.md
 records a promising discovery verified in CI (exact gate progress, a new

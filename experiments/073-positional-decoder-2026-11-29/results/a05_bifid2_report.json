@@ -1,0 +1,1636 @@
+{
+  "agent": "A05",
+  "experiment": "073-positional-decoder-2026-11-29",
+  "assignment": "Bifid/Polybius re-application: second Bifid pass, periods/keys from primary data only",
+  "source": {
+    "order_report": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+    "order_report_primary_sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "payload_len": 256,
+    "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "selector_len": 256,
+    "selector_sha256": "70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f",
+    "paired_len": 512,
+    "paired_sha256": "f8660142c3d5bba79ba2c04e7944b2ba95a7cef6dde7d35180e9cdede85009f4",
+    "paired_construction": "interleave(selector[i], payload[i]); source offsets not reset; TAIL[49:285]+TAIL[334:570] spans consumed as stored in the 072 objects, not re-sliced"
+  },
+  "alphabet": {
+    "bifid_alphabet": "ABCDEFGHIKLMNOPQRSTUVWXYZ",
+    "omission": "J omitted (repo convention); payload additionally has I/O removed by construction in 072",
+    "payload_alphabet": "ABCDEFGHKLMNPQRSTUVWXYZ",
+    "selector_alphabet": "BCDE",
+    "mapping_applied": "none \u2014 both alphabets are subsets of the 25-letter Bifid alphabet"
+  },
+  "squares": {
+    "LEAD": {
+      "key": "DBIFHCEGA",
+      "rows": [
+        "DBIFH",
+        "CEGAK",
+        "LMNOP",
+        "QRSTU",
+        "VWXYZ"
+      ]
+    },
+    "BTCSEED": {
+      "key": "BTCSED",
+      "rows": [
+        "BTCSE",
+        "DAFGH",
+        "IKLMN",
+        "OPQRU",
+        "VWXYZ"
+      ]
+    },
+    "SHAKMODEST": {
+      "key": "SHAKMODET",
+      "rows": [
+        "SHAKM",
+        "ODETB",
+        "CFGIL",
+        "NPQRU",
+        "VWXYZ"
+      ]
+    }
+  },
+  "parameters": {
+    "periods_base": [
+      7,
+      9,
+      91
+    ],
+    "period_full": "input length (256 payload / 512 paired)",
+    "directions": [
+      "encrypt (encode)",
+      "decrypt (decode)"
+    ],
+    "inputs": [
+      "payload256",
+      "paired512"
+    ]
+  },
+  "controls": {
+    "key1_addresses": {
+      "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+      "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"
+    },
+    "key1_pass": true,
+    "bifid_roundtrip": {
+      "asserted": "decode(encode(x))==x and encode(decode(x))==x for every (input, square, period)",
+      "passed": 24,
+      "total": 24
+    }
+  },
+  "counts": {
+    "variants": 48,
+    "materials": 96,
+    "addresses_derived": 192,
+    "targets": [
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+    ],
+    "serializations": [
+      "compressed",
+      "uncompressed"
+    ]
+  },
+  "hits": [],
+  "records": [
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 7,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "a9b8dff9871b3d46dae2075a8b14fac7391666a0031472e24d29972b381d22d6",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "22679afe54eb2934e2f666ae5bbd2106cd4158583b817874e082841404c80c77",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1CUdMwDReCuy29faipkArqQmm79qdEQSdC",
+            "uncompressed": "1381osX525Zxn873Z3kq4iG1aVxsmL4xH8"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "5c521e49a7d1f378d9ceb8681d31d995b7a02a292fda81223594afe64faa5b68",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "134tjBx3dJac9Gu36zo6FKY4LtcW7ZU8wp",
+            "uncompressed": "14z6h3cni8By4VyeW56JiNGYDaoEyLC6A7"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 7,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "ecd96d33e2f1615bd0ebc4a116d21cd93adb10b0c352bcf91470991653b4759f",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "9201a819e7a21b23b5692f31dcf5b9e616624c490bbea378b309d131bec9e160",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1MvJ2QhiTTP3DLum3UaGcnhykXSnTmzqaV",
+            "uncompressed": "1LH7716vJREPLUAYthq5ahqnwJU26E6TqB"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "e5b7bee78124a7a4e12676f4e46e9b47eb0bf7f1ded6fc007d4d0ebe766488fa",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Gjte9fvXKwUpVNd7ai3WctUrCaiPoZJGM",
+            "uncompressed": "1Hr4d1dnRjfca3HLaV9fXTWfoyEyc2vdih"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 9,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "eed1afd76bd1bbb4e7b40bde65a36b209548eeeb9c4fb9c053672e679f3dadcb",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "82136478c8d052c16c5ab05a3cb3aceffdad9fe3aa57e8536b252d69e039f3e8",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1AQpVeZhSxnQAgFHoZmjkDxAx8uwJNMWQ9",
+            "uncompressed": "1CKcz44uzLVLS1fzd3K4DsRadBCDFHXaBm"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "0e43e322d1b1e7257b3d7fcd07c8116aa95ca8837eea3fcff537299988e0ba43",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1KByaU8rJRdbP1kP9PCz6F6T7XmDQf5BWk",
+            "uncompressed": "17yykqLsGM9DS25Nvi7NGEyvDJxsQcDBHB"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 9,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "60663607d1bba503bceb676573ece0f6003240ec84075442365c72413e2f03f0",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "724c65622e614d26ec16b5846c28a927900849c73d6bc5046ba5c7d6439e8513",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1MDEy6brHUiRyvzrVPxw648PWpGxFuPcte",
+            "uncompressed": "1EvaoJM3tTvmFuYz7BXWedHumoT9twWaY5"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "4cd4e93f5692e593a739a4d0472a615dae2291c93e158ad8eac9efc4a99592e5",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1JPckXZqGvzkb3P9ca82YhNGd7iVKBqNUQ",
+            "uncompressed": "1E7wNp9WHaoy1FDGSBHT9NQ1tHD2iM6ZV9"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 91,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "0fb60f323089fdf14afd955bd779ecd33c6378ef992357f531c70cb19824f51f",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "b7fff491e5356afbc88a3655bb102bbda7d0a50a362018b39bf08117ad9139e5",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "14mDtFKNaQtEXBpL2pVTwFR7HWYa5NNcL4",
+            "uncompressed": "1AKEsNkVncEJDi3M1Wog7ibLWCp4cMNfHG"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "80841171e5136608883e352ba9186aab3d17b8b701010712939c1bf58fd37a57",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1L6MZtSVYdfyQyc6kqmJeYmm43Hf8AXupS",
+            "uncompressed": "1ChgCGFa4nfNKHginoFTgBksvfmHW1iRjV"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 91,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "7ce330d7cdb0b896721e8bf98f65132317bba455bb98099bf67d955173f92296",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "910168a47408ffa03f55f8ed93249e20bd0f4b7b07f725265ad730fdb374325e",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1JcSyTv4xNTKc2t537y1AFLvTTUmU4sFWP",
+            "uncompressed": "1JGr8W2ZBK77MGJLy59FVBM9znNbkgkKkA"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "52bd175d9b30324660b732ac2f1f6cd31d90a298c6fe722bf2038ba8aee48916",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1KJsbYgKYieMaCw3wiUJGBFVd4iTyoavtX",
+            "uncompressed": "1ApW6xaiZs6bgwynhh2KnUe2Kp8qmx3YFt"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 256,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "e214a5f681f9409b1cc08868b9cf707f5f944d6cf37527aa322ef7206b9488c8",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "ea5558118888ee15e175e2aa78a01fd8a69fa40f4919527a9a8e6e06fa0a8859",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1LmDaaJmkqAS37St2ehBHd2eEed2gk4AGj",
+            "uncompressed": "16LDD4VAXvXeyF3ES63hHMAFDA9Hoi6pMt"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "8b51ba46358d319e4dc06497d838adb6294eed8f6cbdbdd56a21fe6f98518d3d",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1F4mupXh44gUK8XbCxkHYevd66ahtPakge",
+            "uncompressed": "1KFQv7ZcKHSDDLVUk4cYMyuQU4C28ccEri"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 256,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "621ff5fa7d3db12aa6721cd138074a0667c8c0bb38608d09b89013e4cb56a5c7",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "2dd6bcfe66c0fc7e25c9b79b46ac12cbea4dbef1c27dc4a061cdc352f2c9c471",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1QAH3hwAsPWsMH8fmX1H5KuJ8H3BTg1j4o",
+            "uncompressed": "1FXK5TwFZtDB4fhrwfeAfFoGGUvYvDw9an"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "f42a7e8158c750c1351ed5d0cff7584e41d791ef99e4b826bb4980692f86a2bd",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1B1FBD4Rg7JmNNkbYRDgHMRmgpqWntxmvo",
+            "uncompressed": "1CGJGwAxSqZMHggoS9ThRY8TsJuuj8oY1t"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 7,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "9d1d426af950492a3d6dc883953e88ba81f8781006e19bd1c4bfdf6bf0862cdd",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "ed21b0d766e2d2b440c16883ce48e0602b58fb211ac41d4b29560a4dfde3d4fb",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "132VWqbegDSx53hUaQ1gCTstCgsEvdbszA",
+            "uncompressed": "1CHhPRAxM2ASGFMvZnwTepu6M8HyKgrHUP"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "6c30092d3a4c38d5bb50a9ba8f311741300b424365211700c322f18b1ff982c0",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PcTQa59xJgNXetKSJeuXCTU6CkqSXaV3w",
+            "uncompressed": "1QCkRMU246mAQ6tA9aSh2AwyUeDTwBAutZ"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 7,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "10f191929d06c4d2f1e41f429dcb63a10a08971de46564660a658e093c6c8107",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "bf720cff07482b1248f480a916d719ca665244b54cc442c2a4ef6d8417f3ecd2",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PozQrogkNoob7fXqS1wAGLszNkVLTkz5B",
+            "uncompressed": "1MgHiY9nUGKtuhvMDhCTGycgWKVQvWYTCC"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "5d1bfeb3b8f128346b3c3765d0179071cc143231ae15703e946b8df397ddc8ab",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "12wkQDu9kGAaVHTTA66zjMcqhKYbeKn9Jg",
+            "uncompressed": "13b8XvUT1eyvQr6FJtYRGKftqcnBR4tRC4"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 9,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "95665a534c92b087ac04a538e3623dbce0fa2d1ab2c9c18ea49b6600e24145b3",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "6b8378de842a5418d4ec2661beeb69910a9c60b45ffc8c79457985bdf114d076",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1LXdXARX3fcGPRrYkdR4FHu74Nk6wpQmcc",
+            "uncompressed": "1NZN2983xAT5q3DErSy6Js4xEqftiRwYnv"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "eb23e6755d49147491f138b6ca52c7321f5ba4e448fa405a84559e3217698518",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "18pyEYbdvkpqmsnru2UZNzPS1J7x8o8yQw",
+            "uncompressed": "1Cj8cQbdtY3QWsGErejY7MGidEaVToDBsY"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 9,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "9dfa7b4a6a51741afc80f25330838e790b6460ba904df6f052da9b3f31c82552",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "4e1c9647cafc50d66fa59350d1a7154fc0617c5f67180843fa97dbaa8bf52649",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "13wfYZPwsTqrWFU3bnN9VPzncXoS2hQAUk",
+            "uncompressed": "1MiUbr4S6cX6EoeQK23f2cJtKFWQXpenPy"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "ce4675d64978fd4be4f4051f93210ca9beea0646696f99ccd7e6d91bd7329d72",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1C8drw8kmTkZPfDyt4dxGJ9bRWDEoNAeT6",
+            "uncompressed": "1Ps5XF4y8GEHroS6Jwp7AEHzBbV2YEWq6p"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 91,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "10f84c5a1a082cf491aca1795eda9a7efeaaeb0abaa79f8d093aef8f465b2337",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "96e086fa69bb920a9cef547055170d3cbe5dfdc364152133730b10a671563d25",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1FdVDb8k6HgocZNiLAzhk8EGrkcYJNqEv4",
+            "uncompressed": "1KmE95cvKUy2WrXzp1jWoSBFDjRSXEgGZF"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "7a0b00f3b48412f1dd4f5c53e41678737163a7be04aac042742e07bc9c6d7d98",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1A4DpTnJdRkuqomSErmLGQNTUPsB2TU6JL",
+            "uncompressed": "12oZfgZzR59Bay3q77gsLdNn8scuiMiqda"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 91,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "7a4cd31a27cc01ddbaeb80982f3acf656ae3fd9f60a4d38de76d694723a46d54",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "95bc2bf35ac2436697157e6cfc574e8a674f732af2817c59fba1ce0315eaccb8",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PrgEAdFTxcsdq6f5XBTNYh7U4NQ5wLNhB",
+            "uncompressed": "1JZgp19tF1ri8gCD3FJQNEycYLk7QNoTRX"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "7fddd273c5139daa71d8433fa5a21ce2eeec33daa036c4dce6f9aeef8070177b",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1JxN7uRPks5z6MRSQYnTD4DUpSDdVTHZ6V",
+            "uncompressed": "1HicmwSx7xq2Qu1pesWu4nV5Nb3oMHWWDx"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 256,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "aaad0a5bd820617759d8b54a582a9ece9a92c07e01f4b2c531be9c40411113af",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "0b00ede4bc38a6a170f1395509a60c999b7964cd4375701fdafa23cf44c3419e",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1GQD5qfDKxnbSZfajquzVzoE6FekNBhBr3",
+            "uncompressed": "16mL4Khyyw2jDHy9Vhu1bfxdikCjjiF3uF"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "06a9757d65a931b196f588249703d48b320712c921deba22d7aec1c7d7987912",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1KvVqpVQooDBG9rhbzhLk152xYgQcFSggV",
+            "uncompressed": "1Pn8NFpsvtTzPSQSNMvzvWnVtCkSwnFWyy"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 256,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "d41d2c989be936f0f1804537d0f17e756c681a61de4ada4758db14779c69dcdd",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "a6890e220770abc27591edc77104ff5c821927ef59bda41ee0af50886d08c763",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1NjkWyRA2bdpMayfNmZRkAmq1fNp1n1C6s",
+            "uncompressed": "1HUvBTcert6FKGKHdPgcYrY2DVzngZgedR"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "0e9c28848dafce8c352d0f919d69fc730183b0072b9fc4b03f6f58752336213d",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "13iHN95HD4p5S5jn315QcdBqeg9QeGC5Re",
+            "uncompressed": "15SkDkjM3m5nHm1YZ7i51NecBjcRM8xqyC"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 7,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "bb138c51c388630c3394b7d6725b1640daacc065e3290192cc8811d37713c303",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "2528ccbf6324208fd469a7f899eac5fc99279b3ab5508cfeb18299a53851dab2",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "16HkWbAWSbEwztgvCCobiNkFuZm5sp1af1",
+            "uncompressed": "14WgzCFLCtcChfPy4dK1hrcLuUECT7Pkp2"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "a0a2240996a1faceb5a61ed462d7cab912da2f308f453fdff02114e64923fca3",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PqVFyzkmpHQgX9JB53YoaXGt7oHD3D7gm",
+            "uncompressed": "1PCA3MEbrbTSWYxn3LQ5b1pjBsE869k36x"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 7,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "5eeea2417cf1435f86355ffb113cf04a9880145ba43e6fe130acf717c2550d3a",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "eae7df5e4521dee3ae7b2d88897f4c1c77b8a48db9a50d373fb6fc7b340f0510",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1M1nHuwW5NoJ2SYZge3CfcAzBgUi6ZQTe",
+            "uncompressed": "1BXDEmED4EKwLbk5fgutpSmNtdadReoTLF"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "87a46f77f0aadf8aa9670530f436a31a7a15b4db6b9c9e88a45060567dffeaed",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1L2buUZe1yZQkbwC17CvwFNeNZZ8SZStJt",
+            "uncompressed": "1M1YWAa4Wt826AxawBfYAWnmPq6SnR18nw"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 9,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "7ddbf43d28d7bfabdf47428ebaeafe32ed4bb4230b49c8fc840171a28c9664c6",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "af96c1c849655e3304def094abbef7ae856b848b8effc05d4456f9f4d12e3067",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "145ooi4YxhFP3Hy3WnwkbdLTCoAj7Z2BRv",
+            "uncompressed": "1Hg15P7Mu1g66u4fasW3FkZ99YBDzUABiM"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "5e45d3f94eaf1a35002636fa86c39eabe7723b14e16664897dd13dce2b9db18e",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1tpVQ896mr8t1ZW6p7Qfww6ie8wmAT94o",
+            "uncompressed": "18dtbfghu5CSWk3LwZPNCXp9XZb45XNZwW"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 9,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "a76f132533a992d23df9dcc0839cef33b146874b376ade56ee7d4de7a8252870",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "be850160989f7f701eafdf9d7584c4ffd444f73a2a7fcf5be1f8da2194824b9f",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1JFUgo93RfTVD93x3FztKwLcKXFXaQRtZW",
+            "uncompressed": "1L7xc8zTzkjSfJAuuSWaYs8QGpDD9Gz6bR"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "5d50731fd6f890b07119330f0d3aca8050dc75ec878164aee0619f4ff0a63b94",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "14hqhfPtTk5yJhgAG8rptK4rwkWPJZzzGi",
+            "uncompressed": "1NhTqxxtMJwWDwf2ehvkxfSRMG69XQZbTi"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 91,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "9f9a3c7c87e922acb6266169323b6ed544633656abc4db8434c70bef83e67fa7",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "80fed0edebce60874ec74554b742e0cb289fd938eadbdf36e795109bcacbe4df",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "17Pi3Xkh4gBj9aWew68QnMGR83HWLgJdSb",
+            "uncompressed": "1KEZSHfswUgvv6kjorqdgA8XsQQM1bxMu3"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "4fd64c3ddb082ea80cdd5380acb81428c781b4474fc0bc3f1ef4458d987b3d74",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PxmwGVnKmztb1sUoh43H253iuawmPwTS3",
+            "uncompressed": "1HmpkfYb9yMQtS4LRZbW8fKn1VycapRGNP"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 91,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "80cfbb207450b8d2030252d6a0f8690685aa6b161c76d54d2a0ef415c26935ee",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "510fd255201cf623eab61c2d220666bda265d30b63bdc7b69c1f98588726b247",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "19BBiKr55mcJT5Y9i5NNLjQ7RM3GKyGATF",
+            "uncompressed": "172GuEfr9DGLpbizZz3UzJmbbPvbFTZtRb"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "b527d3500ea62132435e31745e732ce4091c942ba89a0bcdc2187a2f07877886",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Pcx34qZQARpHaVqgNrsPMQGYgnRX5RU82",
+            "uncompressed": "1K8MEiog4gDkZEWuQGRaPUnTFYGQXwDF4z"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 256,
+      "direction": "encrypt",
+      "output_len": 256,
+      "output_sha256": "a6cb9e1f4d919d11dbb8272914610978725d02eb6e28723179d4b4feada69c3c",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "eb58f970f4afa1d1a2d4ca2c275405f6f1aa9b69f0d66cce3e5d00a91be1b0e7",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1CquXP24K65cxTg1MSUESW22EzcB5rGxsa",
+            "uncompressed": "16PVgLiSsXZZ3P3XC83AU9byRuopPn1bXV"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "507dcfe3dfac171190c11f6f6735710b259d22ea889d320e91b545ea6f02d7a5",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1971LFLnL6ojmVnE1Tx2tw9i5r8nJzBvqg",
+            "uncompressed": "1FZQUBHd4JWWnehDcJ2r1X58yC5cFxsSqs"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "payload256",
+      "input_len": 256,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 256,
+      "direction": "decrypt",
+      "output_len": 256,
+      "output_sha256": "971968cd0b4bddbe18251734b32c717b13a541581e87d6a45e43640ece362907",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "98c005cf7a8d600a7b701f470127d51aa911086f0ba98202ec2d9952f6091e11",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Ekzyw2QDyagaphhw5gmmAYsHo9R9hfUxo",
+            "uncompressed": "1EDYV2DgYByRqqriGBvRyu7zu6w2gkjCUY"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "cca4cb5a47ad5b1c6a04e9ac402fd3b09482f15eb01dab33a5add47b73dbcc38",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "19gevUYhCzZzrbDtWaizz8yWPnM1qNpVhC",
+            "uncompressed": "19d4kkYCwNWM3U6sdXGPcABA1EF1NTGRWP"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 7,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "116f0b40471afadbf9460085da5d827f37068b264608784796a89e529961f5e2",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "e8da51cfcc0772ea9f4ed6c2daec9a234f4bab990190886d7b6bcd569b1df135",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "18bUNwuy2sfKsEjUPsoy4WjwU5W9DkWT2i",
+            "uncompressed": "1BN9Sy3LtKyYuvrgXPgBSTxskVePSwEBS1"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "207c6c74501a8213b2f773dc440a4d8c4f32243e7e663b906ffc831051d0ddfa",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Bs8KUtg4wXef7x2oSEjXZTGVEFtbtmPPm",
+            "uncompressed": "1EnQVuFK6rKoxz3RQ3AgdiCxUuMXcXk5Xx"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 7,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "2250bc66711b8c95b58aa5e4791de80e2a372b58c3aa7204649688a344d4464d",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "2e326b3e5aff811004bf68f987e8196deefd351e8fe888a0dcf72513524a20ff",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "19pgEhwy1BrXMb4cBWzmn71X7inaVzeQ2D",
+            "uncompressed": "16yMP2RWAaRsq4Hw2Cm8axWdRo4FmXV8eL"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "e506316d4fd316afa715aced60f32ad4806b8cc868fb9f556f8153ff56afac2b",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1KF9m35VCioNL9TK5CFMmwkybCis4SDnai",
+            "uncompressed": "1JjEtsGCRny4ofyu4ya5BaRLRqK3ahfhjS"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 9,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "5aeb1f0f8c56529d40790af641904d958d8e1ada90f6b178235cf567b58a5295",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "59a4d8043aabaaaff98be17fa853eff945d765e66645dd222c8f2a5505132dbe",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "15L6ATe7HfEbvFPXvAWWn9K3ib6SjWE9c5",
+            "uncompressed": "1L9hjpkz8R7Zu2tQwYLvFTBFaQrh3UxZvq"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "da8b0226a525a12e135d48df63b66ee4a46af071d4eca3f632543893a289187a",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1CoK1Xm86teqNyVyuEAqYPdqFP6QkYywGL",
+            "uncompressed": "1Ld9BzXM2xPu9oZjbibhzTjpjPvDFSPge3"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 9,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "75ed8e43d71faf770a28ef15834c8fb3cedd25f16340752ebd9e7c19c884f6c2",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "7b95b0f7768ce2d6417705bd12ab6b05a9ea83bd2889d21bf8dc92a05b00ea46",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1GN5pLCBSdyQGgfZ4vGjrNc8DwrZxzNNP8",
+            "uncompressed": "14asrxVz6ZkijSgdJnpi1wM1YKxjHsUVKg"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "76e7e780968c2a2cf607fa28b02bd8c192d44490d99912d8ebb80922b4d7deb6",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "14WvCkmE17KNTCDbSfj2XWk1Uo4PGuSgT9",
+            "uncompressed": "1JtGfbfUQKZ5E6Dx7EtCNHr9fLzTBLtMX3"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 91,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "7d5315edd30b683804398bf99233a39238983687fed39fd7fbedf4047f0cd5a7",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "3f00390931e5017638c6825b5946fe3d585cb616dfe641e3e88d31e47c605754",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "17vePUeSRm1jdBkqEu6fM4woJQenkuNZQg",
+            "uncompressed": "19wFyjKNpKXftB4svX1N7X81JomFcSyyRs"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "f0bc89cd3d1250ab6936fac24ecb3bf1210d5532cecdaecc3ba58eb125fa7f12",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "13BrkHjjtedT8pdMTGuHy26eFCrk6Loa7Q",
+            "uncompressed": "1CEonfKkeoMB5sF3axKXHsjdBoD1XVWVxZ"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 91,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "0a741ac83ecc0dab61536f30b448ff33cddeec0ebf6e343ce2849c0d39dd62f9",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "f39204a192428a53600da2644dbd4f3f407846ba509ca51e4789fb6d146ae073",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Kqj7bdbw19NJFWUQTvpPUzJygrQmzphHu",
+            "uncompressed": "1C2desX1yz1ggexDdAubQqzQaDFAmfXgwx"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "3d2ff4cafa1275c646d28d78dd02ea0040dbb40ed9a033213b4d6ed5a63911dc",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "16f9W44zmA9DGdsX31ypDNwCceB1wFYFZh",
+            "uncompressed": "1MdxGCA3dm9XtjirDcRNfyc2BkUvFh2wvH"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 512,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "1b3515d5c3c22eb25bf5d19bf80e886f3670766fb150108d4657c04d22f67dc2",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "536fb91a451ad1bd8ab119b9ce62221e89475dbfb659b6e8519457cc4f365645",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Kia14CXzcwkyR55JBr8CaEbu5YvU1v6dw",
+            "uncompressed": "1BVibt8LWw92brzvt6TZ8K4vZq8zCtMz5s"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "efaf87a58e5e570a34b091224fb2ba9fdad57cd34bcd720ff06757cb919cf669",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "12AXdJtbiFZrxodwT47NiLnatUKEkNJdut",
+            "uncompressed": "1GZoKjd59JCpPQyaLdLr5Bc4ZUKqf7MaSa"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "LEAD",
+      "square_key": "DBIFHCEGA",
+      "period": 512,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "08436ca5262fd27746752833fd259236eb42f64dbad17406ae7df21f1bd91c5d",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "6b4bf3b754b067dce4b44212a9cd0aa03360d51ffa713f1b774685571e419a6f",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "16FyWJvypzc3twhPXe1HsFtEAXu4Adq1uz",
+            "uncompressed": "1E1EWvgoK1YabSMYURdAULrD82PB6RcaRx"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "5b451658a9521d021693e6f12e495e71737decc2cf97eecf9ed1984b7fc065eb",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Nczzmt2UfsZmbR6ia4AgJeeVoQ3Jtdw5j",
+            "uncompressed": "1L6o5hqr3NokwVNTP8N7mtXZD9bubKW3SE"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 7,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "c016ab91143aba925ac452cae2def42a83566cb11473baa69a5b05a2d0bd24c5",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "94160cb425e33f16e87a3b147a9d969311f7e0b2be243fb474dd1d6f9c542d07",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1HXoLu4BxeHLkD92XuqfwgTH1HzBGrLrdM",
+            "uncompressed": "1HonDQ3mbV8ZGhMiBxxwtXUJzPMuVHQhP5"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "47dc5b759b3a7ee191808732154d29c88cddf27e7d8aaa7f5f7ae175781bc09c",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PsZcNg2RUHTnvt55UiBTXXWKecCMyVRSF",
+            "uncompressed": "1AnAFg2kKYrQM2AeRopBorgBk2dHGXqJwW"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 7,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "abcf60d9e6c56227547bc322e36d32364b2de8ff61c02d5645125d9e629322ff",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "fc1d986572a2ac2043cea7ff8fadbac73a153d9a0ce46122417cd332a98717dd",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1FcjcNmgVy5yftcGPCizCPEs9hG7oxK883",
+            "uncompressed": "1Mk9x6HZtz5wrX13mJgZ65wR71LSdTmQ4v"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "908975658016e3b38ca6984a05fdd2b90655ce28e10b5c63f451cce4ff19da65",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1JY46znPdpVF8TCFb4BruHfGDPH6J8aZAp",
+            "uncompressed": "1DDTz4aJLU7MjbveN4B2V73wq8Ce8uUcMm"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 9,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "3795e2bb8385ba9d417b687e604653ca6056a2f7cb17b576673ab327fbc93673",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "d497543aba04abf7e9563f52c84c25c2b669fa1ebf21c0fee3a7b5c95babf956",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "19oxh3gKvTqSLGETA2sbnzQppt85nYMzkJ",
+            "uncompressed": "1KvWf7sPikwZjfX29s5Nywg9GDnYDucPzC"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "0925299556842b7e8011c49b755682a3a45f25df13688bcc2696652bd1af7a7b",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1HZdUcyekL5bhL7Bh7nKWbwrvzF6onhSGv",
+            "uncompressed": "1ETisvwgUDu4NYhiySXBLB4n31JimT8nfQ"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 9,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "3137010284b64d0b85a850d75bcf4aab22a5020ad1b42dd30d7fa50d835a46f2",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "74877031218ae40c36d784722e1b037210cf8ab53f34f2a926e1e0f822f48d91",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "19cAF86A8fENGLSdnK5eCT1srGHTyQ1V1Q",
+            "uncompressed": "1Kks13x8U75xV4gHhWx34Db7KFoHrRMEdr"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "e60437154b6792c15cdd027f34ecb884e443862287a4db822822139f06ee2b1e",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1EyJFy6Q1JnvNHFp9pLN1VABjop9PkQx1H",
+            "uncompressed": "1J5RHP3VimPg7WG8bRCegnubS56HS3g5Ys"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 91,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "8aac2ea19289301df2d3c2b618d3d6aea14a180ff35f15d99a20d5147fb0348b",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "c79e52dafe26a25293c0163e0fcc924808d376c3b29c5adb35b87bdeba1070db",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1Q6hiTg7tSpWdReJVPu7UAaWYmurbzfiFB",
+            "uncompressed": "1MxhoupuiVrxiU98fgHKy6xwxd24Cx3aJ9"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "cfaf7af50c06eacaf919c633217f23ab01676533437ebf6b2ed33c6ef07ed3ab",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "12BieS61p9nxna1WTXbu8S8XfVp7hS8m2o",
+            "uncompressed": "18b49m8cBGVb3DKzNXW1GAp8ruwz9qYXtH"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 91,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "8d3370d2132089149a032a94fd1ee4c5191585082f41ba08420f0c310ad5dad1",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "f251a1bd8612af9f83341829a3ce5111c0d77b7af3000e1419da411a1f8de9d1",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1MbfwdGQPFeVsWnuYXrcdk52xo5tMz8Epa",
+            "uncompressed": "1Et3ehZWJjbXhBri15D8xcr963Z1EYvWHC"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "6134d7fda650337467a5a5d35f4e579d5664e4171718aa20bbb8bac0e91d75a1",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PW2a6JKKoCSLTkToMK1YHpCHSeLugsBCe",
+            "uncompressed": "1LZW7srYYowU3fScGgVGcvds9mqiswRL9E"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 512,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "3ec80ceb3c03b5a4eb4647d5387f13071088146de445c9ada2ffb706f98aec7d",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "c36b1de4f26a67014590ca7f9435bc5f7bea0a08a227dc0cf7f27edc352b4b52",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1KYd8qxSG97JGNhG3ED78vbobQQS7mG5SV",
+            "uncompressed": "1ETkpXCuMwafFnoSB1bBgiUFuAXXxcqrsQ"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "aabe7256754ead1b43029cd6dd55e5cc645b80342628316efb83fd44f0096522",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1AUmySLrem85GnGmWfWVwYJh6TdmMQMum1",
+            "uncompressed": "1EBDHVLycZrh9Frc2b6romAf1nSKfRyR9V"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "BTCSEED",
+      "square_key": "BTCSED",
+      "period": 512,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "f7038c1a5ca5ab93621ce725d03367eaa18b0ca2a9ac7a5e6ee5fa9710147e80",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "3e4b70a0e76f179c28c7afd0d8b0eff10129cf00292576ade687149bbc4f893b",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "15WXUrVgLoups6ac3tvAVVwq7y74CzMdH5",
+            "uncompressed": "1KHX4FdBBpEQtadJtxJ86CxVe5Kjtku8BQ"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "7cf94277cd5407426fc3652155b37cc64aee507c0d06f73e4331575136d7eeff",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1457Qe23tM5XCFmBvtGigrPjFHt5Kw4npw",
+            "uncompressed": "12eLxN68dKuEhGZGCCeKFnUy5DjnyP1fWp"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 7,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "3dd35b4b1bbb2078e998e948ea217efc0a5e02aca2d512155cad1abed72b28dd",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "08eb45790b1f257bca1f6aaf1a664edce098f5215e3589c1c28e0f322e96c514",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1GYxWVADi24WFz4nv9jgFZViC3oajvrWT8",
+            "uncompressed": "1KWJZHnFiSA41SqAXVap2CG8LqJzJ7oPU2"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "5311fb4ce967515286fd2cc7c1574d0629c86029332699d1763d15a62fecd87b",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "15YVvdELRr9J7RnbQrF4LcBbqYNhGRPtnL",
+            "uncompressed": "18w4pw4xoNc81cZkEavXiZrzGtGQ5V1wxK"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 7,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "1a28dffcec75d434f6e4ab54a0389774c3c61ebacca0a2aa7f119af8ed2674bd",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "d4758a231aa9935e3becd4fe585f218a53a5fc320bb57434ccfbedadc757cc46",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "12FVbTRRAMQkZN3hK1KUhDz8wXWMxb3W7C",
+            "uncompressed": "1FVHAswGcCVRmJ425QxcGoVxtLzJZh3Rzv"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "05792c1a7598b536e5e4200305d3d9a7de0dbf4fbb1942d1d87ad47a5193fa7c",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PggdmvCnBKrDxfDyv1camzy9RjFFA79Xs",
+            "uncompressed": "18WvVg8kgrLMNiFcsLLxmfpJywQaac9Jfn"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 9,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "01568f22512bdf28bb007e360db840a42fb445b552b9cdab5e459e943e6bd03e",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "1868094834420e794515d2416c3aa10c5afb93a54b7b1c1791adca366bccf4bc",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "13TVdAx1fb71XETpoaK6XMm6d9sEnCJfuU",
+            "uncompressed": "1Mq7VQcuJK8ZpiGdTz5qEFVrCGz16HBHvV"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "7520bbd43774a60ef260189e7918f3d198b160df52ba0b8f16a159b4132be0d8",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "149KXSjpFj1e42qbGu64o6tNoMxz763N9i",
+            "uncompressed": "134szp58Exv4LiT7LCq6HWYD1y8rQsVmuN"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 9,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "4eca253ca8888ceb8a6d768b89b8c4d461e1b3a63520a1a5134adb0d9205b51e",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "4ecc91103d690cb60e58ec7bde0a2b2f6331af1f70a9282234e98faee259eb5e",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1AAxoQaAep2sQEhks6cqkfibHS63uUJ8WM",
+            "uncompressed": "1EBLrpV2rkgb11fq9VGL9W7Z59odF3ZCQU"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "991fe06853b9e65d33869d798f5d20ce5e21f2d85ad961e72a9670d1a57c775d",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1PakxJVz83Tet86hDTuojfa4dQND8jmhqV",
+            "uncompressed": "1KTnem8mZrpkBoxbZvfZWPJCCgtj58qepY"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 91,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "3f4aa7b8c13c549425f74f7c9ddae6ca9b5e469a1fae01cf1752a518c98a041d",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "cd6107615747b9e1a7cbf3092b14f6f8261c5ea486a2f29a1e17c4c666eabff6",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1FyZ2n1bqU6XZbmKfZ2nWkqfbngGoJY2Y3",
+            "uncompressed": "1PNFLeWERFwLDYQwVeFodkTHHwAkYroGXs"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "5b90643df1eb694dfeb703684a5342672e7715facb99ace0eee2809bcdaf7c35",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1LLFiP8FKhrDuASWa55vnXZFszy3Bo6ruV",
+            "uncompressed": "19H6xXtxmLPsYwx2phsL5FpYpiZiKvRRP4"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 91,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "6d4bfb1dabdd2b56a4b52a3d1b3996e85ba3f98cdce0169a50bed8d147d29cbe",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "6c025a3dd1c751533c66abe21070d331ae4f6596ee6e98a87017c6ceee65f2a4",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "13jCWKi87FVCjuqorU2khdPv61fPKpB5N4",
+            "uncompressed": "1Jnk2PZFcHUZh7Cp8fzHo7assmj2pPdZTi"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "8bc71011b45b607fbae88cc38f8cfaa511fac29ccadd6936229eb1560561c709",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1JTPXYoifKSdgyppA6ggx7oMr2YuAcHcJQ",
+            "uncompressed": "1L3YKj2NbNwRkVbjp6wr7qz7iwA1eHHiji"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 512,
+      "direction": "encrypt",
+      "output_len": 512,
+      "output_sha256": "ce385d8dd1dbe495928e95a5913bccff37f4d4a6bf10a06177673e31c49ff88d",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "20a89d2b6fce7208175a3c0592df8ed92199927fd89a69f326471672ea3f4776",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1nUjdxzoDcps79AK72vVKH8WeSPfkZK2e",
+            "uncompressed": "16eFB7SoV3qca3efBhSMmdNFbLExMJwVis"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "04b4025e565624bf77652458c14b4a5f7ab6584d8d717f60c8ea168f7f380616",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "14ERHwkSCUky8jtaJjjHGqZKXPUnzKf1nc",
+            "uncompressed": "1E6jvYxMibphgfV1Fw45SnFmiek3LqyPuV"
+          },
+          "hit": false
+        }
+      ]
+    },
+    {
+      "input": "paired512",
+      "input_len": 512,
+      "square": "SHAKMODEST",
+      "square_key": "SHAKMODET",
+      "period": 512,
+      "direction": "decrypt",
+      "output_len": 512,
+      "output_sha256": "f5e92d893b24fa43b5b4f50e4fe2cb9aa78ebf9c5f4eba5ea268a70f4168117d",
+      "materials": [
+        {
+          "form": "sha256(output)",
+          "material_sha256": "a6e995fb7f21b2612f2dc007329f9cedc93c1340c1fe12cc0e83898b43f76bf4",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1EXsBJsHfXnhA9P3f6Fhe27u58HbrT27Dv",
+            "uncompressed": "14Fzjc2SfPTKgPtepHJU3djc1tTdaCMB6k"
+          },
+          "hit": false
+        },
+        {
+          "form": "sha256(reversed-output)",
+          "material_sha256": "eec89d526cb9b88514c8b5c618575dd800f4ab8c667b9c36e249af048b9ee397",
+          "valid_scalar": true,
+          "derived_addresses": {
+            "compressed": "1NU6CWnZGeicFqLcmq7vXYQxqjd9Qp35n3",
+            "uncompressed": "1uM9hEcqRGaCwboVYFixSfsBn2s1enskC"
+          },
+          "hit": false
+        }
+      ]
+    }
+  ],
+  "status": "NEGATIVE \u2014 no exact prize-address match"
+}

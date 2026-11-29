@@ -1,0 +1,173 @@
+{
+  "agent": "A09",
+  "experiment": "073-positional-decoder-2026-11-29",
+  "created_utc": "2026-11-29T14:29:05.658464+00:00",
+  "source": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+  "errors": [],
+  "primary_sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "input_integrity": {
+    "payload_length": 256,
+    "selector_length": 256,
+    "payload_length_is_256": true,
+    "selector_length_is_256": true,
+    "selector_alphabet_is_BCDE": true,
+    "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "selector_sha256": "70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f",
+    "pass": true
+  },
+  "planted_and_inverse": {
+    "width": 16,
+    "key_phrase": "BTCSEED",
+    "column_order": [
+      0,
+      7,
+      14,
+      2,
+      9,
+      6,
+      13,
+      4,
+      5,
+      11,
+      12,
+      3,
+      10,
+      1,
+      8,
+      15
+    ],
+    "planted": {
+      "plaintext_length": 256,
+      "ciphertext_differs_from_plaintext": true,
+      "letter_bag_preserved": true,
+      "recovered_equals_plaintext": true,
+      "pass": true
+    },
+    "inverse": {
+      "vectors": {
+        "payload256": {
+          "perm_is_bijection": true,
+          "inv_inverts_perm": true,
+          "decode_encode_round_trip": true,
+          "encode_decode_round_trip": true,
+          "encode_matches_perm": true,
+          "bag_preserved": true,
+          "pass": true
+        },
+        "selector256": {
+          "perm_is_bijection": true,
+          "inv_inverts_perm": true,
+          "decode_encode_round_trip": true,
+          "encode_decode_round_trip": true,
+          "encode_matches_perm": true,
+          "bag_preserved": true,
+          "pass": true
+        },
+        "planted256": {
+          "perm_is_bijection": true,
+          "inv_inverts_perm": true,
+          "decode_encode_round_trip": true,
+          "encode_decode_round_trip": true,
+          "encode_matches_perm": true,
+          "bag_preserved": true,
+          "pass": true
+        },
+        "reversed_payload": {
+          "perm_is_bijection": true,
+          "inv_inverts_perm": true,
+          "decode_encode_round_trip": true,
+          "encode_decode_round_trip": true,
+          "encode_matches_perm": true,
+          "bag_preserved": true,
+          "pass": true
+        },
+        "constant256": {
+          "perm_is_bijection": true,
+          "inv_inverts_perm": true,
+          "decode_encode_round_trip": true,
+          "encode_decode_round_trip": true,
+          "encode_matches_perm": true,
+          "bag_preserved": true,
+          "pass": true
+        },
+        "random211": {
+          "perm_is_bijection": true,
+          "inv_inverts_perm": true,
+          "decode_encode_round_trip": true,
+          "encode_decode_round_trip": true,
+          "encode_matches_perm": true,
+          "bag_preserved": true,
+          "pass": true
+        },
+        "random100": {
+          "perm_is_bijection": true,
+          "inv_inverts_perm": true,
+          "decode_encode_round_trip": true,
+          "encode_decode_round_trip": true,
+          "encode_matches_perm": true,
+          "bag_preserved": true,
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "pass": true
+  },
+  "shuffle_null": {
+    "statistic": "16-column row chi-square (072 order_audit definition)",
+    "observed": 414.999755799756,
+    "reference_072_full256": 414.9997557997558,
+    "observed_matches_072_reference_rel_tol_1e-9": true,
+    "null": "selector-preserving (within B/C/D/E class) shuffle",
+    "seed": 20261129,
+    "trials_run_screening": 2000,
+    "trials_declared_for_judging": 10000,
+    "trials_standard_072": 100000,
+    "note": "Screening null only: 2000 trials resolve p to ~5e-4. A09.md declares 10000 trials for judging; 072's standard is 100000. Do not report this as either.",
+    "exceedances": 3,
+    "p_mc": 0.001999000499750125,
+    "p_mc_standard_error": 0.0009985007493751872,
+    "null_mean": 331.4720195360192,
+    "null_sd": 23.287191026976277,
+    "selector_letter_table_invariant_first_10_trials": true
+  },
+  "oracle_controls": {
+    "positive_control_key1": {
+      "derived": {
+        "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+        "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"
+      },
+      "expected": {
+        "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+        "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm"
+      },
+      "pass": true
+    },
+    "negative_control_dummy_sha256_of_payload": {
+      "candidate_sha256_recorded_not_raw": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+      "scalar_in_range": true,
+      "derived_addresses": [
+        "1KBJrZok7FAdUMaHPCiUbNVF6nLFuyJgm4",
+        "1Cwi6W9vvbB4GVce4DxAqCYkqxPdEWHuSe"
+      ],
+      "matches_any_target": false,
+      "pass": true
+    },
+    "targets": [
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+    ],
+    "pass": true
+  },
+  "payload_structured_score_reference_only": {
+    "scored_length": 256,
+    "covered_chars": 3,
+    "coverage": 0.01171875,
+    "max_char_fraction": 0.1015625,
+    "threshold_coverage": 0.65,
+    "threshold_min_length": 128,
+    "passes_scoring_half_only": false,
+    "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+  },
+  "overall_controls_pass": true
+}

@@ -1,0 +1,237 @@
+{
+  "experiment": "073-positional-decoder-2026-11-29",
+  "agent": "A07",
+  "assignment": "SalPhaseIon digit streams positional combination vs even256",
+  "sources": {
+    "primary_capture": "raw/web/live/salphaseion/response.bin",
+    "primary_sha256_field_in_072_report": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "region_map": "experiments/sal_final_search/sal_regions.json",
+    "order_report": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+    "payload_length": 256,
+    "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "selector_length": 256,
+    "selector_sha256": "70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f",
+    "selector_role": "loaded and validated only; no role in combinations"
+  },
+  "digit_streams": {
+    "LEAD91": {
+      "compact_slice": [
+        0,
+        91
+      ],
+      "length": 91,
+      "raw_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "digit_sha256": {
+        "a1": "baada508a1913cf2dc19eb508dd43aa768af149ab0854bfda264a720910c6f61",
+        "square106": "e7098891b151574534a9eec7c0023a62753693198408226785e68c8290e1d7e9"
+      }
+    },
+    "TAIL570": {
+      "compact_slice": [
+        195,
+        765
+      ],
+      "length": 570,
+      "raw_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "digit_sha256": {
+        "a1": "a5b7bfaeb6da44df94ec216a791ae3b68801561f4f875f442202dbbf48f5536f",
+        "square106": "5ed600c8cbd307fd7542fdc7148ad31d8cedb0661898a4205d44e18b8f345c70"
+      }
+    }
+  },
+  "declared_rules": {
+    "alignment": "position 0 only; no fitted offsets",
+    "length_rule": "keystream shorter than 256 repeats cyclically from position 0 (period = stream length); longer is truncated to 256",
+    "rules": [
+      "mod26-add",
+      "xor-ascii",
+      "interleave-full"
+    ],
+    "mappings": [
+      "a1",
+      "square106"
+    ],
+    "scalar_form": "sha256(material) for every material"
+  },
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "serializations": [
+    "compressed",
+    "uncompressed"
+  ],
+  "positive_control": {
+    "key": "1",
+    "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+    "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+    "status": "PASS"
+  },
+  "counts": {
+    "streams": 2,
+    "mappings": 2,
+    "rules": 3,
+    "materials": 12,
+    "address_checks": 48,
+    "hits": 0
+  },
+  "records": [
+    {
+      "label": "LEAD91/a1/mod26-add",
+      "stream": "LEAD91",
+      "mapping": "a1",
+      "rule": "mod26-add",
+      "material_length": 256,
+      "material_sha256": "1e9b85906b371c4f110efbe6c7c276b0a7acf2a85da8b33712a7477407927d98",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1DRFohT5hoLbqzrnkDCEJ7KgcHqiGc2Aoi",
+        "uncompressed": "166fTLU1LWmNz6bKkB1pApYgcAHkk4FDpx"
+      }
+    },
+    {
+      "label": "LEAD91/a1/xor-ascii",
+      "stream": "LEAD91",
+      "mapping": "a1",
+      "rule": "xor-ascii",
+      "material_length": 256,
+      "material_sha256": "2286a5b4d4ca295c7b261fd0376cd97aff81c4bbc30ba36630be4281f65c8972",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1ArHqyi729whLosRpVFTSbwJCtMsePaxmA",
+        "uncompressed": "1LdJNMjmjra5t8ZDU1995HfR6vS3kqqZ7"
+      }
+    },
+    {
+      "label": "LEAD91/a1/interleave-full",
+      "stream": "LEAD91",
+      "mapping": "a1",
+      "rule": "interleave-full",
+      "material_length": 347,
+      "material_sha256": "539fb94f9d28144d82378ad418d53e41887cd1553406ec87bb23c0053bbf4f35",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1BGiUDsyWw3aiUK1NKTG8iooqnhvH4kwnN",
+        "uncompressed": "12vm9rAYWzKUKWpnLRqFDPbv7ciQ34BhbS"
+      }
+    },
+    {
+      "label": "LEAD91/square106/mod26-add",
+      "stream": "LEAD91",
+      "mapping": "square106",
+      "rule": "mod26-add",
+      "material_length": 256,
+      "material_sha256": "78df496c8ed675d8adc0a55edc717aa70d6eee3dff753f1d48c134ca74092c1c",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1GVkPSqy7kF5ctY37wSeEbXmm5sNS9iz4F",
+        "uncompressed": "1KvMzQM2on3cPfkoFC4W2C91VyevhDMryy"
+      }
+    },
+    {
+      "label": "LEAD91/square106/xor-ascii",
+      "stream": "LEAD91",
+      "mapping": "square106",
+      "rule": "xor-ascii",
+      "material_length": 256,
+      "material_sha256": "c5adcf4e01fda8911f33d18a50cebb4f74aa37f4a1605533a828324589c30beb",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1PeaRpPZcmcC8K73kCWwWsCoJxjggS57gC",
+        "uncompressed": "1FxzGe5eeMmUEL8nBv7sEH5QQwoFvpPRX9"
+      }
+    },
+    {
+      "label": "LEAD91/square106/interleave-full",
+      "stream": "LEAD91",
+      "mapping": "square106",
+      "rule": "interleave-full",
+      "material_length": 347,
+      "material_sha256": "7567c4671f10a969018da88a231b8421cb3841898a8a11e9ce4daade82708d86",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1PWLL5fJX8771228CbM4C1waq7yL6bARgh",
+        "uncompressed": "14VtS9ZW1czsoTeqDNEgMghJtpKTWNeDtY"
+      }
+    },
+    {
+      "label": "TAIL570/a1/mod26-add",
+      "stream": "TAIL570",
+      "mapping": "a1",
+      "rule": "mod26-add",
+      "material_length": 256,
+      "material_sha256": "51f8c7000bebc676ae2fac17ba29a4d95de59c2594183b50c0caa48620eae628",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1LxbWoZGQmNgJKggm5yjMH65smPsxVSc4F",
+        "uncompressed": "177PNYa1BL6uNYZrMHcw8V3mMqAfTXZnnC"
+      }
+    },
+    {
+      "label": "TAIL570/a1/xor-ascii",
+      "stream": "TAIL570",
+      "mapping": "a1",
+      "rule": "xor-ascii",
+      "material_length": 256,
+      "material_sha256": "79dd810bf59827b66dba95eb454c6bcb2d08ac0998c764ab182e95a63ce3a976",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1MB2xHc5KyVaarK39JpeCwR1wBhRN5fxMt",
+        "uncompressed": "1BSPDksbsUutuEggDb3a647oubqPPHdHRH"
+      }
+    },
+    {
+      "label": "TAIL570/a1/interleave-full",
+      "stream": "TAIL570",
+      "mapping": "a1",
+      "rule": "interleave-full",
+      "material_length": 826,
+      "material_sha256": "5fe53740cbe94f2f0b41700f10a2c81c30fb2ca2b3344416e6a372e2af34505d",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1L6aNRvaMDGk1yPhtAxPrveBw4eEuA2zfz",
+        "uncompressed": "1VmfTc9DRSHNE5VcwcquM5eQSxJu4pAN9"
+      }
+    },
+    {
+      "label": "TAIL570/square106/mod26-add",
+      "stream": "TAIL570",
+      "mapping": "square106",
+      "rule": "mod26-add",
+      "material_length": 256,
+      "material_sha256": "1018d901b5f2003dabb08a56854f59cd258653b299a394982690b96b674c537f",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "16VxMtmaBTF4vJewmkB3LdU6uAZu6sm468",
+        "uncompressed": "1H9ChGp4gosod96ifzp3xeNG9XtHTTX4nP"
+      }
+    },
+    {
+      "label": "TAIL570/square106/xor-ascii",
+      "stream": "TAIL570",
+      "mapping": "square106",
+      "rule": "xor-ascii",
+      "material_length": 256,
+      "material_sha256": "a9d2612b3c367136460465a58407021556ffc00dfba831d1cb908a20357dfd10",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "19hw6jC9rMiTBkKu3K7LvPN5kuonGhN5hz",
+        "uncompressed": "1D59dJvSHEG4guV9NQgyRkf9BhBNkDMSPF"
+      }
+    },
+    {
+      "label": "TAIL570/square106/interleave-full",
+      "stream": "TAIL570",
+      "mapping": "square106",
+      "rule": "interleave-full",
+      "material_length": 826,
+      "material_sha256": "b59b71b38176c7f64702281506a23a9e48d57d6b2882ed51b9968bbfa26dc0d4",
+      "valid_scalar": true,
+      "addresses": {
+        "compressed": "1BHuMS9mt1u57QWnpnEAvWTXTLU9HuSFnc",
+        "uncompressed": "1Q1iQE9fbBJcYSU2tHEDr3bCChwwwWoNWA"
+      }
+    }
+  ],
+  "hits": []
+}

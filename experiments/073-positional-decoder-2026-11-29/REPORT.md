@@ -57,3 +57,37 @@ No probe result exists yet. A hit, a control failure, or a plaintext-gate pass c
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated)
 - `.github/workflows/ci.yml` (repo root, new)
 - `results/` — empty until CI runs
+
+## CI verdict — Batch 001 (run 46272963883, head 90eda8d)
+
+Repository tests: **PASS** (279 evidence entries hash-checked; portable-path +
+pycache fixes in fix rounds 2–3). All 9 probes ran. **Total hits: 0.**
+
+| Probe | Materials | Comparisons/checks | Control | Hits |
+|---|---:|---:|---|---:|
+| A02 columnar | 120 | 480 | PASS | 0 |
+| A03 routes | 44 (28 unique) | 176 | PASS | 0 |
+| A04 selector-shift | 132 | 528 derivations, 0 score-gate passes | PASS | 0 |
+| A05 bifid2 | 96 | 192 addresses, roundtrip 24/24 | PASS | 0 |
+| A06 numeric | 70 | 420 addresses (210 keys) | PASS | 0 |
+| A07 digitstreams | 12 | 48 | PASS | 0 |
+| A08 half-split | 54 | — | PASS | 0 |
+| A09 controls | integrity/planted/inverse/oracle all True; row stat 414.9998 reproduced; screening null p=0.001999 (2,000 trials) | — | PASS | — |
+| A10 oracle audit | vectors **2/3** | scripts scanned 8/8, banned tokens 0 | **FAIL — see below** | — |
+
+**Critical open item (Batch 002, priority 0):** A10's k=2 compressed known
+vector FAILED — expected `1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb`, stdlib
+derivation produced `1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP`; k=1 vectors pass in
+both serializations. Until an independent cross-check (e.g. the `cryptography`
+library's SECP256K1) in CI establishes whether the expected vector or the
+shared stdlib derivation is wrong for k>1, **all Batch 001 negative results
+are provisional** — a derivation bug that is invisible at k=1 could produce
+false negatives for real candidate scalars. This is an integrity finding,
+not a decoding discovery; the batch is **not** promoted to a wave.
+
+**A07 correction confirmed in CI:** digit streams re-derive byte-for-byte as
+LEAD91 = compact[0:91], TAIL570 = compact[195:765] (registry slices), so the
+`full[194:764]` slice in `scripts/analyze_salphaseion.py` is inconsistent
+with the registry — correction logged for Batch 002.
+
+Result JSONs from the CI artifact are committed under `results/`.
