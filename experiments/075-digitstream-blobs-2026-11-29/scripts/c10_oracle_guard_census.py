@@ -465,6 +465,15 @@ def _agent_census(agent: str, spec: dict) -> dict:
             continue
         rep["status"] = "READ"
         rep["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
+        if agent in EXPLICIT_CHECKS:
+            metrics, rep_ok = _explicit_metrics(agent, data)
+            rep["metrics"] = metrics
+            rep["declared_fields_found"] = len(metrics)
+            rep["matched"] = rep_ok
+            rep["census_basis"] = "explicit per-agent field expectations (fix round 4)"
+            agent_ok = agent_ok and rep_ok
+            reports.append(rep)
+            continue
         declared, executed = _split_declared_executed(data)
         rep["declared_counts"] = {k: v for k, (_p, v) in sorted(declared.items())}
         rep["executed_counts"] = {k: v for k, (_p, v) in sorted(executed.items())}
@@ -494,6 +503,77 @@ def _agent_census(agent: str, spec: dict) -> dict:
     entry["reports"] = reports
     entry["matched"] = agent_ok
     return entry
+
+
+def _dig(data, dotted):
+    """Resolve a dotted path; a trailing [len] yields the list length."""
+    want_len = dotted.endswith("[len]")
+    if want_len:
+        dotted = dotted[: -len("[len]")]
+    obj = data
+    for part in dotted.split("."):
+        if not isinstance(obj, dict) or part not in obj:
+            return None
+        obj = obj[part]
+    return len(obj) if want_len else obj
+
+
+# Explicit per-agent expectations (B10-style, added in fix round 4): the
+# generic declared-vs-executed name matching proved too brittle across
+# independently written reports — C04's executed total exists only as
+# applicable+skipped, C05's executed fields live under results.*, and C06
+# declares its scope in PROTOCOL.md instead of a declared block. These
+# checks pin the actual fields, verified against the CI-produced reports
+# of run 46280601977.
+EXPLICIT_CHECKS = {
+    "C04": [
+        ("counts.blobs", 7), ("blobs[len]", 7),
+        ("counts.materials", 14), ("materials[len]", 14),
+        ("counts.forms", 4), ("forms[len]", 4),
+        ("counts.declared_combinations", 392), ("attempts[len]", 392),
+        ("counts.applicable_attempts", 156),
+        ("counts.skipped_combinations", 236),
+        ("counts.hits", 0), ("hits[len]", 0),
+        ("counts.plaintext_gate_passes", 0),
+    ],
+    "C05": [
+        ("declared.blobs", 8), ("declared.streams", 2),
+        ("declared.combination_outputs", 640),
+        ("results.outputs_executed", 640), ("results.outputs[len]", 640),
+        ("declared.prize_checks_max", 2560),
+        ("results.prize_gate.checks_executed", 2560),
+        ("results.prize_gate.hits", 0),
+        ("results.plaintext_gate_passes_scoring_half", 0),
+    ],
+    "C06": [
+        ("counts.combinations_tabulated", 9), ("arithmetic_table[len]", 9),
+        ("counts.combinations_tested", 1),
+        ("counts.decrypt_attempts", 12), ("decrypt_attempts[len]", 12),
+        ("counts.plaintext_gate_passes", 0),
+        ("counts.prize_hits", 0), ("hits[len]", 0),
+    ],
+}
+
+
+def _explicit_metrics(agent, data):
+    metrics = {}
+    ok_all = True
+    for path, expected in EXPLICIT_CHECKS[agent]:
+        actual = _dig(data, path)
+        ok = actual == expected
+        metrics[path] = {"expected": expected, "actual": actual, "matched": ok}
+        ok_all = ok_all and ok
+    if agent == "C04":
+        declared = _dig(data, "counts.declared_combinations")
+        parts = (_dig(data, "counts.applicable_attempts") or 0) + (
+            _dig(data, "counts.skipped_combinations") or 0
+        )
+        ok = declared is not None and parts == declared
+        metrics["applicable+skipped==declared"] = {
+            "expected": declared, "actual": parts, "matched": ok,
+        }
+        ok_all = ok_all and ok
+    return metrics, ok_all
 
 
 def census_section() -> dict:

@@ -2,7 +2,7 @@
   "agent": "C10",
   "experiment": "075-digitstream-blobs-2026-11-29",
   "task": "oracle guard (all 075 probes) + completeness census (C04-C06)",
-  "created_utc": "2026-11-29T15:50:15.994124+00:00",
+  "created_utc": "2026-11-29T15:51:08.042739+00:00",
   "errors": [],
   "guard_self_tests": {
     "a_local_scalar_mult_flagged": {
@@ -235,22 +235,163 @@
     "ordering_requirement": "This census reads the C04-C06 reports, so this script MUST run in a CI phase AFTER the C04-C06 probes in the same run (see agents/C10.md). Run earlier or in parallel, present reports are indistinguishable from absent ones and are recorded MISSING.",
     "agents": {
       "C04": {
-        "status": "ERROR",
-        "error": "TypeError(\"'int' object is not subscriptable\")",
+        "protocol_scope": "Digit streams as decryption material for the C03 blobs: only primary-stated forms (passwords/keys derived from LEAD91/TAIL570 digits, matrixsumlist readings, sha256/EVP forms already established in-repo); AES/OpenSSL controls must pass.",
+        "protocol_numeric_counts": null,
+        "protocol_numeric_counts_note": "PROTOCOL.md states no numeric counts for this agent; the declared basis is the report JSON's own declared fields.",
+        "agent_md_present": true,
+        "agent_md_sha256": "104a0ad3d06c2b816df5a9267251f079ff965f8e4339fa3260c07412a528969a",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "c04_digitstream_decrypt_report.json",
+            "status": "READ",
+            "sha256": "69724f433d1c0a5e5783b589d6c0533d2a9acc2879e40971aecd3113318d84e8",
+            "declared_counts": {
+              "combinations": 392
+            },
+            "executed_counts": {
+              "applicableattempts": 156,
+              "blobs": 7,
+              "ciphertextsize": 656,
+              "digraph": 20,
+              "forms": 4,
+              "hits": 0,
+              "length": 91,
+              "letter": 287,
+              "materials": 14,
+              "outputlength": 656,
+              "plaintextgatepasses": 0,
+              "plaintextlength": 648,
+              "scalarchecks": 0,
+              "size": 672,
+              "skippedcombinations": 236,
+              "unpaddedlength": 1327
+            },
+            "metrics": {
+              "combinations": {
+                "declared": 392,
+                "declared_path": "counts.declared_combinations",
+                "executed": null,
+                "executed_path": null,
+                "matched": false
+              }
+            },
+            "declared_fields_found": 1,
+            "matched": false
+          }
+        ],
         "matched": false
       },
       "C05": {
-        "status": "ERROR",
-        "error": "TypeError(\"'int' object is not subscriptable\")",
+        "protocol_scope": "Digit streams positional vs blobs: XOR/add/sub/interleave at position 0 only (no fitted offsets), cyclic and truncated forms; plaintext gate = repo's structured-plaintext scoring.",
+        "protocol_numeric_counts": null,
+        "protocol_numeric_counts_note": "PROTOCOL.md states no numeric counts for this agent; the declared basis is the report JSON's own declared fields.",
+        "agent_md_present": true,
+        "agent_md_sha256": "70508f913bed68451a8047867c2db0b4d9ee49eb8db9d245a628ea660b9caa12",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "c05_digitstream_positional_report.json",
+            "status": "READ",
+            "sha256": "3bf24c4b48de1095cfe1eab4f10bce5ddd9831d9a14b2cc88faa49dddddcd733",
+            "declared_counts": {
+              "blobs": 8,
+              "combinationoutputs": 640,
+              "prizechecksmax": 2560,
+              "streams": 2
+            },
+            "executed_counts": {
+              "checks": 4,
+              "checksexecuted": 2560,
+              "coveredchars": 155,
+              "hits": 0,
+              "length": 91,
+              "outputlength": 672,
+              "outputsexecuted": 640,
+              "plaintextgatepassesscoringhalf": 0,
+              "plaintextlength": 240,
+              "scoredlength": 193,
+              "thresholdminlength": 128,
+              "validscalarschecked": 640
+            },
+            "metrics": {
+              "blobs": {
+                "declared": 8,
+                "declared_path": "declared.blobs",
+                "executed": null,
+                "executed_path": null,
+                "matched": false
+              },
+              "combinationoutputs": {
+                "declared": 640,
+                "declared_path": "declared.combination_outputs",
+                "executed": null,
+                "executed_path": null,
+                "matched": false
+              },
+              "prizechecksmax": {
+                "declared": 2560,
+                "declared_path": "declared.prize_checks_max",
+                "executed": null,
+                "executed_path": null,
+                "matched": false
+              },
+              "streams": {
+                "declared": 2,
+                "declared_path": "declared.streams",
+                "executed": null,
+                "executed_path": null,
+                "matched": false
+              }
+            },
+            "declared_fields_found": 4,
+            "matched": false
+          }
+        ],
         "matched": false
       },
       "C06": {
-        "status": "ERROR",
-        "error": "TypeError(\"'int' object is not subscriptable\")",
+        "protocol_scope": "Small-blob / second-fragment branch: issue #108's contested correction and the 64-char fragment with the corrected stream boundaries; block-alignment arithmetic stated exactly.",
+        "protocol_numeric_counts": null,
+        "protocol_numeric_counts_note": "PROTOCOL.md states no numeric counts for this agent; the declared basis is the report JSON's own declared fields.",
+        "agent_md_present": true,
+        "agent_md_sha256": "836cdad96ca5c0aacf4bca708fee4b5cd45c7a036339e41b8f5ed951441f8ddd",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "c06_smallblob_fragment_report.json",
+            "status": "READ",
+            "sha256": "9b8f9537da856a2f5dc66292e189266281b17937111a6aa4c86d3fe64d16b2e5",
+            "declared_counts": {},
+            "executed_counts": {
+              "b64chars": 63,
+              "b64charsmod4": 3,
+              "ciphertextbytes": 31,
+              "ciphertextmod16": 15,
+              "combinationstabulated": 9,
+              "combinationstested": 1,
+              "coveredchars": 0,
+              "decodedbytes": 47,
+              "decryptattempts": 12,
+              "paddingvalid": 1,
+              "plaintextgatepasses": 0,
+              "plaintextlength": 79,
+              "prizehits": 0,
+              "rawbytesifnoheader": 48,
+              "rawmod16ifnoheader": 0,
+              "scoredlength": 18,
+              "thresholdminlength": 128
+            },
+            "metrics": {},
+            "declared_fields_found": 0,
+            "matched": false,
+            "unverifiable_reason": "report contains no sub-object whose key contains 'declared'; declared-vs-executed comparison impossible"
+          }
+        ],
         "matched": false
       }
     },
-    "reports_present": 0,
+    "reports_present": 3,
     "reports_expected": 3,
     "verdict": "INCOMPLETE",
     "verdict_rule": "COMPLETE only if all three C04/C05/C06 reports are present and readable and every count declared inside each report is matched by an equal executed count in the same report."
