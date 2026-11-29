@@ -58,3 +58,17 @@ CI checklist for the parent: repo tests pass; A10 + oracle self-check/B01 still 
 - Root appends (append-only): `discoveries.md` Discovery #78 (C08), `evidence.md` CLM-049 (C08), `dead_ends.md` Dead End #47 (C07)
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated), `INVESTIGATION_PROGRAM.md` §5 register row (CI still pending)
 - `results/` — empty until CI runs
+
+## CI verdict — Batch 003 (runs 46280426604 → 46280601977 → 46280774435)
+
+Final state: **CI SUCCESS, census COMPLETE, guard PASS** (run 46280774435, 20s). Fix rounds were probe/census defects only (C03 text decoding, C04 B6 padded decode + control criterion, C05 read_text kwarg ×2, C10 census unpacking + explicit expectations) — no family result changed between runs.
+
+- C01/C02 PASS: wrong-stream damage = 1 producer, 1 derived output, 0 consumers; 2 values changed, no new decoding step.
+- C03 PASS: 50-entry inventory; 6 distinct block-aligned Salted__ ciphertexts.
+- C04: 392 declared / 156 attempted / 236 skipped, gate passes 0, hits 0, controls PASS.
+- C05: 640 outputs / 2,560 checks, hits 0, planted control recovered.
+- C06: 9 combos, 1 tested (A+z+B), 12 attempts, hits 0. The single padding-valid attempt (five-token concat, EVP-MD5, direct) scores coverage 0.0 — chance padding, not plaintext.
+- C07 closure PASS (Dead End #47 stands). C09 controls all pass. C10 guard PASS, census COMPLETE (explicit expectations).
+- Root records appended: Discovery #78, CLM-049, Dead End #47.
+
+**Verdict: ALL VERIFIED NEGATIVE — Branch 4 of the 075 CONTINUE tree. Batch 003 is NOT a wave.**
