@@ -1,0 +1,451 @@
+"""A04 (Batch 001 / Experiment 073): position-dependent substitution.
+
+Selector (B/C/D/E) as position-varying shift, and Vigenere / Beaufort /
+variant-Beaufort key-streams keyed by primary words, over the even256
+payload. Design is declared in agents/A04.md; this script implements
+exactly those variants and nothing else:
+
+  Family S: selector-only shifts, 3 declared maps x 2 ops        =  6
+  Family W: 5 primary words x 3 stream modes x 3 formulas        = 45
+  Family C: 5 primary words x 3 formulas, repeating stream plus
+            selector rank shift added to the key-stream          = 15
+  Total variants                                                 = 66
+
+Per output (256-letter string): materials are sha256(output) and
+sha256(reversed output); each material is checked as a private key
+against both prize targets, compressed and uncompressed.
+
+NOTE on the prime map: experiment 072 used primes for bit *selection*.
+Here 2/3/5/7 are used only as additive shift magnitudes mod 26; every
+position is transformed, none is selected or dropped. Distinct operation.
+
+Pure Python, stdlib only, no network. Address derivation is copied from
+the repo's scripts/derive_address.py. Positions are original payload
+indices 0..255; TAIL offsets are never reset.
+
+Pre-registered plaintext scoring: English digraph count over a fixed set
+of 30 digraphs, plus vowel ratio. Sustained-plaintext score gate:
+digraph_count >= 40 AND 0.35 <= vowel_ratio <= 0.50. A score-gate pass
+alone is not a solution (PROTOCOL gate 2 also needs a planted/inverse
+control for the same rule).
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+
+# --------------------------------------------------------------------------
+# Locations (resolved relative to this file; no absolute paths)
+# --------------------------------------------------------------------------
+
+EXP_DIR = Path(__file__).resolve().parents[1]          # 073-...
+REPO_ROOT = Path(__file__).resolve().parents[3]        # repo root
+ORDER_REPORT = (
+    REPO_ROOT
+    / "experiments"
+    / "072-prime-bit-selector-2026-10-14"
+    / "order_report.json"
+)
+REPORT_OUT = EXP_DIR / "results" / "a04_selector_shift_report.json"
+
+# --------------------------------------------------------------------------
+# Fixed constants (declared in agents/A04.md)
+# --------------------------------------------------------------------------
+
+TARGETS = [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa",
+]
+
+CONTROL_KEY_INT = 1
+CONTROL_ADDRESSES = {
+    "compressed": "1BgGZ9tcN4rm9KBzDn7KprQz87SZ26SAMH",
+    "uncompressed": "1EHNa6Q4Jz2uvNExL497mE43ikXhwF6kZm",
+}
+
+SELECTOR_MAPS = {
+    "rank": {"B": 0, "C": 1, "D": 2, "E": 3},
+    "letter_value": {"B": 1, "C": 2, "D": 3, "E": 4},
+    "prime": {"B": 2, "C": 3, "D": 5, "E": 7},
+}
+SELECTOR_OPS = ["add", "sub"]
+
+KEY_WORDS = ["LEAD", "BTCSEED", "SHAKMODEST", "CAUSALITY", "THESEEDISPLANTED"]
+STREAM_MODES = ["repeating", "autokey_plaintext", "autokey_output"]
+FORMULAS = ["vigenere_add", "beaufort", "variant_beaufort"]
+
+ENGLISH_DIGRAPHS = {
+    "TH", "HE", "IN", "ER", "AN", "RE", "ON", "AT", "EN", "ND",
+    "TI", "ES", "OR", "TE", "OF", "ED", "IS", "IT", "AL", "AR",
+    "ST", "TO", "NT", "NG", "SE", "HA", "AS", "OU", "IO", "LE",
+}
+VOWELS = set("AEIOU")
+DIGRAPH_GATE_MIN = 40
+VOWEL_RATIO_GATE_MIN = 0.35
+VOWEL_RATIO_GATE_MAX = 0.50
+
+EXPECTED_COUNTS = {
+    "family_S": 6,
+    "family_W": 45,
+    "family_C": 15,
+    "variants_total": 66,
+    "materials_total": 132,
+    "derivations_total": 528,
+}
+
+# --------------------------------------------------------------------------
+# Address derivation -- copied from scripts/derive_address.py (pure Python)
+# --------------------------------------------------------------------------
+
+P = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F
+N = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
+GX = 0x79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798
+GY = 0x483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8
+ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
+
+
+def inv(a: int, m: int) -> int:
+    return pow(a, m - 2, m)
+
+
+def pt_add(ax, ay, bx, by):
+    if ax is None:
+        return bx, by
+    if bx is None:
+        return ax, ay
+    if ax == bx and ay == by:
+        lam = (3 * ax * ax) * inv(2 * ay, P) % P
+    else:
+        lam = (by - ay) * inv(bx - ax, P) % P
+    rx = (lam * lam - ax - bx) % P
+    ry = (lam * (ax - rx) - ay) % P
+    return rx, ry
+
+
+def scalar_mult(k: int):
+    rx, ry = None, None
+    qx, qy = GX, GY
+    while k:
+        if k & 1:
+            rx, ry = pt_add(rx, ry, qx, qy)
+        qx, qy = pt_add(qx, qy, qx, qy)
+        k >>= 1
+    return rx, ry
+
+
+def hash160(data: bytes) -> bytes:
+    return hashlib.new("ripemd160", hashlib.sha256(data).digest()).digest()
+
+
+def b58check(payload: bytes) -> str:
+    raw = payload + hashlib.sha256(hashlib.sha256(payload).digest()).digest()[:4]
+    n = int.from_bytes(raw, "big")
+    s = ""
+    while n:
+        s = ALPHABET[n % 58] + s
+        n //= 58
+    pad = len(payload) - len(payload.lstrip(b"\x00"))
+    return "1" * pad + s
+
+
+def privkey_bytes_to_address(key_bytes: bytes, compressed: bool = True) -> str:
+    k = int.from_bytes(key_bytes, "big")
+    x, y = scalar_mult(k)
+    if compressed:
+        prefix = b"\x02" if y % 2 == 0 else b"\x03"
+        pubkey = prefix + x.to_bytes(32, "big")
+    else:
+        pubkey = b"\x04" + x.to_bytes(32, "big") + y.to_bytes(32, "big")
+    return b58check(b"\x00" + hash160(pubkey))
+
+
+def valid_scalar(key_bytes: bytes) -> bool:
+    return len(key_bytes) == 32 and 0 < int.from_bytes(key_bytes, "big") < N
+
+# --------------------------------------------------------------------------
+# Letter helpers (A0, mod 26)
+# --------------------------------------------------------------------------
+
+
+def vals(text: str) -> list[int]:
+    return [ord(ch) - 65 for ch in text]
+
+
+def text(values: list[int]) -> str:
+    return "".join(chr(65 + (v % 26)) for v in values)
+
+
+def apply_formula(formula: str, p: int, k: int) -> int:
+    if formula == "vigenere_add":
+        return (p + k) % 26
+    if formula == "beaufort":
+        return (k - p) % 26
+    if formula == "variant_beaufort":
+        return (p - k) % 26
+    raise ValueError(f"unknown formula: {formula}")
+
+# --------------------------------------------------------------------------
+# Variant construction (deterministic order; IDs V001..V066)
+# --------------------------------------------------------------------------
+
+
+def transform_selector(payload_v, selector, map_id, op):
+    shifts = SELECTOR_MAPS[map_id]
+    out = []
+    for i, p in enumerate(payload_v):
+        s = shifts[selector[i]]
+        out.append((p + s) % 26 if op == "add" else (p - s) % 26)
+    return text(out)
+
+
+def transform_word(payload_v, key_word, stream_mode, formula,
+                   selector=None):
+    """Word key-stream variant. If selector is given (Family C), the
+    stream is repeating and the selector rank shift is added to the
+    key-stream value at each position before the formula is applied."""
+    key_v = vals(key_word)
+    length = len(key_v)
+    rank = SELECTOR_MAPS["rank"]
+    out_v: list[int] = []
+    for i, p in enumerate(payload_v):
+        if selector is not None:
+            k = (key_v[i % length] + rank[selector[i]]) % 26
+        elif stream_mode == "repeating":
+            k = key_v[i % length]
+        elif stream_mode == "autokey_plaintext":
+            k = key_v[i] if i < length else payload_v[i - length]
+        elif stream_mode == "autokey_output":
+            k = key_v[i] if i < length else out_v[i - length]
+        else:
+            raise ValueError(f"unknown stream mode: {stream_mode}")
+        out_v.append(apply_formula(formula, p, k))
+    return text(out_v)
+
+
+def build_variants(payload, selector):
+    payload_v = vals(payload)
+    variants = []
+
+    # Family S: V001..V006
+    for map_id in ["rank", "letter_value", "prime"]:
+        for op in SELECTOR_OPS:
+            variants.append({
+                "family": "S",
+                "params": {"map": map_id, "op": op},
+                "output": transform_selector(payload_v, selector, map_id, op),
+            })
+
+    # Family W: V007..V051 (key -> stream mode -> formula)
+    for key_word in KEY_WORDS:
+        for stream_mode in STREAM_MODES:
+            for formula in FORMULAS:
+                variants.append({
+                    "family": "W",
+                    "params": {"key": key_word, "stream": stream_mode,
+                               "formula": formula},
+                    "output": transform_word(payload_v, key_word,
+                                             stream_mode, formula),
+                })
+
+    # Family C: V052..V066 (key -> formula; repeating + selector rank)
+    for key_word in KEY_WORDS:
+        for formula in FORMULAS:
+            variants.append({
+                "family": "C",
+                "params": {"key": key_word, "stream": "repeating",
+                           "formula": formula,
+                           "selector_shift": "rank_added_to_keystream"},
+                "output": transform_word(payload_v, key_word, "repeating",
+                                         formula, selector=selector),
+            })
+
+    for idx, variant in enumerate(variants, start=1):
+        variant["variant_id"] = f"V{idx:03d}"
+    return variants
+
+# --------------------------------------------------------------------------
+# Scoring (pre-registered; see module docstring)
+# --------------------------------------------------------------------------
+
+
+def score_output(output: str) -> dict:
+    digraph_count = sum(
+        1 for i in range(len(output) - 1)
+        if output[i:i + 2] in ENGLISH_DIGRAPHS
+    )
+    vowel_count = sum(1 for ch in output if ch in VOWELS)
+    vowel_ratio = vowel_count / len(output)
+    return {
+        "digraph_count": digraph_count,
+        "vowel_count": vowel_count,
+        "vowel_ratio": vowel_ratio,
+        "passes_plaintext_score_gate": bool(
+            digraph_count >= DIGRAPH_GATE_MIN
+            and VOWEL_RATIO_GATE_MIN <= vowel_ratio <= VOWEL_RATIO_GATE_MAX
+        ),
+    }
+
+# --------------------------------------------------------------------------
+# Candidate checking
+# --------------------------------------------------------------------------
+
+
+def check_material(material: bytes) -> dict:
+    record = {
+        "material_fingerprint_sha256": hashlib.sha256(material).hexdigest(),
+        "valid_scalar": valid_scalar(material),
+        "hits": [],
+    }
+    if not record["valid_scalar"]:
+        return record
+    for compressed in (True, False):
+        address = privkey_bytes_to_address(material, compressed=compressed)
+        if address in TARGETS:
+            record["hits"].append({
+                "address": address,
+                "serialization": "compressed" if compressed else "uncompressed",
+            })
+    return record
+
+
+def positive_control() -> dict:
+    key_bytes = CONTROL_KEY_INT.to_bytes(32, "big")
+    result = {}
+    for compressed in (True, False):
+        label = "compressed" if compressed else "uncompressed"
+        address = privkey_bytes_to_address(key_bytes, compressed=compressed)
+        result[label] = {
+            "address": address,
+            "expected": CONTROL_ADDRESSES[label],
+            "match": address == CONTROL_ADDRESSES[label],
+        }
+    result["pass"] = all(entry["match"] for entry in result.values())
+    return result
+
+# --------------------------------------------------------------------------
+# Main
+# --------------------------------------------------------------------------
+
+
+def main() -> int:
+    source = json.loads(ORDER_REPORT.read_text(encoding="utf-8"))
+    payload = source["payload"]
+    selector = source["selector"]
+
+    assert len(payload) == 256, f"payload length {len(payload)} != 256"
+    assert len(selector) == 256, f"selector length {len(selector)} != 256"
+    assert all("A" <= ch <= "Z" for ch in payload), "payload not A-Z"
+    assert set(selector) <= set("BCDE"), "selector letters outside B/C/D/E"
+
+    control = positive_control()
+    assert control["pass"], "positive control FAILED: address oracle broken"
+
+    variants = build_variants(payload, selector)
+    counts = {
+        "family_S": sum(1 for v in variants if v["family"] == "S"),
+        "family_W": sum(1 for v in variants if v["family"] == "W"),
+        "family_C": sum(1 for v in variants if v["family"] == "C"),
+        "variants_total": len(variants),
+        "materials_total": 0,
+        "derivations_total": 0,
+    }
+
+    records = []
+    all_hits = []
+    score_gate_passes = []
+    for variant in variants:
+        output = variant["output"]
+        assert len(output) == 256
+        score = score_output(output)
+        if score["passes_plaintext_score_gate"]:
+            score_gate_passes.append(variant["variant_id"])
+
+        materials = {}
+        for label, material in [
+            ("sha256_output", hashlib.sha256(output.encode("ascii")).digest()),
+            ("sha256_reversed_output",
+             hashlib.sha256(output[::-1].encode("ascii")).digest()),
+        ]:
+            checked = check_material(material)
+            materials[label] = checked
+            counts["materials_total"] += 1
+            if checked["valid_scalar"]:
+                counts["derivations_total"] += 4  # 2 targets x 2 serializations
+            for hit in checked["hits"]:
+                all_hits.append({
+                    "variant_id": variant["variant_id"],
+                    "material": label,
+                    **hit,
+                })
+
+        records.append({
+            "variant_id": variant["variant_id"],
+            "family": variant["family"],
+            "params": variant["params"],
+            "output_sha256": hashlib.sha256(
+                output.encode("ascii")).hexdigest(),
+            "output_length": len(output),
+            "score": score,
+            "materials": materials,
+        })
+
+    assert counts["family_S"] == EXPECTED_COUNTS["family_S"]
+    assert counts["family_W"] == EXPECTED_COUNTS["family_W"]
+    assert counts["family_C"] == EXPECTED_COUNTS["family_C"]
+    assert counts["variants_total"] == EXPECTED_COUNTS["variants_total"]
+    assert counts["materials_total"] == EXPECTED_COUNTS["materials_total"]
+    # Planned derivations = 528; the realised count drops only if a
+    # material is not a valid secp256k1 scalar (recorded per material).
+    counts["derivations_planned"] = EXPECTED_COUNTS["derivations_total"]
+
+    report = {
+        "experiment": "073-positional-decoder-2026-11-29",
+        "agent": "A04",
+        "method": "selector-shift + primary-word Vigenere/Beaufort/autokey",
+        "source": {
+            "order_report": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+            "primary_sha256": source.get("primary_sha256"),
+            "source_protocol_sha256": source.get("protocol_sha256"),
+            "payload_sha256": hashlib.sha256(
+                payload.encode("ascii")).hexdigest(),
+            "selector_sha256": hashlib.sha256(
+                selector.encode("ascii")).hexdigest(),
+            "payload_length": len(payload),
+            "selector_length": len(selector),
+        },
+        "targets": TARGETS,
+        "positive_control": control,
+        "scoring": {
+            "digraph_set_size": len(ENGLISH_DIGRAPHS),
+            "digraph_gate_min": DIGRAPH_GATE_MIN,
+            "vowel_ratio_gate": [VOWEL_RATIO_GATE_MIN, VOWEL_RATIO_GATE_MAX],
+            "note": "Score-gate pass alone is not a solution; PROTOCOL "
+                    "gate 2 also requires a planted/inverse control.",
+        },
+        "counts": counts,
+        "hits": all_hits,
+        "plaintext_score_gate_passes": score_gate_passes,
+        "variants": records,
+    }
+
+    REPORT_OUT.parent.mkdir(parents=True, exist_ok=True)
+    REPORT_OUT.write_text(json.dumps(report, indent=2), encoding="utf-8")
+
+    print(
+        "A04 selector-shift: variants={variants} materials={materials} "
+        "derivations={derivations} hits={hits} score_gate_passes={passes} "
+        "control=PASS".format(
+            variants=counts["variants_total"],
+            materials=counts["materials_total"],
+            derivations=counts["derivations_total"],
+            hits=len(all_hits),
+            passes=len(score_gate_passes),
+        )
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

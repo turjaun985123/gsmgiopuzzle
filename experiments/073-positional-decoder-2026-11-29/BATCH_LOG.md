@@ -1,0 +1,21 @@
+# Batch Log — Batch 001 / Experiment 073
+
+| Time (+06) | Event |
+|---|---|
+| 2026-11-29 20:17 | Owner order received: clone repo, solve puzzle, 10 agents per batch, no "wave" label until promising discovery, no local tests — CI only |
+| 2026-11-29 20:20 | Owner confirmed proceeding after security flag on clone output; added: all data very organized, professional |
+| 2026-11-29 20:20 | Repo cloned (EXIT 0); README / FINAL_SOLUTION / 072 REPORT+CONTINUE read. Status confirmed: NOT SOLVED, latest snapshot 072 |
+| 2026-11-29 20:2x | Program scaffold created: `INVESTIGATION_PROGRAM.md`, this experiment folder, PROTOCOL with A01–A10 assignments |
+| 2026-11-29 20:21 (+06) | Coordinator launched Batch 001; read program, 073 README/PROTOCOL, 072 REPORT/CONTINUE, FINAL_SOLUTION, AGENTS.md, derive_address.py, 069 offline_oracle.py, pyproject.toml |
+| 2026-11-29 20:21–20:24 (+06) | **10 agents actually ran (A01–A10, parallel)** — all 10 returned. A01 census (no probe, by design); A02–A10 each wrote agent file + one probe script |
+| 2026-11-29 20:24 (+06) | Coordinator integration fixes: A05/A07 probes moved from repo-root `scripts/` into this experiment's `scripts/`; repo-root resolution fixed `parents[1]` → `parents[3]` in both; A07 derivation path fixed to `ROOT/scripts/derive_address.py`. Verified by inspection: all 9 probes contain both target strings; no banned tokens except A10's own scan list (self-excluded) |
+| 2026-11-29 20:24 (+06) | Synthesis written: `REPORT.md`, `CONTINUE.md`, `.github/workflows/ci.yml` (repo root). No local execution of any probe or test at any point |
+| — | Consolidated push by parent; CI verdict **pending** |
+
+## Files produced (Batch 001)
+
+- `agents/A01.md` … `agents/A10.md` — 10 agent files
+- `scripts/` — 9 probes: `a02_columnar.py`, `a03_routes.py`, `a04_selector_shift.py`, `a05_bifid2.py`, `a06_numeric.py`, `a07_digitstreams.py`, `a08_halfsplit.py`, `a09_controls.py`, `a10_oracle_audit.py`
+- `REPORT.md`, `CONTINUE.md`, this log
+- `.github/workflows/ci.yml` at repo root
+- `results/` — empty until CI runs
