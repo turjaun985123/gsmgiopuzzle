@@ -29,6 +29,7 @@ jobs:
         run: python -m pytest tests/test_repository.py -q
 
       - name: Run Experiment 073 probes (Batch 001)
+        if: always()
         run: |
           set -e
           for probe in experiments/073-*/scripts/*.py; do
