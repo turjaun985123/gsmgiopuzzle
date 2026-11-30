@@ -72,3 +72,20 @@ CI checklist for the parent: repo tests pass; A10 + B01/oracle self-check + C10 
 - Root append (append-only): `dead_ends.md` Dead End #48 (D01)
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated), `INVESTIGATION_PROGRAM.md` §5 register row (CI still pending)
 - `results/` — empty until CI runs
+
+## CI verdict — Batch 004 (runs 46281879181 FAILURE → 46352374387 SUCCESS, 25s)
+
+First run failed in phase 1 (D02 SyntaxError — dict key `pass`; D09 combination pair infeasible by construction; D07 X16 length expectation wrong). One consolidated fix round; second run **SUCCESS, all steps green, census COMPLETE, guard PASS**.
+
+- D01 PASS: Dead End #48 recorded; #47/#78/CLM-049/#48 each exactly once.
+- **D02 PASS: reproduction 3/3 exact** (414.9998 / 418.3309 / 350.7997); refined permutation null (10,000, seeded): **after_Z p = 0.00090, full256 p = 0.00070**; controls all_pass.
+- D03: 8 pre-registered spans, **none significant** (best p 0.0255 vs Bonferroni 0.00625) — the signal is NOT span-localised.
+- **D04: STRUCTURE LOCALISATION (CI-verified, controls pass):** columns — full256 col **9** (p 0.0002, Δ38.2), after_Z col **4** (p 0.0013, Δ24.3) and col **9** (p 0.0002, Δ32.8); classes — **B** (p 0.0017 / 0.0006) and **D** (p 0.0069 / 0.0037) in both objects. Planted control recovered columns {3,11} exactly; homogeneous negative clean.
+- D05: citation census **NOT CITED** (0 relation hits) — branch (b) stays arithmetic-only.
+- D06: 8 relation families, 28 oracle checks, hits 0.
+- D07: census complete at documented lengths (E_C/E_S = 15-byte truncated solver records); Cosmic 0x77 = 3×, chance-level.
+- D08: 6 payload self-combinations, hits 0.
+- D09: **all controls pass** (localisation, structure, combination, negative).
+- D10: guard PASS, census COMPLETE (9/9).
+
+**Verdict: PROMISING DISCOVERY (first of the programme)** — meets the pre-registered criteria: CI-verified, survives the refined null, controls pass, and points to a testable decoding step (Batch 005, 076 CONTINUE Branch 2: positional decoder restricted to columns {4,9} × classes {B,D}). Batch 004 is promoted in the register per program §5. The puzzle is NOT solved.

@@ -2,14 +2,14 @@
   "agent": "D09",
   "experiment": "076-order-signal-2026-11-29",
   "script": "experiments/076-order-signal-2026-11-29/scripts/d09_controls.py",
-  "created_utc": "2026-11-29T16:04:13.823267+00:00",
+  "created_utc": "2026-11-30T04:18:22.785784+00:00",
   "summary": {
     "order_signal_localisation_pass": true,
     "structure_columns_pass": true,
-    "combination_pass": false,
+    "combination_pass": true,
     "negative_control_pass": true,
     "statistic_self_check_pass": true,
-    "all_pass": false
+    "all_pass": true
   },
   "declared_counts": {
     "controls": 4,
@@ -243,22 +243,27 @@
       "payload_sha256": "18aa9c84e83a48d22e2d8879840642e80dd4530be4578a3f86e49bb237e941a0"
     },
     "combination": {
-      "pass": false,
+      "pass": true,
       "construction_ok": true,
-      "construction": "per byte: AND-mask = (Y-X)/2 (a submask of X at every position by the choice of Y); forced bits P=Q=1 on the mask, seeded-RNG free bits of X split between P and Q, 0 elsewhere",
+      "construction": "per byte: AND-mask = (Y-X)/2 (disjoint from X at every position by the choice of Y); forced bits P=Q=1 on the mask, seeded-RNG free bits of X split between P and Q, 0 elsewhere",
       "op_definitions": "byte-wise, position 0, truncate to min length (zip semantics): xor, add mod 256",
-      "p_sha256": "a6383f1f6f44de89848ac03851ac77ed16647e7db1734812e9c1e3a9da215c33",
-      "q_sha256": "d92a6cf9a16c9da11552f744eb0d593d86e24f5fcd5d8cf26f0fb274ecf9effe",
+      "p_sha256": "3286f066974aab10c7a635c440c7647cdebc15248e603e656a06758b4e24b7a3",
+      "q_sha256": "48c09f42b2c8d5c31f5df08bf8772ef5b6a886155b83e9b2f7cd8087626f4e3f",
       "xor_target_sha256": "da185545b43789b71ec99c1058d12ab12df3ea1a8283f1773cc3a3dc34470307",
-      "add_target_sha256": "a23060690a095ad1433f37dd1cedf138b760464808d89594be6e30b59549b9fc",
-      "xor_recovered_exactly": false,
-      "add_recovered_exactly": false,
+      "add_target_sha256": "15cfc723ca785bd0acd835c168a3e44dd28711c2719970d2150aec4a8826ef9d",
+      "xor_recovered_exactly": true,
+      "add_recovered_exactly": true,
       "xor_gate": {
         "length": 256,
-        "non_a_z_count": 36,
-        "score": null,
-        "passes_gate": false,
-        "failure_reason": "bytes outside A-Z (A04 presupposition)"
+        "non_a_z_count": 0,
+        "score": {
+          "digraph_count": 145,
+          "vowel_count": 110,
+          "vowel_ratio": 0.4296875,
+          "passes_plaintext_score_gate": true
+        },
+        "passes_gate": true,
+        "failure_reason": null
       },
       "add_gate": {
         "length": 256,
@@ -275,7 +280,7 @@
       "truncation_check": {
         "operand_truncated_to": 200,
         "result_length": 200,
-        "equals_xor_target_prefix": false
+        "equals_xor_target_prefix": true
       }
     },
     "negative_control": {
@@ -353,7 +358,7 @@
       },
       "payload_sha256": "a9f6e3d9b6e983e566f38ed5f6b6739afcaf6c704f96d600853aaca5e88f40c6"
     },
-    "all_pass": false
+    "all_pass": true
   },
   "hits": []
 }

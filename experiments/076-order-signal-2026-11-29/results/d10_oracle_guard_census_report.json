@@ -2,7 +2,7 @@
   "agent": "D10",
   "experiment": "076-order-signal-2026-11-29",
   "task": "oracle guard (all 076 probes) + explicit-expectation census (D01-D09)",
-  "created_utc": "2026-11-29T16:04:21.952706+00:00",
+  "created_utc": "2026-11-30T04:18:27.268413+00:00",
   "errors": [],
   "guard_self_tests": {
     "a_local_scalar_mult_flagged": {
@@ -177,7 +177,7 @@
       },
       "d02_order_statistics.py": {
         "status": "CLEAN",
-        "sha256": "91550676c78ab333e37edbbff4d5e08e2813cc6c02270b78a451e2f8a7d9223b",
+        "sha256": "c63655eba7c5bd429240b2c55aae74eff721fac3c0de9ebb4ca26c199dbe9f0a",
         "oracle_import_detected": false,
         "oracle_call_sites": [],
         "order_audit_import_detected": false,
@@ -220,7 +220,7 @@
       },
       "d07_chain4_census.py": {
         "status": "CLEAN",
-        "sha256": "f580882b8b9f55a4876bc93f34bcd5e30c80f76e642fb823965adba70a0848a3",
+        "sha256": "aadc229763ef31258c694897facae66eb9e529d6c5b30f1d34ffbb26f17a9275",
         "oracle_import_detected": false,
         "oracle_call_sites": [],
         "order_audit_import_detected": false,
@@ -236,7 +236,7 @@
       },
       "d09_controls.py": {
         "status": "CLEAN",
-        "sha256": "73799d56abe98128e3d16cc2e978cced2425bca0507e7358273dc4d9bc62b63a",
+        "sha256": "d35cb1dde6716ebfb2785e040b7986a067755c537d777d03ea3f8cfd848bfe4c",
         "oracle_import_detected": false,
         "oracle_call_sites": [],
         "order_audit_import_detected": false,
@@ -375,9 +375,49 @@
         "census_basis": "explicit per-agent field expectations (C10 fix round 4 pattern)",
         "agent_md_present": true,
         "agent_md_sha256": "68fbb492cc4290a3908fa205b4b765cabc53aadefcb9de8ef0228819c417b556",
-        "status": "MISSING",
-        "reports": [],
-        "matched": false
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d02_order_statistics_report.json",
+            "status": "READ",
+            "sha256": "81dfe2daf8894b5531e0848c89c851b8812fa4cc105de72a9fd2bc7771f4a1cc",
+            "metrics": {
+              "declared_counts.objects": {
+                "expected": 3,
+                "actual": 3,
+                "matched": true
+              },
+              "declared_counts.permutations_per_null": {
+                "expected": 10000,
+                "actual": 10000,
+                "matched": true
+              },
+              "executed_counts.objects": {
+                "expected": 3,
+                "actual": 3,
+                "matched": true
+              },
+              "executed_counts.permutations_per_null": {
+                "expected": 10000,
+                "actual": 10000,
+                "matched": true
+              },
+              "executed_counts.statistics_reproduced_exact": {
+                "expected": 3,
+                "actual": 3,
+                "matched": true
+              },
+              "controls.all_pass": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              }
+            },
+            "declared_fields_found": 6,
+            "matched": true
+          }
+        ],
+        "matched": true
       },
       "D03": {
         "report_file_expected": "d03_span_localisation_report.json",
@@ -389,7 +429,7 @@
           {
             "file": "d03_span_localisation_report.json",
             "status": "READ",
-            "sha256": "35ace7a0683ad92c9f902253ecd4d90bef8726961f95fac2a9994d79b2aced9a",
+            "sha256": "76cd4b063da4ba8d73447cdb8093e77ced0897440a973b385969c3a1c20d5e07",
             "metrics": {
               "declared_counts.spans": {
                 "expected": 8,
@@ -548,7 +588,7 @@
           {
             "file": "d07_chain4_census_report.json",
             "status": "READ",
-            "sha256": "fd6a1e340299f8d1d5a8ed4ce440152893454f60830d7de7f469ce2e8101509e",
+            "sha256": "8df81a364e13770cea4d6a9f04dd72023f20c8778655f708caaa04e62745e3a1",
             "declared_counts": {
               "topics": 4,
               "targets": 27
@@ -636,7 +676,7 @@
           {
             "file": "d09_controls_report.json",
             "status": "READ",
-            "sha256": "4eb9af81c90ab980be734d4086639d0fba1a594a68b4d0b7281811b83588ef89",
+            "sha256": "bd2e8cc959f915a43453dd2c9c7dfa7ef9785d9ed94ae59de1bc9a3b6f5568cd",
             "declared_counts": {
               "controls": 4,
               "permutations_per_null": 10000
@@ -652,17 +692,17 @@
         "matched": true
       }
     },
-    "reports_present": 8,
+    "reports_present": 9,
     "reports_expected": 9,
-    "verdict": "INCOMPLETE",
+    "verdict": "COMPLETE",
     "verdict_rule": "COMPLETE only if all 9 reports D01-D09 are present and readable, every pinned explicit check (D02/D03/D06 exact values, D08 declared-vs-executed equality + required keys, controls.all_pass true for D02/D03/D06/D08) matched, and every unpinned report's declared_counts == executed_counts where both exist."
   },
   "overall": {
     "guard_verdict": "PASS",
     "guard_files_failed": [],
     "self_tests_pass": true,
-    "census_verdict": "INCOMPLETE",
-    "verdict": "INCOMPLETE",
+    "census_verdict": "COMPLETE",
+    "verdict": "COMPLETE",
     "verdict_rule": "COMPLETE only if the guard passes, both self-tests pass, and the census is COMPLETE."
   }
 }

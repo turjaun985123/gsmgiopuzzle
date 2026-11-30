@@ -2,7 +2,7 @@
   "agent": "D07",
   "experiment": "076-order-signal-2026-11-29",
   "script": "experiments/076-order-signal-2026-11-29/scripts/d07_chain4_census.py",
-  "summary": "Chain-4/Cosmic census: 27/27 targets executed, 33 facts, 7 primary-anchored operands, failures=['X16 E_C/E_S extraction']; cosmic 0x77 offsets [589, 858, 1263] (count 3, PRIMARY bytes); all Chain-4 plaintext facts (marker +-, 30B operand parse, 7 marked blocks, 11 total 0x77) are DOCUMENTED-ONLY/SOLVER text \u2014 the 1151B plaintext and the 1168B mystery blob have no file in-repo and the mystery blob is EXCLUDED.",
+  "summary": "Chain-4/Cosmic census: 27/27 targets executed, 34 facts, 9 primary-anchored operands, failures=[]; cosmic 0x77 offsets [589, 858, 1263] (count 3, PRIMARY bytes); all Chain-4 plaintext facts (marker +-, 30B operand parse, 7 marked blocks, 11 total 0x77) are DOCUMENTED-ONLY/SOLVER text \u2014 the 1151B plaintext and the 1168B mystery blob have no file in-repo and the mystery blob is EXCLUDED.",
   "declared_counts": {
     "topics": 4,
     "targets": 27
@@ -39,7 +39,7 @@
       "observed_sha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
       "pass": true
     },
-    "all_pass": false
+    "all_pass": true
   },
   "hits": [],
   "facts": [
@@ -221,6 +221,13 @@
       "provenance": "SOLVER"
     },
     {
+      "topic": "operand",
+      "file": "evidence.md",
+      "offset_or_line": 156,
+      "excerpt_or_bytes_hex": "E_C + E_S hex text as documented (30 hex chars = 15 B each, truncated; CHAIN 1/2 SOLVER derivations, CLM-009)",
+      "provenance": "SOLVER"
+    },
+    {
       "topic": "0x77",
       "file": "experiments/004-cosmic/cosmic_decrypted.bin",
       "offset_or_line": "scan",
@@ -341,6 +348,22 @@
       "offset": 16565,
       "length": 32,
       "sha256": "37ec1d8724e97d398f4d7cdc8c0659259cc771416262068f5983f7ac895a1f66",
+      "provenance": "SOLVER"
+    },
+    {
+      "name": "chain_key_E_C_15B_truncated",
+      "file": "evidence.md",
+      "offset": 10760,
+      "length": 15,
+      "sha256": "f3dd4933d2687ee3fa4b6a77b1de91ce0a1e1305e35cfd2ed1c0152d48cfc2ab",
+      "provenance": "SOLVER"
+    },
+    {
+      "name": "chain_key_E_S_15B_truncated",
+      "file": "evidence.md",
+      "offset": 10828,
+      "length": 15,
+      "sha256": "5a40a4b940bc68bdf609ac747d8e4fed69bb58c70eadd391c9c4ba329dab54f8",
       "provenance": "SOLVER"
     }
   ],
@@ -464,9 +487,7 @@
       "count_0x77_mentions": 11
     }
   },
-  "target_failures": [
-    "X16 E_C/E_S extraction"
-  ],
+  "target_failures": [],
   "excluded": [
     {
       "name": "chain4_mystery_blob_1168B",

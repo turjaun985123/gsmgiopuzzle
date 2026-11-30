@@ -2,7 +2,7 @@
   "agent": "D03",
   "experiment": "076-order-signal-2026-11-29",
   "script": "experiments/076-order-signal-2026-11-29/scripts/d03_span_localisation.py",
-  "created_utc": "2026-11-29T16:04:08.247737+00:00",
+  "created_utc": "2026-11-30T04:18:17.766284+00:00",
   "summary": "8 pre-registered spans tested with the 072 conditional row statistic (within-span permutation null, 10000 per span, seed 20261129); Bonferroni alpha 0.00625; signal-carrying spans: []; positive control localised to planted span: True.",
   "declared_counts": {
     "spans": 8,

@@ -1,0 +1,111 @@
+{
+  "agent": "D02",
+  "experiment": "076-order-signal-2026-11-29",
+  "script": "experiments/076-order-signal-2026-11-29/scripts/d02_order_statistics.py",
+  "summary": "D02 reproduction 3/3 exact (construction_ok=True); refined p after_Z=0.00090, full256=0.00070 (10000 perms, seed 20261129); controls all_pass=True; hits=0",
+  "declared_counts": {
+    "objects": 3,
+    "permutations_per_null": 10000,
+    "refined_null_objects": 2
+  },
+  "executed_counts": {
+    "objects": 3,
+    "permutations_per_null": 10000,
+    "refined_null_objects": 2,
+    "statistics_reproduced_exact": 3
+  },
+  "controls": {
+    "positive_ordered": {
+      "construction": "full256 letter bag sorted ascending, assigned in original-index (row-major) order; real selector and segment structure retained",
+      "statistic": 2796.21978021978,
+      "null_mean": 526.7694202686192,
+      "null_sd": 28.63457748336959,
+      "exceedances": 0,
+      "permutations": 10000,
+      "p_value": 9.999000099990002e-05,
+      "criterion": "p_value <= 0.001",
+      "passed": true
+    },
+    "negative_shuffled": {
+      "construction": "single unrestricted permutation of the real full256 payload drawn from default_rng(20261129); refined null then run on the shuffled payload",
+      "statistic": 362.42051282051284,
+      "null_mean": 328.74449191697425,
+      "null_sd": 22.278919084835767,
+      "exceedances": 673,
+      "permutations": 10000,
+      "p_value": 0.0673932606739326,
+      "criterion": "p_value > 0.05 (expected)",
+      "passed": true
+    },
+    "all_pass": true
+  },
+  "hits": [],
+  "reproduction": [
+    {
+      "object": "full256",
+      "size": 256,
+      "recorded_statistic": 414.9997557997558,
+      "reproduced_statistic": 414.9997557997558,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "rel_tol": 1e-06,
+      "reproduced_exact": true
+    },
+    {
+      "object": "after_SHA_header",
+      "size": 247,
+      "recorded_statistic": 418.33093424869946,
+      "reproduced_statistic": 418.33093424869946,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "rel_tol": 1e-06,
+      "reproduced_exact": true
+    },
+    {
+      "object": "after_Z",
+      "size": 211,
+      "recorded_statistic": 350.7997228465978,
+      "reproduced_statistic": 350.7997228465978,
+      "abs_diff": 0.0,
+      "rel_diff": 0.0,
+      "rel_tol": 1e-06,
+      "reproduced_exact": true
+    }
+  ],
+  "refined_null": [
+    {
+      "object": "full256",
+      "size": 256,
+      "statistic": 414.9997557997558,
+      "null_mean": 332.0750986080583,
+      "null_sd": 22.334939520385504,
+      "exceedances": 6,
+      "permutations": 10000,
+      "p_value": 0.0006999300069993001,
+      "seed": 20261129,
+      "design": "permutations within (source-span segment x aligned B/C/D/E selector class) cells only; segment 1 = source_pair >= 49 (TAIL spans [49:285] and [334:570]), segment 0 = source_pair < 49"
+    },
+    {
+      "object": "after_Z",
+      "size": 211,
+      "statistic": 350.7997228465978,
+      "null_mean": 270.99560430505534,
+      "null_sd": 21.055064390626555,
+      "exceedances": 8,
+      "permutations": 10000,
+      "p_value": 0.0008999100089991,
+      "seed": 20261129,
+      "design": "permutations within (source-span segment x aligned B/C/D/E selector class) cells only; segment 1 = source_pair >= 49 (TAIL spans [49:285] and [334:570]), segment 0 = source_pair < 49"
+    }
+  ],
+  "statistic_source": "copied verbatim from experiments/072-prime-bit-selector-2026-10-14/order_audit.py (table/prepare/score, numpy only) -- import by path not possible in CI: order_audit.py imports scipy and, via 070 probe, base58/coincurve, none of which are CI dependencies",
+  "construction": {
+    "payload_matches_order_report": true,
+    "selector_matches_order_report": true,
+    "source_pairs_rebuilt": "keep list rebuilt stdlib-only from raw/web/live/salphaseion/response.bin exactly as 070 probe.py inputs() (Bifid square/decode copied from 069 bifid_audit.py)",
+    "masks": "full256: all; after_SHA_header: source_pairs>=10; after_Z: source_pairs>=49 (072 order_audit.py, indices not reset, rows = original_index//16)",
+    "source_span_mapping": "pair i <-> TAIL offsets i and 285+i (071); spans [49:285] and [334:570]=[285+49:285+285] jointly select exactly source_pair>=49 as segment 1"
+  },
+  "seed": 20261129,
+  "limitations": "Fixed historical groups and marker cuts from 072; refined null is a conditional permutation model, not a decoding claim. For after_Z the refined (segment x selector) null coincides with 072's within-selector null because every retained after-Z position lies in segment 1."
+}
