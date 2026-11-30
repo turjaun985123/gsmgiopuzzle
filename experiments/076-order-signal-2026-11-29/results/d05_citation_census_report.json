@@ -1,0 +1,317 @@
+{
+  "agent": "D05",
+  "controls": {
+    "all_pass": true,
+    "nonsense_passages": 0,
+    "nonsense_term": "qzxwvkj",
+    "nonsense_zero": true,
+    "positive_control_expected_file": "derived/hints/ocr_2021-12-25.txt",
+    "positive_control_found": true,
+    "positive_control_locations": [
+      {
+        "excerpt": "Furthermore, along the way, some characters need to be 'zeroed out'.\"",
+        "file": "derived/hints/ocr_2021-12-25.txt",
+        "line": 3
+      }
+    ],
+    "positive_control_term": "zeroed out"
+  },
+  "declared_counts": {
+    "primary_files": 58,
+    "search_terms": 26
+  },
+  "executed_counts": {
+    "primary_files": 58,
+    "search_terms": 26
+  },
+  "experiment": "076-order-signal-2026-11-29",
+  "generic_terms": [
+    "lead",
+    "tail",
+    "digit stream",
+    "digit streams",
+    "yellow",
+    "blue",
+    "primes",
+    "prime",
+    "salphaseion",
+    "570",
+    "91"
+  ],
+  "hits": [],
+  "lead_anchors": [
+    "LEAD91",
+    "first 91",
+    "leading 91",
+    "first91",
+    "91-digit",
+    "91 digit",
+    "[0:91]",
+    "0:91"
+  ],
+  "notes": [
+    "CITED requires a lead-anchor + tail-anchor co-occurrence (same line or 3-line window) in a primary file; generic-term passages are recorded but never trigger CITED alone.",
+    "LEAD91/TAIL570 and the slice notations are solver-side names (073 A07 / sal_regions.json registry), not author vocabulary; the anchor lists include them plus phrasing aliases so any primary use of equivalent phrasing would still be caught."
+  ],
+  "passage_matched_terms": [
+    {
+      "excerpt": "OCR of raw/github/Naddiseo-gsmgio-5btc-puzzle/working/hints/2021-03-01-primes.png",
+      "file": "derived/hints/ocr_2021-03-01_primes.txt",
+      "line": 1,
+      "matched_terms": [
+        "primes"
+      ]
+    },
+    {
+      "excerpt": "\"just say which primes 2,3,5,7 we need use and will be fine\"",
+      "file": "derived/hints/ocr_2021-03-01_primes.txt",
+      "line": 2,
+      "matched_terms": [
+        "primes"
+      ]
+    },
+    {
+      "excerpt": "Jrk: \"You are at the prime part already???\"",
+      "file": "derived/hints/ocr_2021-03-01_primes.txt",
+      "line": 4,
+      "matched_terms": [
+        "prime"
+      ]
+    },
+    {
+      "excerpt": "\"We've seen prime numbers being mentioned; well, that is definitely an aspect which is required to proceed.",
+      "file": "derived/hints/ocr_2021-12-25.txt",
+      "line": 2,
+      "matched_terms": [
+        "prime"
+      ]
+    },
+    {
+      "excerpt": "<h1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20230601222752.html",
+      "line": 17,
+      "matched_terms": [
+        "salphaseion"
+      ]
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20231127181947.html",
+      "line": 17,
+      "matched_terms": [
+        "salphaseion"
+      ]
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20241123015038.bin",
+      "line": 19,
+      "matched_terms": [
+        "salphaseion"
+      ]
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20251031153559.html",
+      "line": 19,
+      "matched_terms": [
+        "salphaseion"
+      ]
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20251112043757.html",
+      "line": 19,
+      "matched_terms": [
+        "salphaseion"
+      ]
+    },
+    {
+      "excerpt": "\ufffd\ufffd\ufffd\u0016^\ufffd\ufffd\ufffdGK\u001b\\\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u001a\\91\ufffd\ufffd\ufffdg\ufffdr1;\ufffd\u0005\ufffd1\ufffdab9f'K\ufffd\ufffd\ufffd\ufffdJ\ufffd\u000e\ufffdl\u001f\ufffd\ufffdM[Bc\ufffd1q\ufffd\u0003\ufffd\ufffd\ufffd\u0004q|\ufffd)\ufffdn\ufffd\ufffd\ufffdx\ufffdI+\ufffdv\ufffdL\u778eU%\ufffdm\ufffd\ufffdt\ufffd\ufffd^P\u2f9c/\ufffdf\ufffd\ufffd\ufffd\ufffd\ufffdj\ufffdY\ufffd\ufffdN\ufffd\ud59cyY\ufffd\ue8f1\ufffd:\ufffd\u0013\ufffd\ufffd\ufffdta\ufffd,\u0004\ufffd\ufffd\u000e\ufffdf'}\ufffdwj\ufffd\ufffdO\ufffd\ufffdX\u0013\u03bb\ufffd\ufffdj\ufffd\ufffd\ufffd\ufffd\ufffd:\ufffd{gCQ\ufffdZ\ufffd",
+      "file": "raw/web/archive/salphaseion/20260405154227.bin",
+      "line": 37,
+      "matched_terms": [
+        "91"
+      ]
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20260405154227.html",
+      "line": 19,
+      "matched_terms": [
+        "salphaseion"
+      ]
+    },
+    {
+      "excerpt": "<h1> SalPhaseIon </h1>",
+      "file": "raw/web/live/salphaseion/response.bin",
+      "line": 16,
+      "matched_terms": [
+        "salphaseion"
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "excerpt": "OCR of raw/github/Naddiseo-gsmgio-5btc-puzzle/working/hints/2021-03-01-primes.png",
+      "file": "derived/hints/ocr_2021-03-01_primes.txt",
+      "line": 1
+    },
+    {
+      "excerpt": "\"just say which primes 2,3,5,7 we need use and will be fine\"",
+      "file": "derived/hints/ocr_2021-03-01_primes.txt",
+      "line": 2
+    },
+    {
+      "excerpt": "Jrk: \"You are at the prime part already???\"",
+      "file": "derived/hints/ocr_2021-03-01_primes.txt",
+      "line": 4
+    },
+    {
+      "excerpt": "\"We've seen prime numbers being mentioned; well, that is definitely an aspect which is required to proceed.",
+      "file": "derived/hints/ocr_2021-12-25.txt",
+      "line": 2
+    },
+    {
+      "excerpt": "<h1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20230601222752.html",
+      "line": 17
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20231127181947.html",
+      "line": 17
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20241123015038.bin",
+      "line": 19
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20251031153559.html",
+      "line": 19
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20251112043757.html",
+      "line": 19
+    },
+    {
+      "excerpt": "\ufffd\ufffd\ufffd\u0016^\ufffd\ufffd\ufffdGK\u001b\\\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u001a\\91\ufffd\ufffd\ufffdg\ufffdr1;\ufffd\u0005\ufffd1\ufffdab9f'K\ufffd\ufffd\ufffd\ufffdJ\ufffd\u000e\ufffdl\u001f\ufffd\ufffdM[Bc\ufffd1q\ufffd\u0003\ufffd\ufffd\ufffd\u0004q|\ufffd)\ufffdn\ufffd\ufffd\ufffdx\ufffdI+\ufffdv\ufffdL\u778eU%\ufffdm\ufffd\ufffdt\ufffd\ufffd^P\u2f9c/\ufffdf\ufffd\ufffd\ufffd\ufffd\ufffdj\ufffdY\ufffd\ufffdN\ufffd\ud59cyY\ufffd\ue8f1\ufffd:\ufffd\u0013\ufffd\ufffd\ufffdta\ufffd,\u0004\ufffd\ufffd\u000e\ufffdf'}\ufffdwj\ufffd\ufffdO\ufffd\ufffdX\u0013\u03bb\ufffd\ufffdj\ufffd\ufffd\ufffd\ufffd\ufffd:\ufffd{gCQ\ufffdZ\ufffd",
+      "file": "raw/web/archive/salphaseion/20260405154227.bin",
+      "line": 37
+    },
+    {
+      "excerpt": "<H1> SalPhaseIon </H1>",
+      "file": "raw/web/archive/salphaseion/20260405154227.html",
+      "line": 19
+    },
+    {
+      "excerpt": "<h1> SalPhaseIon </h1>",
+      "file": "raw/web/live/salphaseion/response.bin",
+      "line": 16
+    }
+  ],
+  "primary_files": [
+    "derived/hints/ocr_2021-03-01_primes.txt",
+    "derived/hints/ocr_2021-12-25.txt",
+    "derived/hints/ocr_2023-02-23.txt",
+    "derived/hints/ocr_2023-08-06.txt",
+    "derived/transcriptions/salphaseion/textarea_0.txt",
+    "derived/transcriptions/salphaseion/textarea_1.txt",
+    "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase2-assets/phase2.1.txt",
+    "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase2-assets/phase2_aes.txt",
+    "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase2-assets/phase3.txt",
+    "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase2-assets/phase3_aes.txt",
+    "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase3-assets/phase3.2-aes.txt",
+    "raw/github/Naddiseo-gsmgio-5btc-puzzle/working/phase3-assets/phase3.2.txt",
+    "raw/github/jackdevs66-GSMG5_CDuality/working/SalPhaseIon.txt",
+    "raw/github/jackdevs66-GSMG5_CDuality/working/cosmic_duality.txt",
+    "raw/web/archive/phase2/20201112015439.bin",
+    "raw/web/archive/phase2/20221223013654.bin",
+    "raw/web/archive/phase2/20260105131322.bin",
+    "raw/web/archive/phase2/20260405154209.bin",
+    "raw/web/archive/puzzle/20201112011308.bin",
+    "raw/web/archive/salphaseion/20230601222752.bin",
+    "raw/web/archive/salphaseion/20230601222752.html",
+    "raw/web/archive/salphaseion/20231127181947.bin",
+    "raw/web/archive/salphaseion/20231127181947.html",
+    "raw/web/archive/salphaseion/20241123015038.bin",
+    "raw/web/archive/salphaseion/20251031153559.bin",
+    "raw/web/archive/salphaseion/20251031153559.html",
+    "raw/web/archive/salphaseion/20251112043757.bin",
+    "raw/web/archive/salphaseion/20251112043757.html",
+    "raw/web/archive/salphaseion/20260405154227.bin",
+    "raw/web/archive/salphaseion/20260405154227.html",
+    "raw/web/live/chain/target_txs_p0_20260914/response.bin",
+    "raw/web/live/chain/target_txs_p1_20260914/response.bin",
+    "raw/web/live/chain/target_txs_p2_20260914/response.bin",
+    "raw/web/live/chain/target_txs_p3_20260914/response.bin",
+    "raw/web/live/chain/target_txs_p3_20260914_real/response.bin",
+    "raw/web/live/chain/target_txs_p3_bad_placeholder/response.bin",
+    "raw/web/live/chain/target_txs_p4_20260914/response.bin",
+    "raw/web/live/chain/target_txs_p5_20260914/response.bin",
+    "raw/web/live/chain/target_witness_hex_20260914/response.bin",
+    "raw/web/live/chain/target_witness_tx_20260914/response.bin",
+    "raw/web/live/chain/witness_link_hex_20260914/response.bin",
+    "raw/web/live/chain/witness_link_tx_20260914/response.bin",
+    "raw/web/live/chain/witness_sender_txs_20260914/response.bin",
+    "raw/web/live/chain/witness_source_hex_20260914/response.bin",
+    "raw/web/live/chain/witness_source_tx_20260914/response.bin",
+    "raw/web/live/img_black_banking-war/response.bin",
+    "raw/web/live/img_blue_ca/response.bin",
+    "raw/web/live/img_blue_dig_i/response.bin",
+    "raw/web/live/img_blue_lock_lo/response.bin",
+    "raw/web/live/img_favicon/response.bin",
+    "raw/web/live/img_red_crypto_gic/response.bin",
+    "raw/web/live/img_red_n_you/response.bin",
+    "raw/web/live/img_red_open_lock_n_ing/response.bin",
+    "raw/web/live/img_red_t/response.bin",
+    "raw/web/live/phase2/response.bin",
+    "raw/web/live/puzzle/response.bin",
+    "raw/web/live/salphaseion/response.bin",
+    "raw/web/live/theseedisplanted/response.bin"
+  ],
+  "primary_set_rule": "P1 derived/hints/ocr_*.txt; P2 derived/transcriptions/salphaseion/textarea_*.txt; P3 raw/web/** suffix .bin/.html; P4 raw/github/*/working/**/*.txt. Solver commentary, root docs, experiment reports, issue bodies/comments, notebooks, code and derived analysis outputs are NOT primary.",
+  "script": "experiments/076-order-signal-2026-11-29/scripts/d05_citation_census.py",
+  "search_terms": [
+    "LEAD91",
+    "first 91",
+    "leading 91",
+    "first91",
+    "91-digit",
+    "91 digit",
+    "[0:91]",
+    "0:91",
+    "TAIL570",
+    "last 570",
+    "final 570",
+    "570-digit",
+    "570 digit",
+    "[195:765]",
+    "195:765",
+    "lead",
+    "tail",
+    "digit stream",
+    "digit streams",
+    "yellow",
+    "blue",
+    "primes",
+    "prime",
+    "salphaseion",
+    "570",
+    "91"
+  ],
+  "summary": "D05 citation census: 58 primary files, 26 search terms, 12 candidate passages, 0 relation hits, verdict NOT CITED, controls all_pass=True",
+  "tail_anchors": [
+    "TAIL570",
+    "last 570",
+    "final 570",
+    "570-digit",
+    "570 digit",
+    "[195:765]",
+    "195:765"
+  ],
+  "verdict": "NOT CITED"
+}

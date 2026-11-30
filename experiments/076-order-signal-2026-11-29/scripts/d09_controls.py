@@ -442,14 +442,20 @@ def control_structure() -> dict:
 #
 # Known plaintexts (both 256 chars, both pass the A04/C09 gate):
 #   X (XOR target) = "ANOTHER" repeated, truncated -- C09's plaintext.
-#   Y (ADD target) = "ANOTXER" repeated, truncated. Y differs from X
-#     only at the H positions, H(72) -> X(88): byte difference +16 =
-#     2 * 8, and 8 is a submask of 72 (72 = 0b1001000), which is
-#     exactly the byte-wise feasibility condition for one operand
-#     pair (P, Q) to satisfy P XOR Q = X and P + Q = Y (mod 256)
-#     simultaneously: per byte, P + Q = (P XOR Q) + 2 * (P AND Q),
-#     so Y - X must be twice a submask of X. All other positions have
-#     Y = X (difference 0, the empty submask).
+#   Y (ADD target) = "ANOTHIR" repeated, truncated. Y differs from X
+#     only at the E positions, E(69) -> I(73): byte difference +4 =
+#     2 * 2, and the AND-mask 2 must be disjoint from X's byte -- at
+#     AND-mask bits P = Q = 1, so the XOR bit there is 0, hence the
+#     mask must sit inside the byte's ZERO bits: 69 = 0b1000101 has
+#     bit 1 clear, and 2 & 69 = 0. That disjointness is exactly the
+#     byte-wise feasibility condition for one operand pair (P, Q) to
+#     satisfy P XOR Q = X and P + Q = Y (mod 256) simultaneously:
+#     per byte, P + Q = (P XOR Q) + 2 * (P AND Q), so Y - X must be
+#     twice a mask disjoint from X. All other positions have Y = X
+#     (difference 0, the empty mask).
+#     (Fix round, run 46281879181: the original pair used H(72)->X(88),
+#     mask 8, but 8 & 72 != 0 -- infeasible by construction, and the
+#     feasibility check tested the inverted condition. Both fixed.)
 # Construction per byte: bits where X AND Y-difference forces
 # P = Q = 1 (the AND submask); bits of X outside the submask are free
 # -- assigned to P or Q by the seeded RNG (these free bits are P's
@@ -460,7 +466,7 @@ def control_structure() -> dict:
 # ---------------------------------------------------------------------------
 
 X_PLAINTEXT = (b"ANOTHER" * 37)[:256]
-Y_PLAINTEXT = (b"ANOTXER" * 37)[:256]
+Y_PLAINTEXT = (b"ANOTHIR" * 37)[:256]
 
 
 def d08_combine(p: bytes, q: bytes, op: str) -> bytes:
@@ -487,7 +493,7 @@ def control_combination() -> dict:
             construction_ok = False
             break
         and_mask = diff // 2
-        if and_mask & (~x & 0xFF):
+        if and_mask & x:
             construction_ok = False
             break
         for bit in range(8):
@@ -515,8 +521,8 @@ def control_combination() -> dict:
                      and xor_gate["passes_gate"]
                      and add_gate["passes_gate"]),
         "construction_ok": bool(construction_ok),
-        "construction": "per byte: AND-mask = (Y-X)/2 (a submask of X "
-                        "at every position by the choice of Y); forced "
+        "construction": "per byte: AND-mask = (Y-X)/2 (disjoint from "
+                        "X at every position by the choice of Y); forced "
                         "bits P=Q=1 on the mask, seeded-RNG free bits "
                         "of X split between P and Q, 0 elsewhere",
         "op_definitions": "byte-wise, position 0, truncate to min "

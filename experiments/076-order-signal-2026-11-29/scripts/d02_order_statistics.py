@@ -368,7 +368,7 @@ def main() -> int:
         permutations=PERMUTATIONS,
         p_value=positive_p,
         criterion="p_value <= 0.001",
-        pass=bool(positive_p <= 0.001),
+        passed=bool(positive_p <= 0.001),
     )
 
     # Negative: one fully shuffled version of the real payload (single
@@ -404,13 +404,13 @@ def main() -> int:
         permutations=PERMUTATIONS,
         p_value=negative_p,
         criterion="p_value > 0.05 (expected)",
-        pass=bool(negative_p > 0.05),
+        passed=bool(negative_p > 0.05),
     )
 
     controls = dict(
         positive_ordered=positive,
         negative_shuffled=negative,
-        all_pass=bool(positive["pass"] and negative["pass"]),
+        all_pass=bool(positive["passed"] and negative["passed"]),
     )
 
     refined_by_object = {entry["object"]: entry for entry in refined}

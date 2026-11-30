@@ -1,0 +1,44 @@
+{
+  "agent": "D01",
+  "all_present_exactly_once": true,
+  "checks": [
+    {
+      "expected": 1,
+      "name": "dead_end_48_in_dead_ends_md",
+      "occurrences": 1,
+      "present_exactly_once": true
+    },
+    {
+      "expected": 1,
+      "name": "dead_end_47_in_dead_ends_md",
+      "occurrences": 1,
+      "present_exactly_once": true
+    },
+    {
+      "expected": 1,
+      "name": "discovery_78_in_discoveries_md",
+      "occurrences": 1,
+      "present_exactly_once": true
+    },
+    {
+      "expected": 1,
+      "name": "clm_049_in_evidence_md",
+      "occurrences": 1,
+      "present_exactly_once": true
+    }
+  ],
+  "controls": {
+    "all_pass": true,
+    "planted_duplicate_self_test": true
+  },
+  "declared_counts": {
+    "checks": 4
+  },
+  "executed_counts": {
+    "checks": 4
+  },
+  "experiment": "076-order-signal-2026-11-29",
+  "hits": [],
+  "script": "experiments/076-order-signal-2026-11-29/scripts/d01_closure_record_check.py",
+  "summary": "D01 closure record check: Dead End #48, Dead End #47, Discovery #78 and CLM-049 each present exactly once; hits 0."
+}

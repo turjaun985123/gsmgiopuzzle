@@ -1,0 +1,349 @@
+{
+  "agent": "D06",
+  "experiment": "076-order-signal-2026-11-29",
+  "script": "experiments/076-order-signal-2026-11-29/scripts/d06_stream_relations.py",
+  "summary": "D06 stream relations: relations=8/8 digests=7/7 address_checks=28/28 hits=0 controls_pass=True errors=0",
+  "assignment": "LEAD91<->TAIL570 arithmetic relations: 8 pre-registered families (7 sha256 digests via oracle_verified only + digit sums)",
+  "derivation_source": {
+    "streams": "073 A07 derivation reused exactly: first <textarea> of raw/web/live/salphaseion/response.bin, whitespace removed (compact, 1075 chars); LEAD91 = compact[0:91], TAIL570 = compact[195:765]; cross-checked vs experiments/sal_final_search/sal_regions.json (raw, length, alphabet a-i, sha256, offsets)",
+    "oracle": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py imported by file path (sys.path built from __file__); addresses_from_material only; no local EC",
+    "digit_map": "a1 (a=1..i=9) for difference stream and sums"
+  },
+  "streams": {
+    "LEAD91": {
+      "compact_slice": [
+        0,
+        91
+      ],
+      "length": 91,
+      "sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+    },
+    "TAIL570": {
+      "compact_slice": [
+        195,
+        765
+      ],
+      "length": 570,
+      "sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+    }
+  },
+  "targets_sha256": [
+    "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+    "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1"
+  ],
+  "declared_counts": {
+    "relations": 8,
+    "digests": 7,
+    "address_checks": 28
+  },
+  "executed_counts": {
+    "relations": 8,
+    "digests": 7,
+    "address_checks": 28,
+    "stream_lead_length": 91,
+    "stream_tail_length": 570
+  },
+  "counts_match_declared": true,
+  "controls": {
+    "oracle_self_check_pass": true,
+    "all_pass": true,
+    "oracle_self_check_detail": {
+      "address_vectors_pass": [
+        true,
+        true
+      ],
+      "pubkey_x_vectors_pass": [
+        true,
+        true
+      ],
+      "cross_checks_agree": [
+        true,
+        true,
+        true
+      ]
+    },
+    "known_material_scalar1": {
+      "material_sha256": "ec4916dd28fc4c10d78e287ca5d9cc51ee1ae73cbfde08c6b37324cbfaac8bc5",
+      "derived_without_error": true,
+      "derived_address_sha256": {
+        "compressed": "54546562453e4d2aaeff4fde8735351134bada0e3a3eab73db7a59ec8fc8ec3b",
+        "uncompressed": "0087b626150a1bb02e43ca0f217511fa1ceb21470d178a2f761b5dec4ec316c7"
+      },
+      "expected_address_sha256": {
+        "compressed": "54546562453e4d2aaeff4fde8735351134bada0e3a3eab73db7a59ec8fc8ec3b",
+        "uncompressed": "0087b626150a1bb02e43ca0f217511fa1ceb21470d178a2f761b5dec4ec316c7"
+      },
+      "matches_known_vectors": true
+    }
+  },
+  "hits": [],
+  "relations": [
+    {
+      "family": 1,
+      "name": "sha256_lead_ascii",
+      "definition": "sha256(LEAD ascii)",
+      "input_length": 91,
+      "input_sha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "digest_sha256": "25687bcfc8e897457439737dca23333ff547d66ee73e8b91db68189d7da645cd",
+      "valid_scalar": true,
+      "address_checks": [
+        {
+          "serialization": "compressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "a1f9661c3c9e3bffb10da2e27d774008d8d511b165bb0a55be72e1bf67b1d19a",
+          "hit": false
+        },
+        {
+          "serialization": "compressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "a1f9661c3c9e3bffb10da2e27d774008d8d511b165bb0a55be72e1bf67b1d19a",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "154eb99146a6465893b437dac91741e3d04e033f632e32b174bf0e4d7ebd62c6",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "154eb99146a6465893b437dac91741e3d04e033f632e32b174bf0e4d7ebd62c6",
+          "hit": false
+        }
+      ],
+      "address_checks_executed": 4
+    },
+    {
+      "family": 2,
+      "name": "sha256_tail_ascii",
+      "definition": "sha256(TAIL ascii)",
+      "input_length": 570,
+      "input_sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "digest_sha256": "a46781b3628bf4e31b50e0bf9cd2eca9d15edd002db7341e7fff315b648c9ac1",
+      "valid_scalar": true,
+      "address_checks": [
+        {
+          "serialization": "compressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "f78587ca87ec57b9210dad0c8e60b57f3fb4bd409e78950a0e49ce6f628e4bfc",
+          "hit": false
+        },
+        {
+          "serialization": "compressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "f78587ca87ec57b9210dad0c8e60b57f3fb4bd409e78950a0e49ce6f628e4bfc",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "69964606eaa0cbc4984937c6f4e0efc1c02956183a4d0bbfa7600d5f0e90f5b3",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "69964606eaa0cbc4984937c6f4e0efc1c02956183a4d0bbfa7600d5f0e90f5b3",
+          "hit": false
+        }
+      ],
+      "address_checks_executed": 4
+    },
+    {
+      "family": 3,
+      "name": "sha256_lead_concat_tail_ascii",
+      "definition": "sha256(LEAD+TAIL concat ascii)",
+      "input_length": 661,
+      "input_sha256": "e66ce0a2a7a78cea73d53f9f24894a17ae9bcd3ca007cda19b67c78af26105dc",
+      "digest_sha256": "881136fc0ebd73a20ad1ca595d823a8016a5648110b7dde2c9520ab9ec746b78",
+      "valid_scalar": true,
+      "address_checks": [
+        {
+          "serialization": "compressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "6d52b57cc5d4f2e1a8049b2ef41bdc25c1c6dab7a0c8efbbd766e088c171be28",
+          "hit": false
+        },
+        {
+          "serialization": "compressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "6d52b57cc5d4f2e1a8049b2ef41bdc25c1c6dab7a0c8efbbd766e088c171be28",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "ebe0112118bd608308eba15e29b90f30415e4464da0041d955bc6c7df82ff359",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "ebe0112118bd608308eba15e29b90f30415e4464da0041d955bc6c7df82ff359",
+          "hit": false
+        }
+      ],
+      "address_checks_executed": 4
+    },
+    {
+      "family": 4,
+      "name": "sha256_tail_concat_lead_ascii",
+      "definition": "sha256(TAIL+LEAD concat ascii)",
+      "input_length": 661,
+      "input_sha256": "1990d92f31ccc2658b69e93c33fe804f1e4e4c01bbe3820693762017d19b702d",
+      "digest_sha256": "1427e8d6f3290d9cefad62d9b73dd0dfac92f11a5bb0e975609605b2b70760f2",
+      "valid_scalar": true,
+      "address_checks": [
+        {
+          "serialization": "compressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "da6c7bc681f7d02edf38cae50470dd9ba98aa5bfa26b5cf9bd32f839bff521ca",
+          "hit": false
+        },
+        {
+          "serialization": "compressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "da6c7bc681f7d02edf38cae50470dd9ba98aa5bfa26b5cf9bd32f839bff521ca",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "b79445cb0ab51ef57eff01e6205225025b9ef28ec0d1286a20e82c221003b5d6",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "b79445cb0ab51ef57eff01e6205225025b9ef28ec0d1286a20e82c221003b5d6",
+          "hit": false
+        }
+      ],
+      "address_checks_executed": 4
+    },
+    {
+      "family": 5,
+      "name": "sha256_interleave_lead_first",
+      "definition": "sha256(interleave(LEAD,TAIL) at position 0, LEAD char first, TAIL continues after LEAD exhausts)",
+      "input_length": 661,
+      "input_sha256": "cb2de783327e691a8e481102e5a223c06f398f88974e47b2864f8494653eaab5",
+      "digest_sha256": "dd1f48a06ba0210211ecb670ef5e91237e8cd6a8acaa221edbf30e601755afcd",
+      "valid_scalar": true,
+      "address_checks": [
+        {
+          "serialization": "compressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "04651b5e4e618f78cce895865a120c34c918ebe37867c17f3bb420dd0374d702",
+          "hit": false
+        },
+        {
+          "serialization": "compressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "04651b5e4e618f78cce895865a120c34c918ebe37867c17f3bb420dd0374d702",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "6d726de1b0062537d074e03e207dcf2146518f7a980286f6b53f79cfe15156ba",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "6d726de1b0062537d074e03e207dcf2146518f7a980286f6b53f79cfe15156ba",
+          "hit": false
+        }
+      ],
+      "address_checks_executed": 4
+    },
+    {
+      "family": 6,
+      "name": "sha256_interleave_tail_first",
+      "definition": "sha256(interleave(TAIL,LEAD) at position 0, TAIL char first)",
+      "input_length": 661,
+      "input_sha256": "59a9b2c66f238f6f2cb863600ac32441829380de47ff9c9ab059450d750a3ff3",
+      "digest_sha256": "e9161e2602466cf15ecea6079886400adc956a9f98fb63c3962b977fddc22bb6",
+      "valid_scalar": true,
+      "address_checks": [
+        {
+          "serialization": "compressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "138073bafde19c7fcea8cdad817da863877fc6fb51fe07793ffecc5e59f8bd82",
+          "hit": false
+        },
+        {
+          "serialization": "compressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "138073bafde19c7fcea8cdad817da863877fc6fb51fe07793ffecc5e59f8bd82",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "2bcb8521620a65996c23e7babea6301bdd0f3ea56c763746dfb56a4d73c87697",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "2bcb8521620a65996c23e7babea6301bdd0f3ea56c763746dfb56a4d73c87697",
+          "hit": false
+        }
+      ],
+      "address_checks_executed": 4
+    },
+    {
+      "family": 7,
+      "name": "sha256_difference_stream_ascii",
+      "definition": "D[i] = (TAIL_digit[i] - LEAD_digit[i mod 91]) mod 10, i in 0..569 (a1 digits); sha256(D as ascii digits)",
+      "input_length": 570,
+      "input_sha256": "a74dd75e32c46300da3afd88f687959b4e587fd360ce39a50334dba3a5483c4b",
+      "difference_stream_length": 570,
+      "difference_stream_sha256": "a74dd75e32c46300da3afd88f687959b4e587fd360ce39a50334dba3a5483c4b",
+      "digest_sha256": "4d445b9abf2058bb271584e3cbc7e8709d6e68b73ef95e23a7fc3bfd5cd2a4ed",
+      "valid_scalar": true,
+      "address_checks": [
+        {
+          "serialization": "compressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "e926e825d445fc8f5d7e457f7d595e4f4c546b9f27123941b65b287a42a1e94c",
+          "hit": false
+        },
+        {
+          "serialization": "compressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "e926e825d445fc8f5d7e457f7d595e4f4c546b9f27123941b65b287a42a1e94c",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "951209e1cf5a1feff85eea755e16b3481c174a75f45ddbbb35b67b92b46bfde2",
+          "derived_address_sha256": "481cf9ed5d1aa30e9f044b19da6fd3f41aa96d82505dc4ff728ffd1d6e844d2e",
+          "hit": false
+        },
+        {
+          "serialization": "uncompressed",
+          "target_sha256": "f400f3159c01ad096bd50322ecbf2dcbd1311aea0418d26c7b317621c4e0f5f1",
+          "derived_address_sha256": "481cf9ed5d1aa30e9f044b19da6fd3f41aa96d82505dc4ff728ffd1d6e844d2e",
+          "hit": false
+        }
+      ],
+      "address_checks_executed": 4
+    },
+    {
+      "family": 8,
+      "name": "digit_sums",
+      "definition": "A1Z26/digit sums recorded as numbers: sum(LEAD digits), sum(TAIL digits), sum(D) (a1 digits for LEAD/TAIL)",
+      "sums": {
+        "sum_lead_digits": 422,
+        "sum_tail_digits": 3079,
+        "sum_difference_digits": 2419
+      },
+      "digest_sha256": null,
+      "readings": []
+    }
+  ],
+  "errors": []
+}

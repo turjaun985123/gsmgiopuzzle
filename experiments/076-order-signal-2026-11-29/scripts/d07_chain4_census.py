@@ -225,20 +225,25 @@ def main() -> int:
     else:
         check(False, "X12 half/better extraction")
 
-    # X16 Chain key halves E_C / E_S (16 B each) — extracted from evidence.md CLM-009.
-    mec = re.search(r"`E_C=([0-9a-f]{32})`", evidence_txt)
-    mes = re.search(r"`E_S=([0-9a-f]{32})`", evidence_txt)
+    # X16 Chain key halves E_C / E_S — extracted from evidence.md CLM-009.
+    # Fix round (run 46281879181): the documented values are 30 hex chars
+    # = 15 bytes each (truncated solver records), NOT the 32 hex chars /
+    # 16 bytes the original extraction expected. Record them at their
+    # documented length; do not present them as full 16-byte halves.
+    mec = re.search(r"`E_C=([0-9a-f]+)`", evidence_txt)
+    mes = re.search(r"`E_S=([0-9a-f]+)`", evidence_txt)
     if mec and mes:
         ec, es = bytes.fromhex(mec.group(1)), bytes.fromhex(mes.group(1))
-        ok = check(len(ec) == 16 and len(es) == 16, "X16 E_C/E_S extraction")
+        ok = check(len(ec) == 15 and len(es) == 15, "X16 E_C/E_S extraction")
         fact("operand", "evidence.md", evidence_txt.count("\n", 0, mec.start()) + 1,
-             "E_C_16B + E_S_16B hex text (CHAIN 1/2 SOLVER derivations, CLM-009)",
+             "E_C + E_S hex text as documented (30 hex chars = 15 B each, "
+             "truncated; CHAIN 1/2 SOLVER derivations, CLM-009)",
              "SOLVER", ok)
-        operands.append({"name": "chain_key_E_C_16B", "file": "evidence.md",
-                         "offset": mec.start(1), "length": 16, "sha256": sha256(ec),
+        operands.append({"name": "chain_key_E_C_15B_truncated", "file": "evidence.md",
+                         "offset": mec.start(1), "length": len(ec), "sha256": sha256(ec),
                          "provenance": "SOLVER"})
-        operands.append({"name": "chain_key_E_S_16B", "file": "evidence.md",
-                         "offset": mes.start(1), "length": 16, "sha256": sha256(es),
+        operands.append({"name": "chain_key_E_S_15B_truncated", "file": "evidence.md",
+                         "offset": mes.start(1), "length": len(es), "sha256": sha256(es),
                          "provenance": "SOLVER"})
     else:
         check(False, "X16 E_C/E_S extraction")

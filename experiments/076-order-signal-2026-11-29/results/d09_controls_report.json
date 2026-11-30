@@ -1,0 +1,359 @@
+{
+  "agent": "D09",
+  "experiment": "076-order-signal-2026-11-29",
+  "script": "experiments/076-order-signal-2026-11-29/scripts/d09_controls.py",
+  "created_utc": "2026-11-29T16:04:13.823267+00:00",
+  "summary": {
+    "order_signal_localisation_pass": true,
+    "structure_columns_pass": true,
+    "combination_pass": false,
+    "negative_control_pass": true,
+    "statistic_self_check_pass": true,
+    "all_pass": false
+  },
+  "declared_counts": {
+    "controls": 4,
+    "permutations_per_null": 10000
+  },
+  "executed_counts": {
+    "controls": 4,
+    "permutations_per_null": 10000
+  },
+  "controls": {
+    "order_signal_localisation": {
+      "pass": true,
+      "planted_span": "source_span_334_570_analogue",
+      "planted_positions": [
+        200,
+        232
+      ],
+      "plant_form": "letters at the planted span's positions sorted ascending (alphabet order) in position order; all other positions byte-identical to the shuffled payload; letter bag unchanged",
+      "threshold_p": 0.00625,
+      "significant_spans": [
+        "source_span_334_570_analogue"
+      ],
+      "localised_to_planted_span_only": true,
+      "spans": {
+        "selB": {
+          "size": 51,
+          "observed_statistic": 295.7858333333333,
+          "exceedances": 1571,
+          "permutations": 10000,
+          "p_mc": 0.1571842815718428,
+          "significant_at_bonferroni": false
+        },
+        "selC": {
+          "size": 80,
+          "observed_statistic": 283.8691609977324,
+          "exceedances": 8477,
+          "permutations": 10000,
+          "p_mc": 0.8477152284771523,
+          "significant_at_bonferroni": false
+        },
+        "selD": {
+          "size": 64,
+          "observed_statistic": 301.68380952380954,
+          "exceedances": 5061,
+          "permutations": 10000,
+          "p_mc": 0.5061493850614939,
+          "significant_at_bonferroni": false
+        },
+        "selE": {
+          "size": 61,
+          "observed_statistic": 278.9635355253212,
+          "exceedances": 3888,
+          "permutations": 10000,
+          "p_mc": 0.38886111388861117,
+          "significant_at_bonferroni": false
+        },
+        "first_half": {
+          "size": 128,
+          "observed_statistic": 133.85676545676546,
+          "exceedances": 9388,
+          "permutations": 10000,
+          "p_mc": 0.9388061193880612,
+          "significant_at_bonferroni": false
+        },
+        "second_half": {
+          "size": 128,
+          "observed_statistic": 161.98583638583636,
+          "exceedances": 1618,
+          "permutations": 10000,
+          "p_mc": 0.1618838116188381,
+          "significant_at_bonferroni": false
+        },
+        "source_span_49_285_analogue": {
+          "size": 32,
+          "observed_statistic": 22.33333333333333,
+          "exceedances": 9169,
+          "permutations": 10000,
+          "p_mc": 0.9169083091690831,
+          "significant_at_bonferroni": false
+        },
+        "source_span_334_570_analogue": {
+          "size": 32,
+          "observed_statistic": 60.0,
+          "exceedances": 0,
+          "permutations": 10000,
+          "p_mc": 9.999000099990002e-05,
+          "significant_at_bonferroni": true
+        }
+      },
+      "payload_sha256": "ca0f92fc9803bf4f5280fd4dbf72e9acc4c96dcda6177642a97d8c82a4cb4365",
+      "statistic_self_check": {
+        "source": "072 order_audit.py validate() known answers",
+        "known_2x2_statistic": 8.0,
+        "known_2x2_expected": 8.0,
+        "planted_statistic": 32.0,
+        "planted_expected": 32.0,
+        "pass": true
+      }
+    },
+    "structure_columns": {
+      "pass": true,
+      "planted_columns": [
+        3,
+        11
+      ],
+      "plant_form": "column 3 = 16 smallest bag letters, column 11 = 16 largest, each sorted ascending down the rows; remaining 224 letters shuffled into the other 14 columns; global letter bag unchanged",
+      "decomposition": "per-column contributions sum_a (O-E)^2/E of the 072 statistic with groups = column index (position % 16); null = bag-preserving global permutation, p = (exceed+1)/(PERMS+1)",
+      "top2_by_contribution": [
+        3,
+        11
+      ],
+      "top2_by_p_value": [
+        3,
+        11
+      ],
+      "permutations_per_column_null": 10000,
+      "columns": {
+        "0": {
+          "contribution": 20.106471306471306,
+          "exceedances": 4656,
+          "p_mc": 0.46565343465653436,
+          "contribution_rank": 6,
+          "planted": false
+        },
+        "1": {
+          "contribution": 34.01807081807082,
+          "exceedances": 495,
+          "p_mc": 0.049595040495950406,
+          "contribution_rank": 3,
+          "planted": false
+        },
+        "2": {
+          "contribution": 28.423931623931622,
+          "exceedances": 1332,
+          "p_mc": 0.1332866713328667,
+          "contribution_rank": 4,
+          "planted": false
+        },
+        "3": {
+          "contribution": 225.33333333333334,
+          "exceedances": 0,
+          "p_mc": 9.999000099990002e-05,
+          "contribution_rank": 2,
+          "planted": true
+        },
+        "4": {
+          "contribution": 15.893528693528696,
+          "exceedances": 7311,
+          "p_mc": 0.7311268873112688,
+          "contribution_rank": 10,
+          "planted": false
+        },
+        "5": {
+          "contribution": 19.38168498168498,
+          "exceedances": 5031,
+          "p_mc": 0.5031496850314968,
+          "contribution_rank": 7,
+          "planted": false
+        },
+        "6": {
+          "contribution": 13.282539682539682,
+          "exceedances": 8878,
+          "p_mc": 0.8878112188781122,
+          "contribution_rank": 12,
+          "planted": false
+        },
+        "7": {
+          "contribution": 12.829304029304032,
+          "exceedances": 9054,
+          "p_mc": 0.9054094590540946,
+          "contribution_rank": 13,
+          "planted": false
+        },
+        "8": {
+          "contribution": 10.231013431013432,
+          "exceedances": 9839,
+          "p_mc": 0.9839016098390161,
+          "contribution_rank": 16,
+          "planted": false
+        },
+        "9": {
+          "contribution": 11.81733821733822,
+          "exceedances": 9490,
+          "p_mc": 0.949005099490051,
+          "contribution_rank": 15,
+          "planted": false
+        },
+        "10": {
+          "contribution": 24.011721611721615,
+          "exceedances": 2691,
+          "p_mc": 0.26917308269173085,
+          "contribution_rank": 5,
+          "planted": false
+        },
+        "11": {
+          "contribution": 228.0,
+          "exceedances": 0,
+          "p_mc": 9.999000099990002e-05,
+          "contribution_rank": 1,
+          "planted": true
+        },
+        "12": {
+          "contribution": 13.642002442002441,
+          "exceedances": 8702,
+          "p_mc": 0.8702129787021298,
+          "contribution_rank": 11,
+          "planted": false
+        },
+        "13": {
+          "contribution": 18.83956043956044,
+          "exceedances": 5279,
+          "p_mc": 0.527947205279472,
+          "contribution_rank": 8,
+          "planted": false
+        },
+        "14": {
+          "contribution": 12.455189255189257,
+          "exceedances": 9276,
+          "p_mc": 0.9276072392760724,
+          "contribution_rank": 14,
+          "planted": false
+        },
+        "15": {
+          "contribution": 18.018070818070818,
+          "exceedances": 5875,
+          "p_mc": 0.5875412458754125,
+          "contribution_rank": 9,
+          "planted": false
+        }
+      },
+      "payload_sha256": "18aa9c84e83a48d22e2d8879840642e80dd4530be4578a3f86e49bb237e941a0"
+    },
+    "combination": {
+      "pass": false,
+      "construction_ok": true,
+      "construction": "per byte: AND-mask = (Y-X)/2 (a submask of X at every position by the choice of Y); forced bits P=Q=1 on the mask, seeded-RNG free bits of X split between P and Q, 0 elsewhere",
+      "op_definitions": "byte-wise, position 0, truncate to min length (zip semantics): xor, add mod 256",
+      "p_sha256": "a6383f1f6f44de89848ac03851ac77ed16647e7db1734812e9c1e3a9da215c33",
+      "q_sha256": "d92a6cf9a16c9da11552f744eb0d593d86e24f5fcd5d8cf26f0fb274ecf9effe",
+      "xor_target_sha256": "da185545b43789b71ec99c1058d12ab12df3ea1a8283f1773cc3a3dc34470307",
+      "add_target_sha256": "a23060690a095ad1433f37dd1cedf138b760464808d89594be6e30b59549b9fc",
+      "xor_recovered_exactly": false,
+      "add_recovered_exactly": false,
+      "xor_gate": {
+        "length": 256,
+        "non_a_z_count": 36,
+        "score": null,
+        "passes_gate": false,
+        "failure_reason": "bytes outside A-Z (A04 presupposition)"
+      },
+      "add_gate": {
+        "length": 256,
+        "non_a_z_count": 0,
+        "score": {
+          "digraph_count": 73,
+          "vowel_count": 110,
+          "vowel_ratio": 0.4296875,
+          "passes_plaintext_score_gate": true
+        },
+        "passes_gate": true,
+        "failure_reason": null
+      },
+      "truncation_check": {
+        "operand_truncated_to": 200,
+        "result_length": 200,
+        "equals_xor_target_prefix": false
+      }
+    },
+    "negative_control": {
+      "pass": true,
+      "role": "negative control for the localisation procedure (control 1's unplanted payload, recorded explicitly as the negative control per the D09 assignment)",
+      "payload": "fully shuffled synthetic payload, seeded RNG 20261129, even256 letter bag, no planted order",
+      "threshold_p": 0.00625,
+      "significant_spans": [],
+      "all_p_at_least_threshold": true,
+      "spans": {
+        "selB": {
+          "size": 51,
+          "observed_statistic": 313.01249999999993,
+          "exceedances": 1466,
+          "permutations": 10000,
+          "p_mc": 0.1466853314668533,
+          "significant_at_bonferroni": false
+        },
+        "selC": {
+          "size": 80,
+          "observed_statistic": 299.41916099773243,
+          "exceedances": 5568,
+          "permutations": 10000,
+          "p_mc": 0.5568443155684432,
+          "significant_at_bonferroni": false
+        },
+        "selD": {
+          "size": 64,
+          "observed_statistic": 276.1536507936508,
+          "exceedances": 9032,
+          "permutations": 10000,
+          "p_mc": 0.9032096790320968,
+          "significant_at_bonferroni": false
+        },
+        "selE": {
+          "size": 61,
+          "observed_statistic": 300.1224206349206,
+          "exceedances": 3040,
+          "permutations": 10000,
+          "p_mc": 0.3040695930406959,
+          "significant_at_bonferroni": false
+        },
+        "first_half": {
+          "size": 128,
+          "observed_statistic": 133.85676545676546,
+          "exceedances": 9386,
+          "permutations": 10000,
+          "p_mc": 0.9386061393860614,
+          "significant_at_bonferroni": false
+        },
+        "second_half": {
+          "size": 128,
+          "observed_statistic": 132.00488400488402,
+          "exceedances": 8782,
+          "permutations": 10000,
+          "p_mc": 0.8782121787821218,
+          "significant_at_bonferroni": false
+        },
+        "source_span_49_285_analogue": {
+          "size": 32,
+          "observed_statistic": 22.33333333333333,
+          "exceedances": 9108,
+          "permutations": 10000,
+          "p_mc": 0.9108089191080891,
+          "significant_at_bonferroni": false
+        },
+        "source_span_334_570_analogue": {
+          "size": 32,
+          "observed_statistic": 34.5,
+          "exceedances": 1438,
+          "permutations": 10000,
+          "p_mc": 0.14388561143885611,
+          "significant_at_bonferroni": false
+        }
+      },
+      "payload_sha256": "a9f6e3d9b6e983e566f38ed5f6b6739afcaf6c704f96d600853aaca5e88f40c6"
+    },
+    "all_pass": false
+  },
+  "hits": []
+}

@@ -1,0 +1,668 @@
+{
+  "agent": "D10",
+  "experiment": "076-order-signal-2026-11-29",
+  "task": "oracle guard (all 076 probes) + explicit-expectation census (D01-D09)",
+  "created_utc": "2026-11-29T16:04:21.952706+00:00",
+  "errors": [],
+  "guard_self_tests": {
+    "a_local_scalar_mult_flagged": {
+      "expected": "at least one violation",
+      "violations_found": [
+        {
+          "pattern": "V1_def_scalar_mult",
+          "line": 1
+        }
+      ],
+      "pass": true
+    },
+    "b_oracle_import_passes": {
+      "expected": "zero violations and oracle import detected",
+      "violations_found": [],
+      "oracle_import_detected": true,
+      "oracle_call_sites": [
+        "address_from_material",
+        "addresses_from_material"
+      ],
+      "pass": true
+    },
+    "pass": true
+  },
+  "oracle_guard": {
+    "oracle_module": "oracle_verified",
+    "oracle_path": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "oracle_api_recognised": [
+      "pubkey_bytes",
+      "pubkey_x_hex",
+      "address_from_scalar",
+      "address_from_material",
+      "addresses_from_material",
+      "address_from_pubkey",
+      "key_bytes_to_address",
+      "privkey_to_address",
+      "scalar_from_material",
+      "is_valid_scalar",
+      "cross_check_scalar",
+      "assert_agreement",
+      "self_check",
+      "hash160",
+      "b58check"
+    ],
+    "order_audit_module": "order_audit",
+    "order_audit_path": "experiments/072-prime-bit-selector-2026-10-14/order_audit.py",
+    "order_audit_note": "Imports of 072's order_audit.py statistic code are legitimate in 076 (statistics are not EC) and are recorded per file as order_audit_import_detected, never as violations.",
+    "pattern_list": [
+      {
+        "pattern": "V1_def_scalar_mult",
+        "regex": "\\bdef\\s+(scalar_mult|scalar_multiplication|ec_mult|ec_mul|point_mult|double_and_add)\\b"
+      },
+      {
+        "pattern": "V1_def_point_add",
+        "regex": "\\bdef\\s+(pt_add|point_add|ec_add|point_double|pt_double|ec_double|double_point)\\b"
+      },
+      {
+        "pattern": "V1_def_modinv",
+        "regex": "\\bdef\\s+(modinv|mod_inv|inv_mod|modular_inverse)\\b"
+      },
+      {
+        "pattern": "V2_field_prime_tail",
+        "regex": "FFFFFC2F"
+      },
+      {
+        "pattern": "V2_group_order_mid",
+        "regex": "BAAEDCE6AF48A03B"
+      },
+      {
+        "pattern": "V2_group_order_tail",
+        "regex": "D0364141"
+      },
+      {
+        "pattern": "V2_generator_x_head",
+        "regex": "79BE667EF9DCBBAC"
+      },
+      {
+        "pattern": "V2_generator_x_tail",
+        "regex": "5B16F81798"
+      },
+      {
+        "pattern": "V2_generator_y_head",
+        "regex": "483ADA7726A3C465"
+      },
+      {
+        "pattern": "V2_generator_y_tail",
+        "regex": "08FFB10D4B8"
+      },
+      {
+        "pattern": "V2_curve_equation_const",
+        "regex": "\\bSECP256K1\\b\\s*=\\s*ec\\.SECP256K1"
+      },
+      {
+        "pattern": "V3_import_coincurve",
+        "regex": "\\b(import\\s+coincurve|from\\s+coincurve\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_secp256k1_lib",
+        "regex": "\\b(import\\s+secp256k1\\b|from\\s+secp256k1\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_ecdsa",
+        "regex": "\\b(import\\s+ecdsa|from\\s+ecdsa\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_base58",
+        "regex": "\\b(import\\s+base58|from\\s+base58\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_bitcoin_lib",
+        "regex": "\\b(import\\s+bitcoin\\b|from\\s+bitcoin\\s+import|import\\s+bit\\b|from\\s+bit\\s+import)\\b"
+      },
+      {
+        "pattern": "V4_cryptography_secp256k1",
+        "regex": "\\bec\\.SECP256K1\\s*\\("
+      },
+      {
+        "pattern": "V4_cryptography_derive_private_key",
+        "regex": "\\bec\\.derive_private_key\\s*\\("
+      },
+      {
+        "pattern": "V4_cryptography_ec_import",
+        "regex": "from\\s+cryptography\\.hazmat\\.primitives\\.asymmetric\\s+import\\s+.*\\bec\\b"
+      },
+      {
+        "pattern": "V5_def_privkey_to_address",
+        "regex": "\\bdef\\s+privkey_to_address\\b"
+      },
+      {
+        "pattern": "V5_def_key_bytes_to_address",
+        "regex": "\\bdef\\s+key_bytes_to_address\\b"
+      },
+      {
+        "pattern": "V5_def_address_from",
+        "regex": "\\bdef\\s+(address_from_scalar|address_from_material|address_from_pubkey|addresses_from_material)\\b"
+      },
+      {
+        "pattern": "V5_def_pubkey_bytes",
+        "regex": "\\bdef\\s+pubkey_bytes\\b"
+      },
+      {
+        "pattern": "V5_def_derive_address",
+        "regex": "\\bdef\\s+(derive_address|derive_addresses)\\b"
+      },
+      {
+        "pattern": "V6_import_derive_address_module",
+        "regex": "\\b(import\\s+derive_address\\b|from\\s+derive_address\\s+import)\\b"
+      },
+      {
+        "pattern": "V6_stdlib_oracle_helpers",
+        "regex": "\\b(_stdlib_scalar_mult|_stdlib_pt_add|pubkey_bytes_stdlib|address_from_scalar_stdlib)\\b"
+      }
+    ],
+    "legitimate_non_ec_not_flagged": [
+      "hashlib / hmac (hashing, incl. sha256-based key forms)",
+      "AES via cryptography: Cipher, algorithms.AES, modes.CBC/GCM, padding",
+      "base64 / binascii encoding helpers",
+      "json, re, pathlib, collections and other stdlib plumbing",
+      "import of oracle_verified by path + oracle_verified.<API> call sites",
+      "import of 072 order_audit statistic code by path (statistics are not EC)"
+    ],
+    "limits": "Lexical scan only (A10/B10/C10 tradition): proves pattern presence, not derivation semantics. EC math avoiding every listed name/constant would not be caught; hits in comments or literals are recorded, not suppressed, for coordinator review. Files that derive without importing the oracle but also without any listed pattern are surfaced via the per-file oracle_import_detected / oracle_call_sites fields.",
+    "self_exclusion": "This script (d10_oracle_guard_census.py, matched by resolved path) is excluded from the scan because it contains the banned-pattern strings as inert scanner data.",
+    "files": {
+      "d01_closure_record_check.py": {
+        "status": "CLEAN",
+        "sha256": "b8b462da0d2161734bd2fb353906f8a52c627712716e372866ca7c2b37270813",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d02_order_statistics.py": {
+        "status": "CLEAN",
+        "sha256": "91550676c78ab333e37edbbff4d5e08e2813cc6c02270b78a451e2f8a7d9223b",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d03_span_localisation.py": {
+        "status": "CLEAN",
+        "sha256": "3f5cb05e65f3ff7ce3cb2863a42298653c664d6f005a010e21f449515e613527",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d04_structure_localisation.py": {
+        "status": "CLEAN",
+        "sha256": "4cd76a278a0abb83f12cc89eb599465a079eecbb5548d27f6d45db542fd4ff4d",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d05_citation_census.py": {
+        "status": "CLEAN",
+        "sha256": "739ff835fb4389460635cdcda66d3034c62cabba42efb76e28ae09b380bf5087",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d06_stream_relations.py": {
+        "status": "CLEAN",
+        "sha256": "244e4579b6a6bae99c458f96f37b997d8bfdfe791de350f5879ec65cf409466a",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [
+          "addresses_from_material",
+          "self_check"
+        ],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d07_chain4_census.py": {
+        "status": "CLEAN",
+        "sha256": "f580882b8b9f55a4876bc93f34bcd5e30c80f76e642fb823965adba70a0848a3",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d08_cosmic_combinations.py": {
+        "status": "CLEAN",
+        "sha256": "0e42b6ee0da5957321abc3a772911e6fd4c3ee697dc03b68e891359cbe9cd45b",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d09_controls.py": {
+        "status": "CLEAN",
+        "sha256": "73799d56abe98128e3d16cc2e978cced2425bca0507e7358273dc4d9bc62b63a",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "order_audit_import_detected": false,
+        "violations": []
+      },
+      "d10_oracle_guard_census.py": {
+        "status": "EXCLUDED_SELF"
+      }
+    },
+    "files_scanned": 9,
+    "files_failed": [],
+    "verdict": "PASS"
+  },
+  "census": {
+    "ordering_requirement": "This census reads the D01-D09 reports, so this script MUST run in CI Phase 2, AFTER all other 076 probes in the same run (and after the 074 B10 and 075 C10 censuses; see agents/D10.md). Run earlier or in parallel, present reports are indistinguishable from absent ones and are recorded MISSING.",
+    "explicit_checks": {
+      "D02": [
+        {
+          "path": "declared_counts.objects",
+          "expected": 3
+        },
+        {
+          "path": "declared_counts.permutations_per_null",
+          "expected": 10000
+        },
+        {
+          "path": "executed_counts.objects",
+          "expected": 3
+        },
+        {
+          "path": "executed_counts.permutations_per_null",
+          "expected": 10000
+        },
+        {
+          "path": "executed_counts.statistics_reproduced_exact",
+          "expected": 3
+        },
+        {
+          "path": "controls.all_pass",
+          "expected": true
+        }
+      ],
+      "D03": [
+        {
+          "path": "declared_counts.spans",
+          "expected": 8
+        },
+        {
+          "path": "declared_counts.permutations_per_span",
+          "expected": 10000
+        },
+        {
+          "path": "executed_counts.spans",
+          "expected": 8
+        },
+        {
+          "path": "executed_counts.permutations_per_span",
+          "expected": 10000
+        },
+        {
+          "path": "controls.all_pass",
+          "expected": true
+        }
+      ],
+      "D06": [
+        {
+          "path": "declared_counts.relations",
+          "expected": 8
+        },
+        {
+          "path": "declared_counts.digests",
+          "expected": 7
+        },
+        {
+          "path": "declared_counts.address_checks",
+          "expected": 28
+        },
+        {
+          "path": "executed_counts.relations",
+          "expected": 8
+        },
+        {
+          "path": "executed_counts.digests",
+          "expected": 7
+        },
+        {
+          "path": "executed_counts.address_checks",
+          "expected": 28
+        },
+        {
+          "path": "executed_counts.stream_lead_length",
+          "expected": 91
+        },
+        {
+          "path": "executed_counts.stream_tail_length",
+          "expected": 570
+        },
+        {
+          "path": "controls.all_pass",
+          "expected": true
+        }
+      ],
+      "D08": [
+        {
+          "path": "controls.all_pass",
+          "expected": true
+        }
+      ]
+    },
+    "d08_dynamic_checks": "For every key k in D08's declared_counts: executed_counts[k] == declared_counts[k]; plus presence of declared keys: operands_declared, combinations_tested, outputs_scored, address_checks",
+    "agents": {
+      "D01": {
+        "census_basis": "presence/readability only (no pinned counts); declared_counts == executed_counts checked where both exist",
+        "agent_md_present": true,
+        "agent_md_sha256": "2bb52a493e249d70b84c727a5053b0b00633491b2d4adb943cf5ae2027d97dee",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d01_closure_record_check_report.json",
+            "status": "READ",
+            "sha256": "853a7e1c1f8ab88fcb21e67ba338e28176d679151541b93b2b02ae21220798b4",
+            "declared_counts": {
+              "checks": 4
+            },
+            "executed_counts": {
+              "checks": 4
+            },
+            "declared_equals_executed": true,
+            "matched": true
+          }
+        ],
+        "matched": true
+      },
+      "D02": {
+        "report_file_expected": "d02_order_statistics_report.json",
+        "census_basis": "explicit per-agent field expectations (C10 fix round 4 pattern)",
+        "agent_md_present": true,
+        "agent_md_sha256": "68fbb492cc4290a3908fa205b4b765cabc53aadefcb9de8ef0228819c417b556",
+        "status": "MISSING",
+        "reports": [],
+        "matched": false
+      },
+      "D03": {
+        "report_file_expected": "d03_span_localisation_report.json",
+        "census_basis": "explicit per-agent field expectations (C10 fix round 4 pattern)",
+        "agent_md_present": true,
+        "agent_md_sha256": "30fe0f74ba018cc28839378d51769ac712e12a52e81555d6ec4e9cbd0155a378",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d03_span_localisation_report.json",
+            "status": "READ",
+            "sha256": "35ace7a0683ad92c9f902253ecd4d90bef8726961f95fac2a9994d79b2aced9a",
+            "metrics": {
+              "declared_counts.spans": {
+                "expected": 8,
+                "actual": 8,
+                "matched": true
+              },
+              "declared_counts.permutations_per_span": {
+                "expected": 10000,
+                "actual": 10000,
+                "matched": true
+              },
+              "executed_counts.spans": {
+                "expected": 8,
+                "actual": 8,
+                "matched": true
+              },
+              "executed_counts.permutations_per_span": {
+                "expected": 10000,
+                "actual": 10000,
+                "matched": true
+              },
+              "controls.all_pass": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              }
+            },
+            "declared_fields_found": 5,
+            "matched": true
+          }
+        ],
+        "matched": true
+      },
+      "D04": {
+        "census_basis": "presence/readability only (no pinned counts); declared_counts == executed_counts checked where both exist",
+        "agent_md_present": true,
+        "agent_md_sha256": "a99fde9e6eecc37dbad7552d9aa318184ab223b4de109323c8bfffa59ba2db55",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d04_structure_localisation_report.json",
+            "status": "READ",
+            "sha256": "bb11b1f1c253792d3259ab1e25166b1b04859a90b03c0a8cbd47bbf2376ef4c4",
+            "declared_counts": {
+              "columns": 16,
+              "symbol_classes": 4,
+              "objects": 2,
+              "permutations_per_unit": 10000
+            },
+            "executed_counts": {
+              "columns": 16,
+              "symbol_classes": 4,
+              "objects": 2,
+              "permutations_per_unit": 10000
+            },
+            "declared_equals_executed": true,
+            "matched": true
+          }
+        ],
+        "matched": true
+      },
+      "D05": {
+        "census_basis": "presence/readability only (no pinned counts); declared_counts == executed_counts checked where both exist",
+        "agent_md_present": true,
+        "agent_md_sha256": "64588915b1fc90d56fed5f28a1b93aa185e9b694c5738c3d0141b1f5be260804",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d05_citation_census_report.json",
+            "status": "READ",
+            "sha256": "a9d2d171e4c62eae98dd476dd0c15126e1e8dc1a7f09fad027a9b7f0c721eab7",
+            "declared_counts": {
+              "primary_files": 58,
+              "search_terms": 26
+            },
+            "executed_counts": {
+              "primary_files": 58,
+              "search_terms": 26
+            },
+            "declared_equals_executed": true,
+            "matched": true
+          }
+        ],
+        "matched": true
+      },
+      "D06": {
+        "report_file_expected": "d06_stream_relations_report.json",
+        "census_basis": "explicit per-agent field expectations (C10 fix round 4 pattern)",
+        "agent_md_present": true,
+        "agent_md_sha256": "fbf2014f334128fddd5b79be4c7aa6e457b507ae7ece9357b19ff83e509659e4",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d06_stream_relations_report.json",
+            "status": "READ",
+            "sha256": "d65bf4b96e2ad39c8a259e9d217349ae089debb1ec8c04d6e26567a71c77776c",
+            "metrics": {
+              "declared_counts.relations": {
+                "expected": 8,
+                "actual": 8,
+                "matched": true
+              },
+              "declared_counts.digests": {
+                "expected": 7,
+                "actual": 7,
+                "matched": true
+              },
+              "declared_counts.address_checks": {
+                "expected": 28,
+                "actual": 28,
+                "matched": true
+              },
+              "executed_counts.relations": {
+                "expected": 8,
+                "actual": 8,
+                "matched": true
+              },
+              "executed_counts.digests": {
+                "expected": 7,
+                "actual": 7,
+                "matched": true
+              },
+              "executed_counts.address_checks": {
+                "expected": 28,
+                "actual": 28,
+                "matched": true
+              },
+              "executed_counts.stream_lead_length": {
+                "expected": 91,
+                "actual": 91,
+                "matched": true
+              },
+              "executed_counts.stream_tail_length": {
+                "expected": 570,
+                "actual": 570,
+                "matched": true
+              },
+              "controls.all_pass": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              }
+            },
+            "declared_fields_found": 9,
+            "matched": true
+          }
+        ],
+        "matched": true
+      },
+      "D07": {
+        "census_basis": "presence/readability only (no pinned counts); declared_counts == executed_counts checked where both exist",
+        "agent_md_present": true,
+        "agent_md_sha256": "e44bcbff525c505f1513c263c39de68d4ce7ccc52fb1613ba8144902177f87a0",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d07_chain4_census_report.json",
+            "status": "READ",
+            "sha256": "fd6a1e340299f8d1d5a8ed4ce440152893454f60830d7de7f469ce2e8101509e",
+            "declared_counts": {
+              "topics": 4,
+              "targets": 27
+            },
+            "executed_counts": {
+              "topics": 4,
+              "targets": 27
+            },
+            "declared_equals_executed": true,
+            "matched": true
+          }
+        ],
+        "matched": true
+      },
+      "D08": {
+        "report_file_expected": "d08_cosmic_combinations_report.json",
+        "census_basis": "explicit per-agent field expectations (C10 fix round 4 pattern)",
+        "agent_md_present": true,
+        "agent_md_sha256": "60c0fafbc2ea89442a006263c3c847656c458cae9a65f1533f3944ee8afb3eaf",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d08_cosmic_combinations_report.json",
+            "status": "READ",
+            "sha256": "f4777cf927760b92370c94828669a8f67ac4e5cfe466a1f7edf63ac9449275c2",
+            "metrics": {
+              "controls.all_pass": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              },
+              "declared_counts.operands_declared[exists]": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              },
+              "declared_counts.combinations_tested[exists]": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              },
+              "declared_counts.outputs_scored[exists]": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              },
+              "declared_counts.address_checks[exists]": {
+                "expected": true,
+                "actual": true,
+                "matched": true
+              },
+              "declared_vs_executed.address_checks": {
+                "expected": 72,
+                "actual": 72,
+                "matched": true
+              },
+              "declared_vs_executed.combinations_tested": {
+                "expected": 6,
+                "actual": 6,
+                "matched": true
+              },
+              "declared_vs_executed.operands_declared": {
+                "expected": 3,
+                "actual": 3,
+                "matched": true
+              },
+              "declared_vs_executed.outputs_scored": {
+                "expected": 6,
+                "actual": 6,
+                "matched": true
+              }
+            },
+            "declared_fields_found": 9,
+            "matched": true
+          }
+        ],
+        "matched": true
+      },
+      "D09": {
+        "census_basis": "presence/readability only (no pinned counts); declared_counts == executed_counts checked where both exist",
+        "agent_md_present": true,
+        "agent_md_sha256": "43703c286d3831de21a1f8360a0f718c9f6a902e18b4d2e687f23d4b5b7ab6ec",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "d09_controls_report.json",
+            "status": "READ",
+            "sha256": "4eb9af81c90ab980be734d4086639d0fba1a594a68b4d0b7281811b83588ef89",
+            "declared_counts": {
+              "controls": 4,
+              "permutations_per_null": 10000
+            },
+            "executed_counts": {
+              "controls": 4,
+              "permutations_per_null": 10000
+            },
+            "declared_equals_executed": true,
+            "matched": true
+          }
+        ],
+        "matched": true
+      }
+    },
+    "reports_present": 8,
+    "reports_expected": 9,
+    "verdict": "INCOMPLETE",
+    "verdict_rule": "COMPLETE only if all 9 reports D01-D09 are present and readable, every pinned explicit check (D02/D03/D06 exact values, D08 declared-vs-executed equality + required keys, controls.all_pass true for D02/D03/D06/D08) matched, and every unpinned report's declared_counts == executed_counts where both exist."
+  },
+  "overall": {
+    "guard_verdict": "PASS",
+    "guard_files_failed": [],
+    "self_tests_pass": true,
+    "census_verdict": "INCOMPLETE",
+    "verdict": "INCOMPLETE",
+    "verdict_rule": "COMPLETE only if the guard passes, both self-tests pass, and the census is COMPLETE."
+  }
+}

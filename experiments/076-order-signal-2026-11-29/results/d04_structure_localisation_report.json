@@ -1,0 +1,972 @@
+{
+  "agent": "D04",
+  "experiment": "076-order-signal-2026-11-29",
+  "script": "experiments/076-order-signal-2026-11-29/scripts/d04_structure_localisation.py",
+  "summary": {
+    "assignment": "order-signal localisation by structure: per-column (16) and per-symbol-class (B/C/D/E) decomposition of 072's conditional row statistic for full256 and after-Z (211). Localisation only; no decoder proposed, no key material derived.",
+    "statistic_source": "verbatim_copies: table/prepare/score copied verbatim from experiments/072-prime-bit-selector-2026-10-14/order_audit.py (by-path import failed); inputs via self-contained stdlib re-expression of experiments/070 probe.inputs()",
+    "decomposition_method": "leave-one-out deltas (NOT additive): the statistic is a chi-square sum over (row-group x letter) cells, and every cell aggregates all 16 layout columns and all 4 selector classes, so no per-column / per-class sum of cell contributions exists; delta_unit = S_full - S_without_unit, recomputed with 072 prepare/score per subset",
+    "null_model": "conditional (072): shuffle letters only within their aligned B/C/D/E selector class",
+    "seed": 20261129,
+    "objects": {
+      "full256": {
+        "size": 256,
+        "observed_full_statistic": 414.9997557997558,
+        "full_conditional_permutation": {
+          "exceedances": 9,
+          "permutations": 10000,
+          "p_value": 0.000999900009999,
+          "null_mean": 331.4459983394392,
+          "null_sd": 22.99997103553746
+        }
+      },
+      "after_Z": {
+        "size": 211,
+        "observed_full_statistic": 350.7997228465978,
+        "full_conditional_permutation": {
+          "exceedances": 7,
+          "permutations": 10000,
+          "p_value": 0.0007999200079992001,
+          "null_mean": 271.1821620451133,
+          "null_sd": 21.117977386816484
+        }
+      }
+    },
+    "bonferroni_thresholds": {
+      "columns": 0.003125,
+      "symbol_classes": 0.0125
+    },
+    "signal_carrying_columns": [
+      {
+        "object": "full256",
+        "column": 9,
+        "p_value": 0.00019998000199980003,
+        "leave_one_out_delta": 38.18480499892269
+      },
+      {
+        "object": "after_Z",
+        "column": 4,
+        "p_value": 0.0012998700129987,
+        "leave_one_out_delta": 24.25891698579187
+      },
+      {
+        "object": "after_Z",
+        "column": 9,
+        "p_value": 0.00019998000199980003,
+        "leave_one_out_delta": 32.81686570374063
+      }
+    ],
+    "signal_carrying_classes": [
+      {
+        "object": "full256",
+        "symbol_class": "B",
+        "p_value": 0.0016998300169983002,
+        "leave_one_out_delta": 48.86516129008726
+      },
+      {
+        "object": "full256",
+        "symbol_class": "D",
+        "p_value": 0.006899310068993101,
+        "leave_one_out_delta": 60.89576362205054
+      },
+      {
+        "object": "after_Z",
+        "symbol_class": "B",
+        "p_value": 0.0005999400059994001,
+        "leave_one_out_delta": 47.536894459183486
+      },
+      {
+        "object": "after_Z",
+        "symbol_class": "D",
+        "p_value": 0.0036996300369963003,
+        "leave_one_out_delta": 44.05723610587478
+      }
+    ],
+    "units_executed": 40
+  },
+  "declared_counts": {
+    "columns": 16,
+    "symbol_classes": 4,
+    "objects": 2,
+    "permutations_per_unit": 10000
+  },
+  "executed_counts": {
+    "columns": 16,
+    "symbol_classes": 4,
+    "objects": 2,
+    "permutations_per_unit": 10000
+  },
+  "controls": {
+    "known_2x2_fixture": {
+      "statistic": 8.0,
+      "expected": 8.0,
+      "scipy_statistic": "unavailable: ModuleNotFoundError(\"No module named 'scipy'\")",
+      "scipy_agreement": null,
+      "pass": true
+    },
+    "observed_reproduction_vs_072": {
+      "full256": {
+        "observed": 414.9997557997558,
+        "expected_072": 414.9997557997558,
+        "abs_diff": 0.0
+      },
+      "after_Z": {
+        "observed": 350.7997228465978,
+        "expected_072": 350.7997228465978,
+        "abs_diff": 0.0
+      },
+      "pass": true
+    },
+    "fast_score_equivalence": {
+      "max_abs_diff_exact_vs_fast": 1.7053025658242404e-13,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    "planted_columns_positive": {
+      "planted_columns": [
+        3,
+        11
+      ],
+      "top2_columns_by_delta": [
+        3,
+        11
+      ],
+      "signal_carrying_columns": [
+        3,
+        11
+      ],
+      "per_column": [
+        {
+          "column": 0,
+          "observed_delta": -2.48888888888888,
+          "p_value": 0.7241379310344828
+        },
+        {
+          "column": 1,
+          "observed_delta": -2.48888888888888,
+          "p_value": 0.7271364317841079
+        },
+        {
+          "column": 2,
+          "observed_delta": -2.48888888888888,
+          "p_value": 0.7206396801599201
+        },
+        {
+          "column": 3,
+          "observed_delta": 30.0130718954249,
+          "p_value": 0.0004997501249375312
+        },
+        {
+          "column": 4,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.7301349325337332
+        },
+        {
+          "column": 5,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.7316341829085458
+        },
+        {
+          "column": 6,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.712143928035982
+        },
+        {
+          "column": 7,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.8015992003998001
+        },
+        {
+          "column": 8,
+          "observed_delta": -2.48888888888888,
+          "p_value": 0.7321339330334833
+        },
+        {
+          "column": 9,
+          "observed_delta": -2.48888888888888,
+          "p_value": 0.7251374312843578
+        },
+        {
+          "column": 10,
+          "observed_delta": -2.48888888888888,
+          "p_value": 0.7156421789105447
+        },
+        {
+          "column": 11,
+          "observed_delta": 30.0130718954249,
+          "p_value": 0.0004997501249375312
+        },
+        {
+          "column": 12,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.7241379310344828
+        },
+        {
+          "column": 13,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.7216391804097951
+        },
+        {
+          "column": 14,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.7256371814092953
+        },
+        {
+          "column": 15,
+          "observed_delta": -2.488888888888937,
+          "p_value": 0.7996001999000499
+        }
+      ],
+      "permutations": 2000,
+      "seed": 20261906,
+      "pass": true
+    },
+    "homogeneous_negative": {
+      "full_statistic": 0.0,
+      "signal_carrying_columns": [],
+      "permutations": 2000,
+      "seed": 20261907,
+      "pass": true
+    },
+    "all_pass": true
+  },
+  "hits": [],
+  "columns": [
+    {
+      "object": "full256",
+      "column": 0,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 408.5175739293386,
+      "leave_one_out_delta": 6.482181870417207,
+      "delta_fraction_of_full": 0.015619724541584952,
+      "permutation_p": 0.24687531246875313,
+      "permutation_exceedances": 2468,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004311720093327551,
+      "null_delta_mean": 0.6776363419544906,
+      "null_delta_sd": 9.012240928509128,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 1,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 409.0057142857143,
+      "leave_one_out_delta": 5.994041514041498,
+      "delta_fraction_of_full": 0.014443482026851412,
+      "permutation_p": 0.30196980301969806,
+      "permutation_exceedances": 3019,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004590892775784075,
+      "null_delta_mean": 1.799550109157652,
+      "null_delta_sd": 9.348875600598097,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 2,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 403.4591825093588,
+      "leave_one_out_delta": 11.540573290396992,
+      "delta_fraction_of_full": 0.02780862670185644,
+      "permutation_p": 0.1473852614738526,
+      "permutation_exceedances": 1473,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.003544718340658706,
+      "null_delta_mean": 1.4013287085410187,
+      "null_delta_sd": 9.555361524789468,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 3,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 433.91724499786415,
+      "leave_one_out_delta": -18.917489198108342,
+      "delta_fraction_of_full": -0.04558433814413217,
+      "permutation_p": 0.9945005499450055,
+      "permutation_exceedances": 9945,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.000739503836241796,
+      "null_delta_mean": 0.9022787472750459,
+      "null_delta_sd": 9.007150170922083,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 4,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 397.5987301587302,
+      "leave_one_out_delta": 17.401025641025626,
+      "delta_fraction_of_full": 0.04193020694070458,
+      "permutation_p": 0.03469653034696531,
+      "permutation_exceedances": 346,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0018300090763607665,
+      "null_delta_mean": 0.35360500160216746,
+      "null_delta_sd": 8.719629583223332,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 5,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 420.9718867304007,
+      "leave_one_out_delta": -5.97213093064488,
+      "delta_fraction_of_full": -0.014390685409286195,
+      "permutation_p": 0.7394260573942606,
+      "permutation_exceedances": 7394,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004389258450477656,
+      "null_delta_mean": -0.24026802311595394,
+      "null_delta_sd": 8.608493018306294,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 6,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 409.9579688285571,
+      "leave_one_out_delta": 5.04178697119869,
+      "delta_fraction_of_full": 0.01214889141677335,
+      "permutation_p": 0.3203679632036796,
+      "permutation_exceedances": 3203,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004665946423828454,
+      "null_delta_mean": 1.2928202307532137,
+      "null_delta_sd": 9.587576507629349,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 7,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 402.75302736479205,
+      "leave_one_out_delta": 12.246728434963757,
+      "delta_fraction_of_full": 0.029510206364730982,
+      "permutation_p": 0.13458654134586542,
+      "permutation_exceedances": 1345,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0034126435222362915,
+      "null_delta_mean": 1.6606936829822632,
+      "null_delta_sd": 9.533731382454246,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 8,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 413.32831874008343,
+      "leave_one_out_delta": 1.671437059672371,
+      "delta_fraction_of_full": 0.00402756154988888,
+      "permutation_p": 0.44995500449955006,
+      "permutation_exceedances": 4499,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004974643216857114,
+      "null_delta_mean": 0.9972618496247254,
+      "null_delta_sd": 8.656778014137108,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 9,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 376.8149508008331,
+      "leave_one_out_delta": 38.18480499892269,
+      "delta_fraction_of_full": 0.09201163245345977,
+      "permutation_p": 0.00019998000199980003,
+      "permutation_exceedances": 1,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.00014139307550117174,
+      "null_delta_mean": 0.6136607010335295,
+      "null_delta_sd": 9.060198246813062,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": true
+    },
+    {
+      "object": "full256",
+      "column": 10,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 398.1826884226884,
+      "leave_one_out_delta": 16.817067377067417,
+      "delta_fraction_of_full": 0.04052307776581422,
+      "permutation_p": 0.049095090490950906,
+      "permutation_exceedances": 490,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.002160557672712745,
+      "null_delta_mean": 0.9183632646796028,
+      "null_delta_sd": 9.068127647771766,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 11,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 400.20449615743735,
+      "leave_one_out_delta": 14.795259642318456,
+      "delta_fraction_of_full": 0.03565124903219801,
+      "permutation_p": 0.09719028097190281,
+      "permutation_exceedances": 971,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0029620188503930106,
+      "null_delta_mean": 1.4432954700032996,
+      "null_delta_sd": 9.766407706475249,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 12,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 405.5746281567254,
+      "leave_one_out_delta": 9.425127643030407,
+      "delta_fraction_of_full": 0.022711164311089826,
+      "permutation_p": 0.17488251174882513,
+      "permutation_exceedances": 1748,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0037984758840119777,
+      "null_delta_mean": 0.8883719285306128,
+      "null_delta_sd": 9.313647039974315,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 13,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 403.02322503090306,
+      "leave_one_out_delta": 11.97653076885274,
+      "delta_fraction_of_full": 0.02885912726809317,
+      "permutation_p": 0.125987401259874,
+      "permutation_exceedances": 1259,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.003318185733606466,
+      "null_delta_mean": 1.0427195235750124,
+      "null_delta_sd": 9.455278368519576,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 14,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 417.7419808949221,
+      "leave_one_out_delta": -2.7422250951663045,
+      "delta_fraction_of_full": -0.006607775201895476,
+      "permutation_p": 0.6097390260973903,
+      "permutation_exceedances": 6097,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0048778433020743575,
+      "null_delta_mean": 0.23591416378310145,
+      "null_delta_sd": 9.002953996645424,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "column": 15,
+      "positions_in_object": 16,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 425.23048460311617,
+      "leave_one_out_delta": -10.230728803360364,
+      "delta_fraction_of_full": -0.024652373068616597,
+      "permutation_p": 0.8948105189481051,
+      "permutation_exceedances": 8948,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0030678207673146022,
+      "null_delta_mean": -0.20887510081018845,
+      "null_delta_sd": 8.20889733052891,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 0,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 346.3984249084249,
+      "leave_one_out_delta": 4.401297938172888,
+      "delta_fraction_of_full": 0.012546469257324768,
+      "permutation_p": 0.2656734326567343,
+      "permutation_exceedances": 2656,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004416690533440778,
+      "null_delta_mean": -0.16758389930643547,
+      "null_delta_sd": 7.640627988194726,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 1,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 338.23536136721896,
+      "leave_one_out_delta": 12.564361479378817,
+      "delta_fraction_of_full": 0.03581633810147884,
+      "permutation_p": 0.06129387061293871,
+      "permutation_exceedances": 612,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0023985657989792778,
+      "null_delta_mean": 0.3731412128177677,
+      "null_delta_sd": 7.614971504292758,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 2,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 338.8848998060763,
+      "leave_one_out_delta": 11.914823040521469,
+      "delta_fraction_of_full": 0.033964744737645464,
+      "permutation_p": 0.06369363063693631,
+      "permutation_exceedances": 636,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0024419416244931902,
+      "null_delta_mean": -0.12181683162592101,
+      "null_delta_sd": 7.657787557496458,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 3,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 368.56149049093324,
+      "leave_one_out_delta": -17.761767644335464,
+      "delta_fraction_of_full": -0.05063221686780681,
+      "permutation_p": 0.9956004399560044,
+      "permutation_exceedances": 9956,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0006617980008145197,
+      "null_delta_mean": 0.043870573266399066,
+      "null_delta_sd": 7.413263872296956,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 4,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 326.5408058608059,
+      "leave_one_out_delta": 24.25891698579187,
+      "delta_fraction_of_full": 0.06915318173270087,
+      "permutation_p": 0.0012998700129987,
+      "permutation_exceedances": 12,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.00036028468547711235,
+      "null_delta_mean": 0.013401738657251798,
+      "null_delta_sd": 7.4062062376395925,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": true
+    },
+    {
+      "object": "after_Z",
+      "column": 5,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 360.1147899159664,
+      "leave_one_out_delta": -9.315067069368638,
+      "delta_fraction_of_full": -0.026553803959081378,
+      "permutation_p": 0.8879112088791121,
+      "permutation_exceedances": 8879,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0031545989052761156,
+      "null_delta_mean": -0.6070227826913664,
+      "null_delta_sd": 7.349458153391442,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 6,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 337.7461904761905,
+      "leave_one_out_delta": 13.053532370407254,
+      "delta_fraction_of_full": 0.037210783020246205,
+      "permutation_p": 0.055394460553944605,
+      "permutation_exceedances": 553,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0022873714658021662,
+      "null_delta_mean": 0.12820769791058984,
+      "null_delta_sd": 7.770928984444966,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 7,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 342.94190476190477,
+      "leave_one_out_delta": 7.857818084693008,
+      "delta_fraction_of_full": 0.022399727174611184,
+      "permutation_p": 0.1608839116088391,
+      "permutation_exceedances": 1608,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.003674054707217718,
+      "null_delta_mean": 0.2652964564812253,
+      "null_delta_sd": 7.652747268064944,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 8,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 347.0922344322344,
+      "leave_one_out_delta": 3.707488414363354,
+      "delta_fraction_of_full": 0.010568675437593239,
+      "permutation_p": 0.2977702229777022,
+      "permutation_exceedances": 2977,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0045725508096095034,
+      "null_delta_mean": 0.06866343982192795,
+      "null_delta_sd": 7.283615676823951,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 9,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 317.98285714285714,
+      "leave_one_out_delta": 32.81686570374063,
+      "delta_fraction_of_full": 0.09354872186740927,
+      "permutation_p": 0.00019998000199980003,
+      "permutation_exceedances": 1,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.00014139307550117174,
+      "null_delta_mean": -0.056838722234797384,
+      "null_delta_sd": 7.733864285364272,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": true
+    },
+    {
+      "object": "after_Z",
+      "column": 10,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 346.4443956043956,
+      "leave_one_out_delta": 4.355327242202179,
+      "delta_fraction_of_full": 0.012415423840305407,
+      "permutation_p": 0.24687531246875313,
+      "permutation_exceedances": 2468,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004311720093327551,
+      "null_delta_mean": -0.46962611309883523,
+      "null_delta_sd": 7.3713860448484825,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 11,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 330.4760245636717,
+      "leave_one_out_delta": 20.323698282926102,
+      "delta_fraction_of_full": 0.05793533164167724,
+      "permutation_p": 0.0081991800819918,
+      "permutation_exceedances": 81,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0009017283634184674,
+      "null_delta_mean": -0.09164207329343824,
+      "null_delta_sd": 7.80366015518414,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 12,
+      "positions_in_object": 13,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 359.5464468864469,
+      "leave_one_out_delta": -8.746724039849141,
+      "delta_fraction_of_full": -0.02493366861545105,
+      "permutation_p": 0.888011198880112,
+      "permutation_exceedances": 8880,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.003153369084123161,
+      "null_delta_mean": 0.001313939407997617,
+      "null_delta_sd": 7.4334804349412185,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 13,
+      "positions_in_object": 14,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 351.52998160880514,
+      "leave_one_out_delta": -0.7302587622073702,
+      "delta_fraction_of_full": -0.0020816970899566736,
+      "permutation_p": 0.48565143485651435,
+      "permutation_exceedances": 4856,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.00499769088444,
+      "null_delta_mean": -0.6460977422586607,
+      "null_delta_sd": 9.199139206889027,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 14,
+      "positions_in_object": 14,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 348.84442673067673,
+      "leave_one_out_delta": 1.955296115921044,
+      "delta_fraction_of_full": 0.0055738245744740254,
+      "permutation_p": 0.4443555644435556,
+      "permutation_exceedances": 4443,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0049686920702607,
+      "null_delta_mean": 1.2058962639480197,
+      "null_delta_sd": 8.90234819995729,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "column": 15,
+      "positions_in_object": 14,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 351.0461630308689,
+      "leave_one_out_delta": -0.2464401842711368,
+      "delta_fraction_of_full": -0.0007025096321951865,
+      "permutation_p": 0.44655534446555345,
+      "permutation_exceedances": 4465,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004971106083148039,
+      "null_delta_mean": -1.0579270033308807,
+      "null_delta_sd": 8.726803912953649,
+      "bonferroni_threshold": 0.003125,
+      "signal_carrying": false
+    }
+  ],
+  "symbol_classes": [
+    {
+      "object": "full256",
+      "symbol_class": "B",
+      "class_index": 0,
+      "positions_in_object": 51,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 366.13459450966855,
+      "leave_one_out_delta": 48.86516129008726,
+      "delta_fraction_of_full": 0.11774744588925855,
+      "permutation_p": 0.0016998300169983002,
+      "permutation_exceedances": 16,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.00041191879270310427,
+      "null_delta_mean": 0.6130436624033404,
+      "null_delta_sd": 15.328670387286186,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": true
+    },
+    {
+      "object": "full256",
+      "symbol_class": "C",
+      "class_index": 1,
+      "positions_in_object": 80,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 389.54756410100947,
+      "leave_one_out_delta": 25.452191698746333,
+      "delta_fraction_of_full": 0.06133061849565866,
+      "permutation_p": 0.0775922407759224,
+      "permutation_exceedances": 775,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0026751547337386717,
+      "null_delta_mean": -0.7406701259273378,
+      "null_delta_sd": 18.642661769464862,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": false
+    },
+    {
+      "object": "full256",
+      "symbol_class": "D",
+      "class_index": 2,
+      "positions_in_object": 64,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 354.10399217770527,
+      "leave_one_out_delta": 60.89576362205054,
+      "delta_fraction_of_full": 0.1467368661571785,
+      "permutation_p": 0.006899310068993101,
+      "permutation_exceedances": 68,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0008277091570785162,
+      "null_delta_mean": 15.389674604937662,
+      "null_delta_sd": 17.841937624833644,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": true
+    },
+    {
+      "object": "full256",
+      "symbol_class": "E",
+      "class_index": 3,
+      "positions_in_object": 61,
+      "observed_full_statistic": 414.9997557997558,
+      "statistic_without_unit": 404.9555410498592,
+      "leave_one_out_delta": 10.044214749896582,
+      "delta_fraction_of_full": 0.02420294135002595,
+      "permutation_p": 0.2313768623137686,
+      "permutation_exceedances": 2313,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.004216916260928741,
+      "null_delta_mean": -0.7318778087935502,
+      "null_delta_sd": 14.850619162223097,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "symbol_class": "B",
+      "class_index": 0,
+      "positions_in_object": 43,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 303.2628283874143,
+      "leave_one_out_delta": 47.536894459183486,
+      "delta_fraction_of_full": 0.1355100684614025,
+      "permutation_p": 0.0005999400059994001,
+      "permutation_exceedances": 5,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0002448510008098811,
+      "null_delta_mean": 0.9405629947544679,
+      "null_delta_sd": 13.161223420015203,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": true
+    },
+    {
+      "object": "after_Z",
+      "symbol_class": "C",
+      "class_index": 1,
+      "positions_in_object": 62,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 340.8323738600459,
+      "leave_one_out_delta": 9.967348986551883,
+      "delta_fraction_of_full": 0.028413217962861774,
+      "permutation_p": 0.28677132286771323,
+      "permutation_exceedances": 2867,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0045223122397775786,
+      "null_delta_mean": 0.4935046350721068,
+      "null_delta_sd": 17.320568700326007,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": false
+    },
+    {
+      "object": "after_Z",
+      "symbol_class": "D",
+      "class_index": 2,
+      "positions_in_object": 52,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 306.742486740723,
+      "leave_one_out_delta": 44.05723610587478,
+      "delta_fraction_of_full": 0.12559085209180937,
+      "permutation_p": 0.0036996300369963003,
+      "permutation_exceedances": 36,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0006070893029171193,
+      "null_delta_mean": 0.6421344833660716,
+      "null_delta_sd": 15.821776482381,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": true
+    },
+    {
+      "object": "after_Z",
+      "symbol_class": "E",
+      "class_index": 3,
+      "positions_in_object": 54,
+      "observed_full_statistic": 350.7997228465978,
+      "statistic_without_unit": 325.93414818166445,
+      "leave_one_out_delta": 24.86557466493332,
+      "delta_fraction_of_full": 0.07088253794261651,
+      "permutation_p": 0.0405959404059594,
+      "permutation_exceedances": 405,
+      "permutations": 10000,
+      "p_mc_standard_error": 0.0019734238173021146,
+      "null_delta_mean": -2.3957662562873496,
+      "null_delta_sd": 15.798353957779725,
+      "bonferroni_threshold": 0.0125,
+      "signal_carrying": false
+    }
+  ],
+  "signal_carrying_columns": [
+    {
+      "object": "full256",
+      "column": 9,
+      "p_value": 0.00019998000199980003,
+      "leave_one_out_delta": 38.18480499892269
+    },
+    {
+      "object": "after_Z",
+      "column": 4,
+      "p_value": 0.0012998700129987,
+      "leave_one_out_delta": 24.25891698579187
+    },
+    {
+      "object": "after_Z",
+      "column": 9,
+      "p_value": 0.00019998000199980003,
+      "leave_one_out_delta": 32.81686570374063
+    }
+  ],
+  "signal_carrying_classes": [
+    {
+      "object": "full256",
+      "symbol_class": "B",
+      "p_value": 0.0016998300169983002,
+      "leave_one_out_delta": 48.86516129008726
+    },
+    {
+      "object": "full256",
+      "symbol_class": "D",
+      "p_value": 0.006899310068993101,
+      "leave_one_out_delta": 60.89576362205054
+    },
+    {
+      "object": "after_Z",
+      "symbol_class": "B",
+      "p_value": 0.0005999400059994001,
+      "leave_one_out_delta": 47.536894459183486
+    },
+    {
+      "object": "after_Z",
+      "symbol_class": "D",
+      "p_value": 0.0036996300369963003,
+      "leave_one_out_delta": 44.05723610587478
+    }
+  ]
+}

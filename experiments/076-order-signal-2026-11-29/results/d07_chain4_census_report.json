@@ -1,0 +1,488 @@
+{
+  "agent": "D07",
+  "experiment": "076-order-signal-2026-11-29",
+  "script": "experiments/076-order-signal-2026-11-29/scripts/d07_chain4_census.py",
+  "summary": "Chain-4/Cosmic census: 27/27 targets executed, 33 facts, 7 primary-anchored operands, failures=['X16 E_C/E_S extraction']; cosmic 0x77 offsets [589, 858, 1263] (count 3, PRIMARY bytes); all Chain-4 plaintext facts (marker +-, 30B operand parse, 7 marked blocks, 11 total 0x77) are DOCUMENTED-ONLY/SOLVER text \u2014 the 1151B plaintext and the 1168B mystery blob have no file in-repo and the mystery blob is EXCLUDED.",
+  "declared_counts": {
+    "topics": 4,
+    "targets": 27
+  },
+  "executed_counts": {
+    "topics": 4,
+    "targets": 27
+  },
+  "controls": {
+    "positive_0x77_primary": {
+      "target": "experiments/004-cosmic/cosmic_decrypted.bin offset 589 == 0x77 (verified by reading: context bytes 585..596 = 1718afc2775a8f48594aa9ff)",
+      "observed_offsets": [
+        589,
+        858,
+        1263
+      ],
+      "pass": true
+    },
+    "negative_synthetic_no_0x77": {
+      "target": "synthetic temp file (400 bytes, values 00/01/02/2b) contains no 0x77",
+      "observed_count_0x77": 0,
+      "pass": true
+    },
+    "positive_synthetic_planted_0x77": {
+      "target": "synthetic temp file with 0x77 planted at offset 42 only",
+      "observed_offsets": [
+        42
+      ],
+      "pass": true
+    },
+    "cosmic_size_sha256": {
+      "target": "1327 bytes, sha256 4f7a1e4e...c081 (CLM-004 / C03)",
+      "observed_size": 1327,
+      "observed_sha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+      "pass": true
+    },
+    "all_pass": false
+  },
+  "hits": [],
+  "facts": [
+    {
+      "topic": "operand",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": "len",
+      "excerpt_or_bytes_hex": "size=1327",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "operand",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": 0,
+      "excerpt_or_bytes_hex": "sha256=4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "0x77",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": 589,
+      "excerpt_or_bytes_hex": "1718afc2775a8f48594aa9ff",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "0x77",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": [
+        589,
+        858,
+        1263
+      ],
+      "excerpt_or_bytes_hex": "count=3 offsets=[589, 858, 1263]",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "plus",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": [
+        212,
+        292,
+        397,
+        930
+      ],
+      "excerpt_or_bytes_hex": "count=4 offsets=[212, 292, 397, 930]",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "operand",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": 0,
+      "excerpt_or_bytes_hex": "44d19415009a2929a83b2f4e0da7b180",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "operand",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": "0,1326",
+      "excerpt_or_bytes_hex": "byte0=44 byte1326=3a",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "operand",
+      "file": "raw/github/jackdevs66-GSMG5_CDuality/cosmic_decrypted.bin",
+      "offset_or_line": 0,
+      "excerpt_or_bytes_hex": "size=1327 identical_to=experiments/004-cosmic/cosmic_decrypted.bin",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "half_better",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": "0:663,663:1327",
+      "excerpt_or_bytes_hex": "first_half_len=663 second_half_len=664",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "plus",
+      "file": "FINAL_SOLUTION.md",
+      "offset_or_line": 101,
+      "excerpt_or_bytes_hex": "(`+`, operand, `0x77` markers, half/better)",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "half_better",
+      "file": "FINAL_SOLUTION.md",
+      "offset_or_line": 74,
+      "excerpt_or_bytes_hex": "- half `0423d911...`",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "operand",
+      "file": "FINAL_SOLUTION.md",
+      "offset_or_line": 68,
+      "excerpt_or_bytes_hex": "XOR of seven SHA-256 digests -> 32-byte value `a795de11...`",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "plus",
+      "file": "evidence.md",
+      "offset_or_line": 156,
+      "excerpt_or_bytes_hex": "marker `+-`, `31+35x32`",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "operand",
+      "file": "evidence.md",
+      "offset_or_line": 156,
+      "excerpt_or_bytes_hex": "XOR `b657264f2f6e6921` -> `Salted__` salt `5bbd88ac32481bca`",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "0x77",
+      "file": "evidence.md",
+      "offset_or_line": 158,
+      "excerpt_or_bytes_hex": "7 blocks with `0x77` at `[0,2,3,8,9,12,26]`",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "plus",
+      "file": "discoveries.md",
+      "offset_or_line": 585,
+      "excerpt_or_bytes_hex": "1151B = `+-` + 30B operand",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "0x77",
+      "file": "discoveries.md",
+      "offset_or_line": 585,
+      "excerpt_or_bytes_hex": "block0:{0,2}, block2:{13}, block3:{9,28}, block8:{4}, block9:{10,31}, block12:{14}, block26:{9}",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "0x77",
+      "file": "discoveries.md",
+      "offset_or_line": 436,
+      "excerpt_or_bytes_hex": "11 total in 1151B (header abs 6 + 10 body bytes in 7 blocks)",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "0x77",
+      "file": "dead_ends.md",
+      "offset_or_line": 90,
+      "excerpt_or_bytes_hex": "0x77 at sub-offset 5 = global 6",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "operand",
+      "file": "experiments/post_history_recovery/CHAIN4_TIMELINE.md",
+      "offset_or_line": 14,
+      "excerpt_or_bytes_hex": "1327 = 158 header + 1169 mystery",
+      "provenance": "DOCUMENTED-ONLY"
+    },
+    {
+      "topic": "half_better",
+      "file": "discoveries.md",
+      "offset_or_line": 420,
+      "excerpt_or_bytes_hex": "OP_RETURN `GSMG.io neighbors, half and double`",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "half_better",
+      "file": "FULL_SUMMARY.md",
+      "offset_or_line": 237,
+      "excerpt_or_bytes_hex": "PRIVATE KEYS BELONG TO HALF AND BETTER HALF",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "operand",
+      "file": "GreatReasearch.md",
+      "offset_or_line": 1444,
+      "excerpt_or_bytes_hex": "operand_30B char_offset=49881 len=30 first=2d last=37 0x77_at_suboffset=5",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "half_better",
+      "file": "FULL_SUMMARY.md",
+      "offset_or_line": 327,
+      "excerpt_or_bytes_hex": "half_32B + better_half_32B hex text (matrix/base-38 SOLVER derivation, FALSIFIED as prize keys)",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "0x77",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "size=1327 count_0x77=3 count_0x2b=4",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "0x77",
+      "file": "derived/transcriptions/salphaseion/textarea_0.txt",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "size=2149 count_0x77=2 count_0x2b=2",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "0x77",
+      "file": "derived/transcriptions/salphaseion/textarea_1.txt",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "size=1820 count_0x77=22 count_0x2b=27",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "0x77",
+      "file": "raw/web/live/salphaseion/response.bin",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "size=4536 count_0x77=30 count_0x2b=29",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "0x77",
+      "file": "raw/web/live/phase2/response.bin",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "size=9207 count_0x77=132 count_0x2b=100",
+      "provenance": "PRIMARY"
+    },
+    {
+      "topic": "plus",
+      "file": "FINAL_SOLUTION.md",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "count_+-_statements=1 count_0x77_mentions=1",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "plus",
+      "file": "evidence.md",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "count_+-_statements=2 count_0x77_mentions=2",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "plus",
+      "file": "discoveries.md",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "count_+-_statements=5 count_0x77_mentions=9",
+      "provenance": "SOLVER"
+    },
+    {
+      "topic": "plus",
+      "file": "dead_ends.md",
+      "offset_or_line": "scan",
+      "excerpt_or_bytes_hex": "count_+-_statements=0 count_0x77_mentions=11",
+      "provenance": "SOLVER"
+    }
+  ],
+  "operands_for_D08": [
+    {
+      "name": "cosmic_payload_full",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset": 0,
+      "length": 1327,
+      "sha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+      "provenance": "PRIMARY"
+    },
+    {
+      "name": "cosmic_first_half",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset": 0,
+      "length": 663,
+      "sha256": "59b25b3f1e3366684914af4ae82553f351f39a10f0d541a3b1aadd5b3f8ff7c8",
+      "provenance": "PRIMARY"
+    },
+    {
+      "name": "cosmic_second_half",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset": 663,
+      "length": 664,
+      "sha256": "49abc94fec4fb6b31f7e170651aec6bd30645f3a1599258584002994e3a226be",
+      "provenance": "PRIMARY"
+    },
+    {
+      "name": "cosmic_mystery_segment_1169_precursor",
+      "file": "experiments/004-cosmic/cosmic_decrypted.bin",
+      "offset": 158,
+      "length": 1169,
+      "sha256": "018e1dc4967accb53f51e267c0cb6be46e335cb209b1cd7aaf97d744d5728456",
+      "provenance": "PRIMARY",
+      "note": "in-file segment per CHAIN4_TIMELINE parse 1327=158+1169; NOT the excluded 1168-byte mystery blob"
+    },
+    {
+      "name": "chain4_operand_30B",
+      "file": "GreatReasearch.md",
+      "offset": 49881,
+      "length": 30,
+      "sha256": "c72db6c41f18d42433fb50f5673447475d7f4fd957b049d48fcbe6b5c8d2a847",
+      "provenance": "SOLVER",
+      "note": "hex text of the Chain-4 plaintext operand; the 1151-byte plaintext itself has no file in-repo (DOCUMENTED-ONLY)"
+    },
+    {
+      "name": "half_scalar_32B",
+      "file": "FULL_SUMMARY.md",
+      "offset": 16487,
+      "length": 32,
+      "sha256": "b9736fe0d64713c4e72cc383edd93818b03b56fd6171a90b8d212d7865c6afaf",
+      "provenance": "SOLVER"
+    },
+    {
+      "name": "better_half_scalar_32B",
+      "file": "FULL_SUMMARY.md",
+      "offset": 16565,
+      "length": 32,
+      "sha256": "37ec1d8724e97d398f4d7cdc8c0659259cc771416262068f5983f7ac895a1f66",
+      "provenance": "SOLVER"
+    }
+  ],
+  "scan_counts": {
+    "experiments/004-cosmic/cosmic_decrypted.bin": {
+      "size": 1327,
+      "count_0x77": 3,
+      "count_0x2b": 4,
+      "offsets_0x77_first_20": [
+        589,
+        858,
+        1263
+      ]
+    },
+    "derived/transcriptions/salphaseion/textarea_0.txt": {
+      "size": 2149,
+      "count_0x77": 2,
+      "count_0x2b": 2,
+      "offsets_0x77_first_20": [
+        1888,
+        2112
+      ]
+    },
+    "derived/transcriptions/salphaseion/textarea_1.txt": {
+      "size": 1820,
+      "count_0x77": 22,
+      "count_0x2b": 27,
+      "offsets_0x77_first_20": [
+        91,
+        417,
+        474,
+        539,
+        556,
+        708,
+        771,
+        788,
+        789,
+        920,
+        993,
+        1074,
+        1179,
+        1247,
+        1305,
+        1349,
+        1375,
+        1542,
+        1630,
+        1712
+      ]
+    },
+    "raw/web/live/salphaseion/response.bin": {
+      "size": 4536,
+      "count_0x77": 30,
+      "count_0x2b": 29,
+      "offsets_0x77_first_20": [
+        191,
+        258,
+        274,
+        287,
+        428,
+        2344,
+        2568,
+        2661,
+        2780,
+        3106,
+        3163,
+        3228,
+        3245,
+        3397,
+        3460,
+        3477,
+        3478,
+        3609,
+        3682,
+        3763
+      ]
+    },
+    "raw/web/live/phase2/response.bin": {
+      "size": 9207,
+      "count_0x77": 132,
+      "count_0x2b": 100,
+      "offsets_0x77_first_20": [
+        191,
+        258,
+        274,
+        287,
+        545,
+        568,
+        598,
+        681,
+        699,
+        720,
+        747,
+        884,
+        1006,
+        1085,
+        1154,
+        1237,
+        1257,
+        1319,
+        1327,
+        1374
+      ]
+    }
+  },
+  "doc_statement_counts": {
+    "FINAL_SOLUTION.md": {
+      "count_plusminus_statements": 1,
+      "count_0x77_mentions": 1
+    },
+    "evidence.md": {
+      "count_plusminus_statements": 2,
+      "count_0x77_mentions": 2
+    },
+    "discoveries.md": {
+      "count_plusminus_statements": 5,
+      "count_0x77_mentions": 9
+    },
+    "dead_ends.md": {
+      "count_plusminus_statements": 0,
+      "count_0x77_mentions": 11
+    }
+  },
+  "target_failures": [
+    "X16 E_C/E_S extraction"
+  ],
+  "excluded": [
+    {
+      "name": "chain4_mystery_blob_1168B",
+      "reason": "DOCUMENTED-ONLY: 1168 B (16 + 1152 ct), salt attested in CLM-009 / CHAIN4_TIMELINE only; derived via a secondary-only XOR mask; NO bytes exist in-repo \u2014 excluded from census targets and operands"
+    },
+    {
+      "name": "chain4_plaintext_1151B_file",
+      "reason": "DOCUMENTED-ONLY: the 1151-byte Chain-4 plaintext lives only in out-of-repo session files (/tmp/opencode/chain4_pt.bin per discoveries.md); its facts are censused as DOCUMENTED-ONLY text facts, never as primary bytes"
+    },
+    {
+      "name": "cosmic_A.bin / K_I1 / row1-4",
+      "reason": "secondary solver folklore (issues #87/#88/#92/#104); no author source and no bytes anywhere in-repo (FINAL_SOLUTION.md, CLM-009)"
+    },
+    {
+      "name": "xor7_value_a795de11_truncated",
+      "reason": "only a 4-byte truncated prefix is recorded in repo text (FINAL_SOLUTION.md); not a full 32-byte operand \u2014 fact only, not primary-anchored for D08"
+    }
+  ]
+}
