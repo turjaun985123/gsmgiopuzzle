@@ -308,7 +308,13 @@ def exact_enumeration(values, rows, states, unit_mask, n_letters,
     for _, distinct in subgroups:
         total *= len(distinct)
     feasible = bool(total <= 10_000)
-    informative = bool(feasible and total > 1)
+    # AMENDED (fix round after run 46361671571): informative requires at
+    # least 3 distinct arrangements. With 1-2 arrangements the exact
+    # check cannot veto anything, and the shuffled calibration proved
+    # the point: the 2-position unit U4 was "CONFIRMED" on shuffled
+    # data. Units below this size are UNVERIFIABLE by this method --
+    # recorded NOT CONFIRMED, never silently confirmed.
+    informative = bool(feasible and total > 2)
     if not feasible:
         return dict(
             feasible=False,
@@ -457,7 +463,7 @@ def decide(record, reproduction_ok):
         "family_bonferroni_threshold"
     ]
     exact = record["exact_enumeration"]
-    agrees = (not exact["informative"]) or exact["agrees_in_direction"]
+    agrees = bool(exact["informative"]) and bool(exact["agrees_in_direction"])
     return "CONFIRMED" if (below and agrees) else "NOT CONFIRMED"
 
 

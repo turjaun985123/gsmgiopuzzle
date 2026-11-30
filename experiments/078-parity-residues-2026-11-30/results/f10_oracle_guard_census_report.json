@@ -1,0 +1,1984 @@
+{
+  "agent": "F10",
+  "experiment": "078-parity-residues-2026-11-30",
+  "task": "oracle guard (all 078 probes) + explicit-expectation census (F01-F09)",
+  "errors": [],
+  "guard_self_tests": {
+    "must_trip": {
+      "V1_def_modinv": {
+        "expected": "pattern V1_def_modinv flagged",
+        "patterns_found": [
+          "V1_def_modinv"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V1_def_modinv",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V1_def_point_add": {
+        "expected": "pattern V1_def_point_add flagged",
+        "patterns_found": [
+          "V1_def_point_add"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V1_def_point_add",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V1_def_scalar_mult": {
+        "expected": "pattern V1_def_scalar_mult flagged",
+        "patterns_found": [
+          "V1_def_scalar_mult"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V1_def_scalar_mult",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_curve_equation_const": {
+        "expected": "pattern V2_curve_equation_const flagged",
+        "patterns_found": [
+          "V2_curve_equation_const",
+          "V4_cryptography_secp256k1"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_curve_equation_const",
+            "line": 1
+          },
+          {
+            "pattern": "V4_cryptography_secp256k1",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_field_prime_tail": {
+        "expected": "pattern V2_field_prime_tail flagged",
+        "patterns_found": [
+          "V2_field_prime_tail"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_field_prime_tail",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_generator_x_head": {
+        "expected": "pattern V2_generator_x_head flagged",
+        "patterns_found": [
+          "V2_generator_x_head"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_generator_x_head",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_generator_x_tail": {
+        "expected": "pattern V2_generator_x_tail flagged",
+        "patterns_found": [
+          "V2_generator_x_tail"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_generator_x_tail",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_generator_y_head": {
+        "expected": "pattern V2_generator_y_head flagged",
+        "patterns_found": [
+          "V2_generator_y_head"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_generator_y_head",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_generator_y_tail": {
+        "expected": "pattern V2_generator_y_tail flagged",
+        "patterns_found": [
+          "V2_generator_y_tail"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_generator_y_tail",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_group_order_mid": {
+        "expected": "pattern V2_group_order_mid flagged",
+        "patterns_found": [
+          "V2_group_order_mid"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_group_order_mid",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V2_group_order_tail": {
+        "expected": "pattern V2_group_order_tail flagged",
+        "patterns_found": [
+          "V2_group_order_tail"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V2_group_order_tail",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V3_import_base58": {
+        "expected": "pattern V3_import_base58 flagged",
+        "patterns_found": [
+          "V3_import_base58"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V3_import_base58",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V3_import_bitcoin_lib": {
+        "expected": "pattern V3_import_bitcoin_lib flagged",
+        "patterns_found": [
+          "V3_import_bitcoin_lib"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V3_import_bitcoin_lib",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V3_import_coincurve": {
+        "expected": "pattern V3_import_coincurve flagged",
+        "patterns_found": [
+          "V3_import_coincurve"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V3_import_coincurve",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V3_import_ecdsa": {
+        "expected": "pattern V3_import_ecdsa flagged",
+        "patterns_found": [
+          "V3_import_ecdsa"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V3_import_ecdsa",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V3_import_scipy": {
+        "expected": "pattern V3_import_scipy flagged",
+        "patterns_found": [
+          "V3_import_scipy"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V3_import_scipy",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V3_import_secp256k1_lib": {
+        "expected": "pattern V3_import_secp256k1_lib flagged",
+        "patterns_found": [
+          "V3_import_secp256k1_lib"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V3_import_secp256k1_lib",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V4_cryptography_derive_private_key": {
+        "expected": "pattern V4_cryptography_derive_private_key flagged",
+        "patterns_found": [
+          "V4_cryptography_derive_private_key"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V4_cryptography_derive_private_key",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V4_cryptography_ec_import": {
+        "expected": "pattern V4_cryptography_ec_import flagged",
+        "patterns_found": [
+          "V4_cryptography_ec_import"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V4_cryptography_ec_import",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V4_cryptography_secp256k1": {
+        "expected": "pattern V4_cryptography_secp256k1 flagged",
+        "patterns_found": [
+          "V4_cryptography_secp256k1"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V4_cryptography_secp256k1",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V5_def_address_from": {
+        "expected": "pattern V5_def_address_from flagged",
+        "patterns_found": [
+          "V5_def_address_from"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V5_def_address_from",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V5_def_derive_address": {
+        "expected": "pattern V5_def_derive_address flagged",
+        "patterns_found": [
+          "V5_def_derive_address"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V5_def_derive_address",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V5_def_key_bytes_to_address": {
+        "expected": "pattern V5_def_key_bytes_to_address flagged",
+        "patterns_found": [
+          "V5_def_key_bytes_to_address"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V5_def_key_bytes_to_address",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V5_def_privkey_to_address": {
+        "expected": "pattern V5_def_privkey_to_address flagged",
+        "patterns_found": [
+          "V5_def_privkey_to_address"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V5_def_privkey_to_address",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V5_def_pubkey_bytes": {
+        "expected": "pattern V5_def_pubkey_bytes flagged",
+        "patterns_found": [
+          "V5_def_pubkey_bytes"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V5_def_pubkey_bytes",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V6_import_derive_address_module": {
+        "expected": "pattern V6_import_derive_address_module flagged",
+        "patterns_found": [
+          "V6_import_derive_address_module"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V6_import_derive_address_module",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V6_stdlib_oracle_helpers": {
+        "expected": "pattern V6_stdlib_oracle_helpers flagged",
+        "patterns_found": [
+          "V6_stdlib_oracle_helpers"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V6_stdlib_oracle_helpers",
+            "line": 1
+          }
+        ],
+        "pass": true
+      },
+      "V7_bare_derivation_call": {
+        "expected": "pattern V7_bare_derivation_call flagged",
+        "patterns_found": [
+          "V7_bare_derivation_call"
+        ],
+        "violations_found": [
+          {
+            "pattern": "V7_bare_derivation_call",
+            "line": 1
+          }
+        ],
+        "pass": true
+      }
+    },
+    "must_pass": {
+      "legitimate_non_ec_crypto_and_statistics": {
+        "expected": "zero violations",
+        "violations_found": [],
+        "pass": true
+      },
+      "oracle_from_import_bare_call_of_imported_name": {
+        "expected": "zero violations",
+        "violations_found": [],
+        "pass": true
+      },
+      "oracle_import_by_path_and_api_calls": {
+        "expected": "zero violations",
+        "violations_found": [],
+        "pass": true,
+        "oracle_import_detected": true,
+        "oracle_call_sites": [
+          "address_from_material",
+          "addresses_from_material"
+        ]
+      },
+      "oracle_module_alias_calls": {
+        "expected": "zero violations",
+        "violations_found": [],
+        "pass": true
+      }
+    },
+    "patterns_covered": [
+      "V1_def_modinv",
+      "V1_def_point_add",
+      "V1_def_scalar_mult",
+      "V2_curve_equation_const",
+      "V2_field_prime_tail",
+      "V2_generator_x_head",
+      "V2_generator_x_tail",
+      "V2_generator_y_head",
+      "V2_generator_y_tail",
+      "V2_group_order_mid",
+      "V2_group_order_tail",
+      "V3_import_base58",
+      "V3_import_bitcoin_lib",
+      "V3_import_coincurve",
+      "V3_import_ecdsa",
+      "V3_import_scipy",
+      "V3_import_secp256k1_lib",
+      "V4_cryptography_derive_private_key",
+      "V4_cryptography_ec_import",
+      "V4_cryptography_secp256k1",
+      "V5_def_address_from",
+      "V5_def_derive_address",
+      "V5_def_key_bytes_to_address",
+      "V5_def_privkey_to_address",
+      "V5_def_pubkey_bytes",
+      "V6_import_derive_address_module",
+      "V6_stdlib_oracle_helpers",
+      "V7_bare_derivation_call"
+    ],
+    "pattern_ids_expected": [
+      "V1_def_modinv",
+      "V1_def_point_add",
+      "V1_def_scalar_mult",
+      "V2_curve_equation_const",
+      "V2_field_prime_tail",
+      "V2_generator_x_head",
+      "V2_generator_x_tail",
+      "V2_generator_y_head",
+      "V2_generator_y_tail",
+      "V2_group_order_mid",
+      "V2_group_order_tail",
+      "V3_import_base58",
+      "V3_import_bitcoin_lib",
+      "V3_import_coincurve",
+      "V3_import_ecdsa",
+      "V3_import_scipy",
+      "V3_import_secp256k1_lib",
+      "V4_cryptography_derive_private_key",
+      "V4_cryptography_ec_import",
+      "V4_cryptography_secp256k1",
+      "V5_def_address_from",
+      "V5_def_derive_address",
+      "V5_def_key_bytes_to_address",
+      "V5_def_privkey_to_address",
+      "V5_def_pubkey_bytes",
+      "V6_import_derive_address_module",
+      "V6_stdlib_oracle_helpers",
+      "V7_bare_derivation_call"
+    ],
+    "all_patterns_have_must_trip_snippet": true,
+    "pass": true
+  },
+  "oracle_guard": {
+    "oracle_module": "oracle_verified",
+    "oracle_path": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "oracle_api_recognised": [
+      "pubkey_bytes",
+      "pubkey_x_hex",
+      "address_from_scalar",
+      "address_from_material",
+      "addresses_from_material",
+      "address_from_pubkey",
+      "key_bytes_to_address",
+      "privkey_to_address",
+      "scalar_from_material",
+      "is_valid_scalar",
+      "cross_check_scalar",
+      "assert_agreement",
+      "self_check",
+      "hash160",
+      "b58check"
+    ],
+    "pattern_list": [
+      {
+        "pattern": "V1_def_scalar_mult",
+        "regex": "\\bdef\\s+(scalar_mult|scalar_multiplication|ec_mult|ec_mul|point_mult|double_and_add)\\b"
+      },
+      {
+        "pattern": "V1_def_point_add",
+        "regex": "\\bdef\\s+(pt_add|point_add|ec_add|point_double|pt_double|ec_double|double_point)\\b"
+      },
+      {
+        "pattern": "V1_def_modinv",
+        "regex": "\\bdef\\s+(modinv|mod_inv|inv_mod|modular_inverse)\\b"
+      },
+      {
+        "pattern": "V2_field_prime_tail",
+        "regex": "FFFFFC2F"
+      },
+      {
+        "pattern": "V2_group_order_mid",
+        "regex": "BAAEDCE6AF48A03B"
+      },
+      {
+        "pattern": "V2_group_order_tail",
+        "regex": "D0364141"
+      },
+      {
+        "pattern": "V2_generator_x_head",
+        "regex": "79BE667EF9DCBBAC"
+      },
+      {
+        "pattern": "V2_generator_x_tail",
+        "regex": "5B16F81798"
+      },
+      {
+        "pattern": "V2_generator_y_head",
+        "regex": "483ADA7726A3C465"
+      },
+      {
+        "pattern": "V2_generator_y_tail",
+        "regex": "08FFB10D4B8"
+      },
+      {
+        "pattern": "V2_curve_equation_const",
+        "regex": "\\bSECP256K1\\b\\s*=\\s*ec\\.SECP256K1"
+      },
+      {
+        "pattern": "V3_import_coincurve",
+        "regex": "\\b(import\\s+coincurve|from\\s+coincurve\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_secp256k1_lib",
+        "regex": "\\b(import\\s+secp256k1\\b|from\\s+secp256k1\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_ecdsa",
+        "regex": "\\b(import\\s+ecdsa|from\\s+ecdsa\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_base58",
+        "regex": "\\b(import\\s+base58|from\\s+base58\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_scipy",
+        "regex": "\\b(import\\s+scipy\\b|from\\s+scipy\\s+import|from\\s+scipy\\.[\\w.]+\\s+import)\\b"
+      },
+      {
+        "pattern": "V3_import_bitcoin_lib",
+        "regex": "\\b(import\\s+bitcoin\\b|from\\s+bitcoin\\s+import|import\\s+bit\\b|from\\s+bit\\s+import)\\b"
+      },
+      {
+        "pattern": "V4_cryptography_secp256k1",
+        "regex": "\\bec\\.SECP256K1\\s*\\("
+      },
+      {
+        "pattern": "V4_cryptography_derive_private_key",
+        "regex": "\\bec\\.derive_private_key\\s*\\("
+      },
+      {
+        "pattern": "V4_cryptography_ec_import",
+        "regex": "from\\s+cryptography\\.hazmat\\.primitives\\.asymmetric\\s+import\\s+.*\\bec\\b"
+      },
+      {
+        "pattern": "V5_def_privkey_to_address",
+        "regex": "\\bdef\\s+privkey_to_address\\b"
+      },
+      {
+        "pattern": "V5_def_key_bytes_to_address",
+        "regex": "\\bdef\\s+key_bytes_to_address\\b"
+      },
+      {
+        "pattern": "V5_def_address_from",
+        "regex": "\\bdef\\s+(address_from_scalar|address_from_material|address_from_pubkey|addresses_from_material)\\b"
+      },
+      {
+        "pattern": "V5_def_pubkey_bytes",
+        "regex": "\\bdef\\s+pubkey_bytes\\b"
+      },
+      {
+        "pattern": "V5_def_derive_address",
+        "regex": "\\bdef\\s+(derive_address|derive_addresses)\\b"
+      },
+      {
+        "pattern": "V6_import_derive_address_module",
+        "regex": "\\b(import\\s+derive_address\\b|from\\s+derive_address\\s+import)\\b"
+      },
+      {
+        "pattern": "V6_stdlib_oracle_helpers",
+        "regex": "\\b(_stdlib_scalar_mult|_stdlib_pt_add|pubkey_bytes_stdlib|address_from_scalar_stdlib)\\b"
+      },
+      {
+        "pattern": "V7_bare_derivation_call",
+        "regex": null,
+        "description": "Custom check: a call to any of privkey_to_address, key_bytes_to_address, address_from_scalar, address_from_material, addresses_from_material, address_from_pubkey, pubkey_bytes, derive_address, derive_addresses without the oracle_verified. prefix, on a non-definition line, where that name was not from-imported from oracle_verified."
+      }
+    ],
+    "legitimate_non_ec_not_flagged": [
+      "hashlib / hmac (hashing, incl. sha256-based key forms)",
+      "AES via cryptography: Cipher, algorithms.AES, modes.CBC/GCM, padding",
+      "base64 / binascii encoding helpers",
+      "json, re, pathlib, collections and other stdlib plumbing",
+      "import of oracle_verified by file path + oracle_verified.<API> call sites",
+      "from oracle_verified import <API name> + bare calls of that imported name"
+    ],
+    "limits": "Lexical scan only (A10/B10/C10/D10/E10 tradition): proves pattern presence, not derivation semantics. EC math avoiding every listed name/constant would not be caught; hits in comments or literals are recorded, not suppressed, for coordinator review. Files that derive without importing the oracle but also without any listed pattern are surfaced via the per-file oracle_import_detected / oracle_call_sites fields.",
+    "self_exclusion": "This script (f10_oracle_guard_census.py, matched by resolved path) is excluded from the scan because it contains the banned-pattern strings as inert scanner data.",
+    "files": {
+      "f01_unit_verification.py": {
+        "status": "CLEAN",
+        "sha256": "46fc75cfd9ad5da43e83a3c87a3277f8750b02f30183d62e2f55ecb3ea9e7caa",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f02_column_parity_census.py": {
+        "status": "CLEAN",
+        "sha256": "62d26ba1802b12f249c9ff19c3da9a1baf1fdf3efb11abb17cc1b564e628af70",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f03_class_parity_census.py": {
+        "status": "CLEAN",
+        "sha256": "9e8faf906d0cb54dd5043ad40e36e5da001adfc786e80c7133acb0a9006bb5ad",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f04_union_extraction.py": {
+        "status": "CLEAN",
+        "sha256": "ab54eacd3286d1efa5550e592aaf560813a7633bb1409d836bc79af951cf499d",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f05_union_readings.py": {
+        "status": "CLEAN",
+        "sha256": "913e20173bfd319ec046683fce7c6e96b3c5f2b6e8b2e15c721552822d26889b",
+        "oracle_import_detected": true,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f06_residue_readings.py": {
+        "status": "CLEAN",
+        "sha256": "c6d5d0ed440881c61c2dfbb1c74d9095fe20356a828ad971459bdc3d4b7fee51",
+        "oracle_import_detected": true,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f07_key_material.py": {
+        "status": "CLEAN",
+        "sha256": "667c832975587567b472aa14e1c0dbc74d5a8716c510cdbae7ffdae508b12630",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f08_third_order.py": {
+        "status": "CLEAN",
+        "sha256": "e39a183f148d520ec46a3290ad9bc7da349d09ae1bc5e86c47beeb63fe0a03bb",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f09_controls.py": {
+        "status": "CLEAN",
+        "sha256": "dd0f4735e889d154e48986b5a1fe26238646d76506877e496b428ca676d4aba2",
+        "oracle_import_detected": false,
+        "oracle_call_sites": [],
+        "oracle_from_imported_names": [],
+        "violations": []
+      },
+      "f10_oracle_guard_census.py": {
+        "status": "EXCLUDED_SELF"
+      }
+    },
+    "files_scanned": 9,
+    "files_failed": [],
+    "scan_verdict": "PASS",
+    "verdict": "PASS",
+    "verdict_rule": "PASS only if the lexical scan of all 078 probe scripts (self excluded) finds no violation pattern AND all guard self-tests (one must-trip snippet per pattern id, plus must-pass oracle / legitimate snippets) pass."
+  },
+  "census": {
+    "ordering_requirement": "This census reads the F01-F09 reports, so this script MUST run in CI Phase 2, AFTER all other 078 probes in the same run. Run earlier or in parallel, present reports are indistinguishable from absent ones and are recorded MISSING.",
+    "explicit_expectations": {
+      "all_agents": [
+        "report present in results/ (glob fNN*.json, F10's own report excluded) and readable as JSON",
+        "where declared_counts and executed_counts objects both exist: every key carried by both declared_counts and executed_counts has an equal value (design constants and descriptive declared values are recorded, not compared)",
+        "where controls carries an all_pass field: all_pass is exactly True"
+      ],
+      "pinned": {
+        "F01": {
+          "quantity": "units verified",
+          "expected_value": 4,
+          "basis": "E08's 4 signal-carrying units independently verified by F01 (078 PROTOCOL, F01)",
+          "candidate_field_names": [
+            "units",
+            "units_tested",
+            "units_verified",
+            "signal_carrying_units"
+          ],
+          "searched_in": [
+            "declared_counts",
+            "executed_counts",
+            "counts",
+            "top_level"
+          ],
+          "value_rule": "integer-valued fields only; same-named list/dict records fields are recorded as seen-non-count, not treated as the declared field",
+          "absent_field_rule": "absent pinned field = census INCOMPLETE, reason named"
+        },
+        "F02": {
+          "quantity": "cells",
+          "expected_value": 64,
+          "basis": "16 columns x 2 row parities x 2 objects (full256, after_Z) census cells declared by F02 (078 PROTOCOL, F02)",
+          "candidate_field_names": [
+            "cells",
+            "cells_tested",
+            "census_cells",
+            "grid_cells"
+          ],
+          "searched_in": [
+            "declared_counts",
+            "executed_counts",
+            "counts",
+            "top_level"
+          ],
+          "value_rule": "integer-valued fields only; same-named list/dict records fields are recorded as seen-non-count, not treated as the declared field",
+          "absent_field_rule": "absent pinned field = census INCOMPLETE, reason named"
+        },
+        "F07": {
+          "quantity": "attempts",
+          "expected_value": 288,
+          "basis": "key-material attempts declared by F07 (078 PROTOCOL, F07)",
+          "candidate_field_names": [
+            "attempts",
+            "attempt_count",
+            "attempts_tested",
+            "attempts_made",
+            "key_material_attempts"
+          ],
+          "searched_in": [
+            "declared_counts",
+            "executed_counts",
+            "counts",
+            "top_level"
+          ],
+          "value_rule": "integer-valued fields only; same-named list/dict records fields are recorded as seen-non-count, not treated as the declared field",
+          "absent_field_rule": "absent pinned field = census INCOMPLETE, reason named"
+        }
+      }
+    },
+    "guard_verdict_seen_by_census": "PASS",
+    "agents": {
+      "F01": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present; pinned expectation (see pinned_check)",
+        "agent_md_present": true,
+        "agent_md_sha256": "84e50c7ab213aa82f44a4ffde47ad03faaef433304946424d61254fc8bf053fa",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f01_unit_verification_report.json",
+            "status": "READ",
+            "sha256": "d80de212d11e236ed7f09ef77fc222e7d685643d11ebff1404be54eb5c152f61",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "case_streams",
+                "cases",
+                "exact_enumeration_max_arrangements_per_unit",
+                "fast_exact_tolerance",
+                "permutations_per_case_stream",
+                "reproduction_tolerance",
+                "restricted_set",
+                "seed",
+                "total_permutation_draws",
+                "units"
+              ],
+              "design_only_keys": [
+                "case_streams",
+                "exact_enumeration_max_arrangements_per_unit",
+                "fast_exact_tolerance",
+                "reproduction_tolerance",
+                "restricted_set",
+                "seed"
+              ],
+              "key_checks": {
+                "case_streams": {
+                  "declared": 4,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "cases": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "exact_enumeration_max_arrangements_per_unit": {
+                  "declared": 24,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "fast_exact_tolerance": {
+                  "declared": 1e-08,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "permutations_per_case_stream": {
+                  "declared": 20000,
+                  "executed": 20000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "reproduction_tolerance": {
+                  "declared": 1e-06,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "restricted_set": {
+                  "declared": "classes-only (aligned selector class in {B, D})",
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "seed": {
+                  "declared": 20261130,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "total_permutation_draws": {
+                  "declared": 80000,
+                  "executed": 80000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "units": {
+                  "declared": 4,
+                  "executed": 4,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": false,
+              "matched": false
+            },
+            "matched": false
+          }
+        ],
+        "pinned_check": {
+          "quantity": "units verified",
+          "expected_value": 4,
+          "basis": "E08's 4 signal-carrying units independently verified by F01 (078 PROTOCOL, F01)",
+          "candidate_field_names": [
+            "units",
+            "units_tested",
+            "units_verified",
+            "signal_carrying_units"
+          ],
+          "status": "FOUND",
+          "fields_found": [
+            {
+              "file": "f01_unit_verification_report.json",
+              "field_path": "declared_counts.units",
+              "expected": 4,
+              "actual": 4,
+              "matched": true
+            },
+            {
+              "file": "f01_unit_verification_report.json",
+              "field_path": "executed_counts.units",
+              "expected": 4,
+              "actual": 4,
+              "matched": true
+            }
+          ],
+          "fields_seen_non_count": [
+            {
+              "file": "f01_unit_verification_report.json",
+              "field_path": "top_level.units",
+              "value_type": "list"
+            }
+          ],
+          "matched": true,
+          "incomplete_reason": null
+        },
+        "matched": false,
+        "incomplete_reasons": [
+          "F01 report f01_unit_verification_report.json: controls.all_pass is not True"
+        ]
+      },
+      "F02": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present; pinned expectation (see pinned_check)",
+        "agent_md_present": true,
+        "agent_md_sha256": "744aaec2a593d44a8cf887cf474e60eec1869a62cbe4911b8576dfad7c3c971a",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f02_column_parity_census_report.json",
+            "status": "READ",
+            "sha256": "17da7e4614ad6fad6a821bd16a486e19970a5416fe612b241c89a713c95d96f4",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "bonferroni_alpha",
+                "calibration_cells",
+                "calibration_permutations",
+                "cells",
+                "cells_per_object",
+                "columns",
+                "family",
+                "objects",
+                "permutations_per_object",
+                "row_parities"
+              ],
+              "design_only_keys": [
+                "bonferroni_alpha",
+                "family"
+              ],
+              "key_checks": {
+                "bonferroni_alpha": {
+                  "declared": 0.00078125,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "calibration_cells": {
+                  "declared": 32,
+                  "executed": 32,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "calibration_permutations": {
+                  "declared": 10000,
+                  "executed": 10000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "cells": {
+                  "declared": 64,
+                  "executed": 64,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "cells_per_object": {
+                  "declared": 32,
+                  "executed": 32,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "columns": {
+                  "declared": 16,
+                  "executed": 16,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "family": {
+                  "declared": "64 cells = 16 columns (original index % 16) x 2 row parities (row = original index // 16; parity = row % 2) x 2 objects (full256, after_Z)",
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "objects": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "permutations_per_object": {
+                  "declared": 10000,
+                  "executed": 10000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "row_parities": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": true,
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "pinned_check": {
+          "quantity": "cells",
+          "expected_value": 64,
+          "basis": "16 columns x 2 row parities x 2 objects (full256, after_Z) census cells declared by F02 (078 PROTOCOL, F02)",
+          "candidate_field_names": [
+            "cells",
+            "cells_tested",
+            "census_cells",
+            "grid_cells"
+          ],
+          "status": "FOUND",
+          "fields_found": [
+            {
+              "file": "f02_column_parity_census_report.json",
+              "field_path": "declared_counts.cells",
+              "expected": 64,
+              "actual": 64,
+              "matched": true
+            },
+            {
+              "file": "f02_column_parity_census_report.json",
+              "field_path": "executed_counts.cells",
+              "expected": 64,
+              "actual": 64,
+              "matched": true
+            }
+          ],
+          "fields_seen_non_count": [
+            {
+              "file": "f02_column_parity_census_report.json",
+              "field_path": "top_level.cells",
+              "value_type": "list"
+            }
+          ],
+          "matched": true,
+          "incomplete_reason": null
+        },
+        "matched": true,
+        "incomplete_reasons": []
+      },
+      "F03": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present",
+        "agent_md_present": true,
+        "agent_md_sha256": "c1ff25994281403a24e9c31f090e416f702ca0e80b1a1025fe4c6ddc55547dc5",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f03_class_parity_census_report.json",
+            "status": "READ",
+            "sha256": "d495368072ea4624d82652fa9224107a54358283365c6c26154914b4dc3801cc",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "classes_present",
+                "classes_present_expected",
+                "family_a_alpha",
+                "family_a_alpha_expected",
+                "family_a_class_x_parity_cells",
+                "family_a_class_x_parity_cells_expected",
+                "family_b_alpha",
+                "family_b_alpha_expected",
+                "family_b_three_way_cells",
+                "family_b_three_way_cells_expected",
+                "n_classes",
+                "n_classes_expected",
+                "objects",
+                "permutations_per_object",
+                "seed",
+                "three_way_columns",
+                "total_cells",
+                "total_cells_expected"
+              ],
+              "design_only_keys": [
+                "classes_present_expected",
+                "family_a_alpha",
+                "family_a_alpha_expected",
+                "family_a_class_x_parity_cells_expected",
+                "family_b_alpha",
+                "family_b_alpha_expected",
+                "family_b_three_way_cells_expected",
+                "n_classes_expected",
+                "seed",
+                "three_way_columns",
+                "total_cells_expected"
+              ],
+              "key_checks": {
+                "classes_present": {
+                  "declared": [
+                    "B",
+                    "C",
+                    "D",
+                    "E"
+                  ],
+                  "executed": [
+                    "B",
+                    "C",
+                    "D",
+                    "E"
+                  ],
+                  "executed_key_present": true,
+                  "kind": "descriptive_declared_value_not_compared",
+                  "matched": true
+                },
+                "classes_present_expected": {
+                  "declared": [
+                    "B",
+                    "C",
+                    "D",
+                    "E"
+                  ],
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "family_a_alpha": {
+                  "declared": 0.003125,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "family_a_alpha_expected": {
+                  "declared": 0.003125,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "family_a_class_x_parity_cells": {
+                  "declared": 16,
+                  "executed": 16,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "family_a_class_x_parity_cells_expected": {
+                  "declared": 16,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "family_b_alpha": {
+                  "declared": 0.0010416666666666667,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "family_b_alpha_expected": {
+                  "declared": 0.0010416666666666667,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "family_b_three_way_cells": {
+                  "declared": 48,
+                  "executed": 48,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "family_b_three_way_cells_expected": {
+                  "declared": 48,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "n_classes": {
+                  "declared": 4,
+                  "executed": 4,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "n_classes_expected": {
+                  "declared": 4,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "objects": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "permutations_per_object": {
+                  "declared": 10000,
+                  "executed": 10000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "seed": {
+                  "declared": 20261130,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "three_way_columns": {
+                  "declared": [
+                    4,
+                    6,
+                    9
+                  ],
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "total_cells": {
+                  "declared": 64,
+                  "executed": 64,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "total_cells_expected": {
+                  "declared": 64,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": true,
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "matched": true,
+        "incomplete_reasons": []
+      },
+      "F04": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present",
+        "agent_md_present": true,
+        "agent_md_sha256": "790d148dd02a248495ae922dc5e940e033ef1466419797ee9d54093817f4dbe8",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f04_union_extraction_report.json",
+            "status": "READ",
+            "sha256": "6a36b5234f15a34c5b4418a105a1a9ca70fb1b60e67c91bc21eeee76eecef58e",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "objects",
+                "parent_terms_per_object",
+                "permutations_per_object",
+                "permutations_total",
+                "residue_terms_per_object",
+                "union_sizes",
+                "union_subsequences"
+              ],
+              "design_only_keys": [
+                "parent_terms_per_object",
+                "permutations_total",
+                "residue_terms_per_object"
+              ],
+              "key_checks": {
+                "objects": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "parent_terms_per_object": {
+                  "declared": 5,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "permutations_per_object": {
+                  "declared": 10000,
+                  "executed": 10000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "permutations_total": {
+                  "declared": 20000,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "residue_terms_per_object": {
+                  "declared": 3,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "union_sizes": {
+                  "declared": {
+                    "full256": 135,
+                    "after_Z": 110
+                  },
+                  "executed": {
+                    "full256": 135,
+                    "after_Z": 110
+                  },
+                  "executed_key_present": true,
+                  "kind": "descriptive_declared_value_not_compared",
+                  "matched": true
+                },
+                "union_subsequences": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": true,
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "matched": true,
+        "incomplete_reasons": []
+      },
+      "F05": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present",
+        "agent_md_present": true,
+        "agent_md_sha256": "0965bdfc73361450e1a438eed64d4ad5554e2f890201e0ec28f60206116158c1",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f05_union_readings_report.json",
+            "status": "READ",
+            "sha256": "e1c447bf5c1535892dd52de8c7c6d318352b845b5ff5c1f87bc04f6bc6b8a6c4",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "bifid_directions",
+                "bifid_outputs",
+                "bifid_periods_per_subsequence",
+                "direct_streams",
+                "gate_scores_recorded",
+                "max_address_target_comparisons",
+                "objects",
+                "oracle_materials_bifid",
+                "oracle_materials_direct",
+                "oracle_materials_total",
+                "readings_total",
+                "serializations_per_valid_material",
+                "targets",
+                "union_subsequences"
+              ],
+              "design_only_keys": [
+                "bifid_directions",
+                "bifid_periods_per_subsequence",
+                "max_address_target_comparisons",
+                "objects",
+                "oracle_materials_bifid",
+                "oracle_materials_direct",
+                "oracle_materials_total",
+                "serializations_per_valid_material",
+                "targets"
+              ],
+              "key_checks": {
+                "bifid_directions": {
+                  "declared": 2,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "bifid_outputs": {
+                  "declared": 16,
+                  "executed": 16,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "bifid_periods_per_subsequence": {
+                  "declared": 4,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "direct_streams": {
+                  "declared": 4,
+                  "executed": 4,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "gate_scores_recorded": {
+                  "declared": 20,
+                  "executed": 20,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "max_address_target_comparisons": {
+                  "declared": 96,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "objects": {
+                  "declared": 2,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "oracle_materials_bifid": {
+                  "declared": 16,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "oracle_materials_direct": {
+                  "declared": 8,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "oracle_materials_total": {
+                  "declared": 24,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "readings_total": {
+                  "declared": 20,
+                  "executed": 20,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "serializations_per_valid_material": {
+                  "declared": 2,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "targets": {
+                  "declared": 2,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "union_subsequences": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": true,
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "matched": true,
+        "incomplete_reasons": []
+      },
+      "F06": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present",
+        "agent_md_present": true,
+        "agent_md_sha256": "f795d30283c308a052d633e0cee8f3b7a4cb12c7862dba8a09e10d3ccbbc4bff",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f06_residue_readings_report.json",
+            "status": "READ",
+            "sha256": "e37a1715dfd6849ff656bcdf58fa3a8b213368f986deecbef18a0a163ac5476a",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "combined_streams_per_object",
+                "digraph_forms",
+                "digraph_oracle_materials_max",
+                "gate_evaluations",
+                "group_streams",
+                "objects",
+                "oracle_address_checks_max",
+                "oracle_hashed_materials",
+                "oracle_materials_max",
+                "residue_groups_per_object",
+                "streams_total"
+              ],
+              "design_only_keys": [
+                "combined_streams_per_object",
+                "digraph_oracle_materials_max",
+                "group_streams",
+                "oracle_address_checks_max",
+                "oracle_materials_max",
+                "residue_groups_per_object"
+              ],
+              "key_checks": {
+                "combined_streams_per_object": {
+                  "declared": 2,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "digraph_forms": {
+                  "declared": 4,
+                  "executed": 4,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "digraph_oracle_materials_max": {
+                  "declared": 4,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "gate_evaluations": {
+                  "declared": 10,
+                  "executed": 10,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "group_streams": {
+                  "declared": 6,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "objects": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "oracle_address_checks_max": {
+                  "declared": 96,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "oracle_hashed_materials": {
+                  "declared": 20,
+                  "executed": 20,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "oracle_materials_max": {
+                  "declared": 24,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "residue_groups_per_object": {
+                  "declared": 3,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "streams_total": {
+                  "declared": 10,
+                  "executed": 10,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": true,
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "matched": true,
+        "incomplete_reasons": []
+      },
+      "F07": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present; pinned expectation (see pinned_check)",
+        "agent_md_present": true,
+        "agent_md_sha256": "1349873b035a269eb2f02aaa928d803a64ac6b8a5d703aae4b5c0e449d954bdc",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f07_key_material_report.json",
+            "status": "READ",
+            "sha256": "94952be50e0a06eb0c3df2c19f1b95b454fa71d35cb1dcedacec1b6f92e8850e",
+            "declared_vs_executed": {
+              "applicable": false,
+              "note": "declared_counts and/or executed_counts absent or not objects in this report; equality check not applicable",
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": true,
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "pinned_check": {
+          "quantity": "attempts",
+          "expected_value": 288,
+          "basis": "key-material attempts declared by F07 (078 PROTOCOL, F07)",
+          "candidate_field_names": [
+            "attempts",
+            "attempt_count",
+            "attempts_tested",
+            "attempts_made",
+            "key_material_attempts"
+          ],
+          "status": "FOUND",
+          "fields_found": [
+            {
+              "file": "f07_key_material_report.json",
+              "field_path": "counts.attempts",
+              "expected": 288,
+              "actual": 288,
+              "matched": true
+            }
+          ],
+          "fields_seen_non_count": [
+            {
+              "file": "f07_key_material_report.json",
+              "field_path": "top_level.attempts",
+              "value_type": "list"
+            }
+          ],
+          "matched": true,
+          "incomplete_reason": null
+        },
+        "matched": true,
+        "incomplete_reasons": []
+      },
+      "F08": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present",
+        "agent_md_present": true,
+        "agent_md_sha256": "b604eb934acbc6e303fcdac368b653c01930bbaf21132814d059be46103fe165",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f08_third_order_report.json",
+            "status": "READ",
+            "sha256": "4de942fa6d70cf8a8236188b1dc377d029aae17368a68fc12b4abb9baa848936",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "deeper_step",
+                "objects",
+                "permutations_per_primary_case",
+                "primary_cases",
+                "residual_threshold",
+                "restricted_sets"
+              ],
+              "design_only_keys": [
+                "deeper_step",
+                "objects",
+                "residual_threshold",
+                "restricted_sets"
+              ],
+              "key_checks": {
+                "deeper_step": {
+                  "declared": "conditional: only primary cases with p < 0.05/2 = 0.025; per such case, leave-one-out over the distinct residues mod 128 actually present among that case's retained union positions, 10000 permutations per unit (one shared conditional stream per case, D04/E08 pattern); per-case family threshold = 0.05 / (number of distinct mod-128 residues present in that case)",
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "objects": {
+                  "declared": 2,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "permutations_per_primary_case": {
+                  "declared": 10000,
+                  "executed": 10000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "primary_cases": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "residual_threshold": {
+                  "declared": 0.025,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "restricted_sets": {
+                  "declared": 1,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": true,
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "matched": true,
+        "incomplete_reasons": []
+      },
+      "F09": {
+        "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present",
+        "agent_md_present": true,
+        "agent_md_sha256": "10fa0fbf99e3b960bba889e04a458b823f66ac64d32f32e531b2435a4481d12a",
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "f09_controls_report.json",
+            "status": "READ",
+            "sha256": "22a4f9368cd9f8b1ddf7f1b0c51b083c1c01b767d5a15966626e17a2563edbcd",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "address_checks",
+                "assertions",
+                "bonferroni_alpha",
+                "cell_tests",
+                "cells_per_census",
+                "censuses",
+                "expected_false_positives_per_census",
+                "machinery_controls",
+                "payload_length",
+                "permutations_per_census",
+                "planted_cell_positions",
+                "planted_letters",
+                "selector_classes",
+                "total_permutations"
+              ],
+              "design_only_keys": [
+                "bonferroni_alpha",
+                "expected_false_positives_per_census",
+                "payload_length",
+                "selector_classes"
+              ],
+              "key_checks": {
+                "address_checks": {
+                  "declared": 0,
+                  "executed": 0,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "assertions": {
+                  "declared": 4,
+                  "executed": 4,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "bonferroni_alpha": {
+                  "declared": 0.0015625,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "cell_tests": {
+                  "declared": 64,
+                  "executed": 64,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "cells_per_census": {
+                  "declared": 32,
+                  "executed": 32,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "censuses": {
+                  "declared": 2,
+                  "executed": 2,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "expected_false_positives_per_census": {
+                  "declared": 0.05,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "machinery_controls": {
+                  "declared": 3,
+                  "executed": 3,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "payload_length": {
+                  "declared": 256,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "permutations_per_census": {
+                  "declared": 10000,
+                  "executed": 10000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "planted_cell_positions": {
+                  "declared": 8,
+                  "executed": 8,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "planted_letters": {
+                  "declared": 8,
+                  "executed": 8,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "selector_classes": {
+                  "declared": 4,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "total_permutations": {
+                  "declared": 20000,
+                  "executed": 20000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": false,
+              "note": "no controls object with an all_pass field in this report",
+              "matched": true
+            },
+            "matched": true
+          }
+        ],
+        "matched": true,
+        "incomplete_reasons": []
+      }
+    },
+    "pinned_summary": {
+      "F01": {
+        "status": "FOUND",
+        "matched": true,
+        "fields_found": [
+          "declared_counts.units",
+          "executed_counts.units"
+        ]
+      },
+      "F02": {
+        "status": "FOUND",
+        "matched": true,
+        "fields_found": [
+          "declared_counts.cells",
+          "executed_counts.cells"
+        ]
+      },
+      "F07": {
+        "status": "FOUND",
+        "matched": true,
+        "fields_found": [
+          "counts.attempts"
+        ]
+      }
+    },
+    "reports_present": 9,
+    "reports_expected": 9,
+    "incomplete_reasons": [
+      "F01 report f01_unit_verification_report.json: controls.all_pass is not True"
+    ],
+    "verdict": "INCOMPLETE",
+    "verdict_rule": "COMPLETE only if all 9 reports F01-F09 are present and readable, every within-report declared==executed check matches, every present controls.all_pass is True, every pinned field (F01 units verified == 4, F02 cells == 64, F07 attempts == 288) is found in its own agent's declared field and matched, and the oracle guard passes."
+  },
+  "overall": {
+    "guard_verdict": "PASS",
+    "guard_scan_verdict": "PASS",
+    "guard_files_failed": [],
+    "self_tests_pass": true,
+    "census_verdict": "INCOMPLETE",
+    "census_incomplete_reasons": [
+      "F01 report f01_unit_verification_report.json: controls.all_pass is not True"
+    ],
+    "verdict": "INCOMPLETE",
+    "verdict_rule": "COMPLETE only if guard=PASS (scan clean and self-tests pass) and the census is COMPLETE."
+  }
+}

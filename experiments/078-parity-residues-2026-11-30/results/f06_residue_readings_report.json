@@ -1,0 +1,811 @@
+{
+  "agent": "F06",
+  "experiment": "078-parity-residues-2026-11-30",
+  "script": "experiments/078-parity-residues-2026-11-30/scripts/f06_residue_readings.py",
+  "summary": "F06 residue-readings: objects=2 streams=10/10 gate_evaluations=10/10 gate_passes_recorded=0 hashed_materials=20/20 digraph_forms=4/4 digraph_materials=0 address_checks=80 hits=0 controls_pass=True",
+  "declared_counts": {
+    "objects": 2,
+    "residue_groups_per_object": 3,
+    "group_streams": 6,
+    "combined_streams_per_object": 2,
+    "streams_total": 10,
+    "gate_evaluations": 10,
+    "oracle_hashed_materials": 20,
+    "digraph_forms": 4,
+    "digraph_oracle_materials_max": 4,
+    "oracle_materials_max": 24,
+    "oracle_address_checks_max": 96
+  },
+  "executed_counts": {
+    "objects": 2,
+    "streams_total": 10,
+    "gate_evaluations": 10,
+    "gate_passes_scoring_half_recorded": 0,
+    "oracle_hashed_materials": 20,
+    "digraph_forms": 4,
+    "digraph_oracle_materials": 0,
+    "oracle_materials": 20,
+    "oracle_address_checks": 80,
+    "hits": 0
+  },
+  "controls": {
+    "oracle_self_check": {
+      "all_pass": true,
+      "address_vectors_pass": [
+        true,
+        true
+      ],
+      "pubkey_x_vectors_pass": [
+        true,
+        true
+      ],
+      "cross_checks_agree": [
+        true,
+        true,
+        true
+      ]
+    },
+    "synthetic_grid": {
+      "payload_length": 96,
+      "payload_sha256": "936b65bbb687bc4e59447f0d056befcfb58a4a4f876708b2afee9479b9aee91c",
+      "expected": {
+        "base_positions": [
+          22,
+          23,
+          25,
+          54,
+          57,
+          86,
+          89
+        ],
+        "G22": "WCI",
+        "G25": "ZFL",
+        "G54": "C",
+        "combined_a": "WCIZFLC",
+        "combined_b": "WZCFIL",
+        "G22_a1z26_digit_string": "2339",
+        "boundary_digraphs": [
+          "IZ",
+          "LC"
+        ],
+        "boundary_value_bytes": [
+          9,
+          26,
+          12,
+          3
+        ],
+        "pairwise_digraphs": [
+          "WC",
+          "IZ",
+          "FL"
+        ],
+        "pairwise_value_bytes": [
+          23,
+          3,
+          9,
+          26,
+          6,
+          12
+        ],
+        "decoy_index_excluded": 23
+      },
+      "pass": true
+    },
+    "planted_gate_sentence": {
+      "sentence_scored_length": 141,
+      "sentence_sha256": "f67c32c56d62d22b84c959e9c254fb7032384e91bbf7f2aaca8205bd4de4beeb",
+      "structured_score": {
+        "scored_length": 141,
+        "covered_chars": 133,
+        "coverage": 0.9432624113475178,
+        "max_char_fraction": 0.16312056737588654,
+        "threshold_coverage": 0.65,
+        "threshold_min_length": 128,
+        "passes_scoring_half_only": true,
+        "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+      },
+      "pass": true
+    },
+    "all_pass": true
+  },
+  "hits": [],
+  "objects": [
+    {
+      "object": "full256",
+      "size": 256,
+      "classes_only_base_length": 115,
+      "group_lengths": {
+        "G22": 5,
+        "G25": 4,
+        "G54": 2
+      },
+      "group_positions": {
+        "G22": [
+          22,
+          54,
+          86,
+          150,
+          246
+        ],
+        "G25": [
+          25,
+          57,
+          121,
+          185
+        ],
+        "G54": [
+          54,
+          246
+        ]
+      },
+      "overlap_G22_and_G54_positions": [
+        54,
+        246
+      ],
+      "combined_a_duplicate_positions_kept": 2,
+      "streams": [
+        {
+          "stream": "G22",
+          "length": 5,
+          "positions": [
+            22,
+            54,
+            86,
+            150,
+            246
+          ],
+          "sha256_ascii": "f13fb369a13aa0dc165d927f319e77d35dd10ed296e425a9c6d4573ef5d1891f",
+          "a1z26_digit_string_length": 8,
+          "a1z26_digit_string_sha256": "aae965f1ac0ca9397dab658fe6c9b5b27267785e1250c616005c79f9ae4ffa91",
+          "gate": {
+            "structured_score": {
+              "scored_length": 5,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.2,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "2bbd8cec86355f07604c223bb490c099d36cc75a75163620ec4918d398c71228",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "584b7acd690704b8ab011f56a0d94aca7feb2f8e8fa75ef75c9e11de4a062108",
+                "uncompressed": "719193a48907058911b7c1434eb52c753d2f3675d3529ee9b6578cf2091b5336"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "decc5ceefeb7822f885e34e630f6ae22dcc85758aecf7940f3627603432d7c8e",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "321e598aa7aa73688fb36ce5d27abc752f3444fd5ddf15361c0843ad8a704eb4",
+                "uncompressed": "e957566ded1254f5823e11bfc7277e999d3eb8c3c5be625ea7dea85949ebe330"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "G25",
+          "length": 4,
+          "positions": [
+            25,
+            57,
+            121,
+            185
+          ],
+          "sha256_ascii": "1fa020ef20ed48abccbc476902e9db0d6c63cfbe62984b1055f77fd33c5321c0",
+          "a1z26_digit_string_length": 6,
+          "a1z26_digit_string_sha256": "55019310b75aa786f086cf6f89f9108bba996086f65f8f80914b210511279d04",
+          "gate": {
+            "structured_score": {
+              "scored_length": 4,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.25,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "703138cd6e6419685842b59d2b619ca9aa56fc90c0b6b491ddfb2c1f377aec75",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "d8dfd966f2609b11fb36507e2d95eda0fed1e5f6d38cb1b89a6d56255d1fc882",
+                "uncompressed": "92d30ada7ea201fce77ceb4219742c4631c3e3a6662e70bfc49cca5a0d850768"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "884c081d299282b93b8ab367c56528062616726c0ec497bee32f25a10950f786",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "0e21ae208337fed160ac87e40deb55a898823cddb9a0669889eae53b525e7c38",
+                "uncompressed": "764dc6d753119532c95aad09a37c9bab3cf628c732f7cadd823dd82d1ba562a8"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "G54",
+          "length": 2,
+          "positions": [
+            54,
+            246
+          ],
+          "sha256_ascii": "98064706a301da49f894c64313d5a4513e19347a25db8082eb912bf45467ad8d",
+          "a1z26_digit_string_length": 3,
+          "a1z26_digit_string_sha256": "8ae4c23b80d1e7c8ff79e515fe791ebd68190bae842dda7af193db125f700452",
+          "gate": {
+            "structured_score": {
+              "scored_length": 2,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.5,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "84f62aad10c9a0e22b5ab6f854e503c73104a1c06af7d122bbd13612efb197cd",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "1ccc47199959ae4d928cec5300da4fc4d24933305f252f963734ee4018b32569",
+                "uncompressed": "990f4c72510d6aabaa5505bba430347b03d7a23a653d4bfb1262c6f4c4da30a3"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "ec192391ab6d9dd71c63b913c451ceedb6796fe4ef4f76a5ce634f7fa15d74fb",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "1f6430c4fee82eab52f922a701fa20fa456acfe96b244b2c6941996170be775d",
+                "uncompressed": "98a01f199d3ec44f701219ceaa18054fb852af9913fd0d5b382e4cd6fdb95d03"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "combined_a",
+          "length": 11,
+          "positions": [
+            22,
+            54,
+            86,
+            150,
+            246,
+            25,
+            57,
+            121,
+            185,
+            54,
+            246
+          ],
+          "sha256_ascii": "392c7b9396b13b447739df07c9c983aa56dba7fb7d10d497ee05873a216ac213",
+          "a1z26_digit_string_length": 17,
+          "a1z26_digit_string_sha256": "406583e0d3e050caed738087f6675f77efe63f850851d799015e43ee00c1838f",
+          "gate": {
+            "structured_score": {
+              "scored_length": 11,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.2727272727272727,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "57adcbbd3456b4b8f542b08d199b84903aff3ad7792143123a8f2db5ec0e7149",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "5b5a93fbcf1e984be56a3429ad44cb55e6dfc57bc95fd758a32f4c5806676670",
+                "uncompressed": "90422c49981cf3f2c22dc805b191b0b404ba9275464b90876b20ace8b2e7f36d"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "58190714fbbfa6dd6f439d92ca4147205550019920a432e04334b38b59c89b05",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "63f374c6efc7b8dd038acaaa429b6f8299b674ecc448f4401027f376bbe44804",
+                "uncompressed": "994b4f544bb9ef01f3022393ad23fa4ed04e7def6273bb7923ddfacdb8cb626e"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "combined_b",
+          "length": 9,
+          "positions": [
+            22,
+            25,
+            54,
+            57,
+            86,
+            121,
+            150,
+            185,
+            246
+          ],
+          "sha256_ascii": "d8fddf5053e163f309ddd222433666fa0bdb0090c9e6c3aef4cca341fb0ccc71",
+          "a1z26_digit_string_length": 14,
+          "a1z26_digit_string_sha256": "f88c289b6f9267227b243e1fc326c48ee5666e4b4b3dfb9cbfbdc4f14a406c30",
+          "gate": {
+            "structured_score": {
+              "scored_length": 9,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.2222222222222222,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "64bf21a19785c2aca471c07a2dd7ce6f1105c1d4b271d7bf0ec6bcb1cc232c51",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "86b8ce5e55355fb1edd8712c87943ffcff8c2376ceaa4ba78bfca288231dfd23",
+                "uncompressed": "5d5091300a9037a5e04e6d1d4e05cf8da854bd184581d661d696ec2261572c1d"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "96e9641ede86f431cf951d4d234e454010d743530d67ffc686e2921e60857712",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "747d8cff57f68461bd7caf950f8f47983a36386ded2c3598215460da6316c478",
+                "uncompressed": "251334c5e3f8f4831f8430272649cbf6396c812388db1aa6e0ef88533ab2c5d0"
+              }
+            }
+          ],
+          "address_checks": 8
+        }
+      ],
+      "digraph_forms": [
+        {
+          "form": "boundary_digraph_bytes",
+          "digraph_count": 2,
+          "digraphs_sha256": "3e70b0a567755fd3fa0d2ff287e674379959da98c96adaf657bd2618f15ddca7",
+          "byte_stream_length": 4,
+          "byte_stream_sha256": "8b9fd3b3389f3dc95d7779d6d135d408027a169c6f8ff3a318afc08a665422dc",
+          "oracle_material_arose": false,
+          "oracle_reading": null
+        },
+        {
+          "form": "pairwise_digraph_bytes",
+          "digraph_count": 5,
+          "digraphs_sha256": "3a683cb66d6b31e6a94a481711c79083d41c717fe43d1a306352581b91730cd7",
+          "byte_stream_length": 10,
+          "byte_stream_sha256": "5c3e1cf9654adecd0a1e61d79a66b702b9e939df7708219016e9d37cf0673993",
+          "oracle_material_arose": false,
+          "oracle_reading": null
+        }
+      ]
+    },
+    {
+      "object": "after_Z",
+      "size": 211,
+      "classes_only_base_length": 95,
+      "group_lengths": {
+        "G22": 4,
+        "G25": 3,
+        "G54": 2
+      },
+      "group_positions": {
+        "G22": [
+          54,
+          86,
+          150,
+          246
+        ],
+        "G25": [
+          57,
+          121,
+          185
+        ],
+        "G54": [
+          54,
+          246
+        ]
+      },
+      "overlap_G22_and_G54_positions": [
+        54,
+        246
+      ],
+      "combined_a_duplicate_positions_kept": 2,
+      "streams": [
+        {
+          "stream": "G22",
+          "length": 4,
+          "positions": [
+            54,
+            86,
+            150,
+            246
+          ],
+          "sha256_ascii": "0242c1237ec49dc1827e9be3197de6118e1bc2ae35eab3d381f025adebdb20c2",
+          "a1z26_digit_string_length": 7,
+          "a1z26_digit_string_sha256": "004f0e32a0d60625826ff4bf5fc5321f02a7918fcce3c8d8d8cefb128f6945be",
+          "gate": {
+            "structured_score": {
+              "scored_length": 4,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.25,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "6300b77f4ea7605e6400dbe9285e9de6e03f1540c65e442e9ee25d3f22905597",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "45154b1c9650af445d909efd8079982cb9a5f41501d2038ce2b1e79a313c2f2f",
+                "uncompressed": "4d484f9287bbed324c51224afb5f65296d6e550edfb498b9663a14770dbaca53"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "3ad2f3a0c30f5ca82d1d7ab5543ae61b94f5becb50f371bdd9fa6f553e969813",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "0d54965dcb9ea020acbb0335f8ac5b3c818c48067fc1f449b1a67d4ac65917ec",
+                "uncompressed": "5600ef5e1963158e7e313d3f3d5e7385cc8d34cc6f8d400e34a32c18ef11d9dc"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "G25",
+          "length": 3,
+          "positions": [
+            57,
+            121,
+            185
+          ],
+          "sha256_ascii": "417bbd3aec7a1f2946cff3cd0b2123a567185d6c5f441827714f43ed3fca1e8c",
+          "a1z26_digit_string_length": 5,
+          "a1z26_digit_string_sha256": "4f2cc80a2c4d3c7e585864eed601ec2a91a61e1d44ba5336b3f18b12926f0996",
+          "gate": {
+            "structured_score": {
+              "scored_length": 3,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.3333333333333333,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "2ea1b2d6dbb91b9da27ad42a32ab4d86b5a1c80b228cdea544ced3ad3f8bceb5",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "96b2bd63084705acea88ec3ef7640b896a36a7962979cfe3aaacd98bb1498e05",
+                "uncompressed": "7f128f8d418a3065e5c2bf9bbfd763d477432a392eb155cc37ecaf9688f7c0be"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "920c51967be6ce4482f784c46534a83fb162facb445d01e471d2701f257bc7c3",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "972122aed1d0364a2599726bee766d94ec4e8a148375e52373bc41f65c393ea6",
+                "uncompressed": "3e23677ffa0f1efb514f3e97bfde3311bedaac4200ff998c2b54478e4f86cbf4"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "G54",
+          "length": 2,
+          "positions": [
+            54,
+            246
+          ],
+          "sha256_ascii": "98064706a301da49f894c64313d5a4513e19347a25db8082eb912bf45467ad8d",
+          "a1z26_digit_string_length": 3,
+          "a1z26_digit_string_sha256": "8ae4c23b80d1e7c8ff79e515fe791ebd68190bae842dda7af193db125f700452",
+          "gate": {
+            "structured_score": {
+              "scored_length": 2,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.5,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "84f62aad10c9a0e22b5ab6f854e503c73104a1c06af7d122bbd13612efb197cd",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "1ccc47199959ae4d928cec5300da4fc4d24933305f252f963734ee4018b32569",
+                "uncompressed": "990f4c72510d6aabaa5505bba430347b03d7a23a653d4bfb1262c6f4c4da30a3"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "ec192391ab6d9dd71c63b913c451ceedb6796fe4ef4f76a5ce634f7fa15d74fb",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "1f6430c4fee82eab52f922a701fa20fa456acfe96b244b2c6941996170be775d",
+                "uncompressed": "98a01f199d3ec44f701219ceaa18054fb852af9913fd0d5b382e4cd6fdb95d03"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "combined_a",
+          "length": 9,
+          "positions": [
+            54,
+            86,
+            150,
+            246,
+            57,
+            121,
+            185,
+            54,
+            246
+          ],
+          "sha256_ascii": "1ca47802a68108c33d7eb2a75a53352f8021995f163b58dfd5b07a327915c5bf",
+          "a1z26_digit_string_length": 15,
+          "a1z26_digit_string_sha256": "f6a5d50b35e96ef21bc9814ab61edf7c6c8be06dcd1297a280a72de9696edad2",
+          "gate": {
+            "structured_score": {
+              "scored_length": 9,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.3333333333333333,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "3d67ac446d848243035332ef9ac12c8df6c35fe27b4714e250cadb6e145063b8",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "81f9d8bdfac5f87092091d36584f87db886c5d997e28f259f0d3e7d780831172",
+                "uncompressed": "d18c544e31b2b64bba1c4f809bc974cec165847d410e838e733b30f8f3b2cf3c"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "1b288b1a6b5ab205a47c5e6957b0edac70bacda9e59ff8b4a3094d1a18b8033e",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "113d94777686ffac662b0a9286af9e5ec50580a1db28b2bf2e71f5104fcdff91",
+                "uncompressed": "0a50ef46576fdaddab09fd9b1e4c00e021a4602ecfc22bafa88c01960942d9b6"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "combined_b",
+          "length": 7,
+          "positions": [
+            54,
+            57,
+            86,
+            121,
+            150,
+            185,
+            246
+          ],
+          "sha256_ascii": "14a54accd5eaa6feee9e8a5a3825f9d2ed764447201dfe0852854e9cd73fb2e1",
+          "a1z26_digit_string_length": 12,
+          "a1z26_digit_string_sha256": "5f60a6b2fa66b2e038078cccd0d106b25a41c41e5e79b02be752d61015e93e0d",
+          "gate": {
+            "structured_score": {
+              "scored_length": 7,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.2857142857142857,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false,
+            "verdict_asserted": false,
+            "note": "Score recorded only. Per the 077 section-3 precedent a gate verdict is asserted only where the scored length is >= 128 chars; these streams are far shorter, so no verdict is asserted."
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_stream_ascii",
+              "material_sha256": "bdeaecd522677b5a5693a7a5d0d115b08ca72c8b9ac8b26537976efb77fe0fe9",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "d4750c3668cc1cd614f1e1c3a6edf7e9c73cf9d294bc4d2bcb58fb0e14e99531",
+                "uncompressed": "60106c181959da87c6f84174e631ff7562b713da7ea0c63cfbe66e92f7ae0f7c"
+              }
+            },
+            {
+              "form": "sha256_a1z26_digit_string",
+              "material_sha256": "86e3d8607fdb16ea9cc58ef4e0fc508e4bf4ac401ecccf08ad9be3a273b0dbcb",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "1fbca2f08cb6587372775fc42afc61c3f759797b2e9a5d064589c2ddcf5ca477",
+                "uncompressed": "c272b66a085a83118057fc167863e47d3a75a6a9afcca4276bec7a1527935179"
+              }
+            }
+          ],
+          "address_checks": 8
+        }
+      ],
+      "digraph_forms": [
+        {
+          "form": "boundary_digraph_bytes",
+          "digraph_count": 2,
+          "digraphs_sha256": "4d2cf396f9a6d3f87982ed161d769f3f3d9999d7f5a92dc59affe7a39b64d45b",
+          "byte_stream_length": 4,
+          "byte_stream_sha256": "ae586a72e3895e0d7e873b315197c81cd23c82c1abebb449227d140d9e590329",
+          "oracle_material_arose": false,
+          "oracle_reading": null
+        },
+        {
+          "form": "pairwise_digraph_bytes",
+          "digraph_count": 4,
+          "digraphs_sha256": "bbd3e61e75396be7024b6b6f52c17c6590f947602d1c1737e22d68fdc92de911",
+          "byte_stream_length": 8,
+          "byte_stream_sha256": "f21b7aed3286b862305f91ce92dc4091e88fbe35288b65e59411d06afe32d666",
+          "oracle_material_arose": false,
+          "oracle_reading": null
+        }
+      ]
+    }
+  ],
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "construction": {
+    "source": "experiments/072-prime-bit-selector-2026-10-14/order_report.json payload + selector (256 each)",
+    "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "z_index": 44,
+    "full256": "all 256 positions",
+    "after_Z": "211 positions with original index > index of the sole Z; original indices are never reset",
+    "classes_only_base": "positions of the object whose aligned selector symbol is B or D (full256 115, after_Z 95; asserted against the 077 E01/E02 census)",
+    "groups": {
+      "G22": "base positions with original index == 22 (mod 32), increasing index order",
+      "G25": "base positions with original index == 25 (mod 32), increasing index order",
+      "G54": "base positions with original index == 54 (mod 64), increasing index order"
+    },
+    "overlap": "every index == 54 (mod 64) is also == 22 (mod 32), so G54 is a subset of G22 by construction; G25 is disjoint from both",
+    "streams": {
+      "G22": "group letters alone, position order",
+      "G25": "group letters alone, position order",
+      "G54": "group letters alone, position order",
+      "combined_a": "groups concatenated in numeric residue order 22, 25, 54, position order within each group; a position in both G22 and G54 appears in both groups -- duplicates KEPT (a reading, not a set)",
+      "combined_b": "union of the three groups' positions sorted by original index, duplicates removed"
+    },
+    "digraph_forms": {
+      "boundary_digraph_bytes": "for each consecutive group pair (G22, G25) and (G25, G54) with both groups non-empty: last letter of the earlier group + first letter of the later group; A1Z26 pair values flattened (first value, then second, per digraph) into a byte stream; oracle-checked only if exactly 32 bytes",
+      "pairwise_digraph_bytes": "combined_a split into consecutive non-overlapping digraphs (trailing odd letter dropped), flattened to a byte stream exactly as the boundary form; oracle-checked only if exactly 32 bytes"
+    }
+  },
+  "oracle": {
+    "module": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "import": "by file path (importlib); no fallback, no local EC",
+    "functions_used": [
+      "self_check",
+      "is_valid_scalar",
+      "addresses_from_material"
+    ],
+    "materials": "per stream: sha256(stream ASCII) and sha256(A1Z26 digit string); per object: the two digraph byte streams, only where a full 32-byte form arises"
+  },
+  "plaintext_gate_source": "structured_score copied verbatim from experiments/077-restricted-decoder-2026-11-30/scripts/e02_direct_readings.py (itself copied verbatim via experiments/076-.../d08_cosmic_combinations.py and experiments/075-.../c05_digitstream_positional.py from experiments/073-.../a09_controls.py; A09.md section (d))",
+  "limitations": "All real streams are a dozen letters at most, far below the A09 gate's 128-char minimum, so gate scores are recorded only and no gate verdict is asserted (077 section-3 precedent). Digraph byte streams are 4 bytes (boundary) and at most 12 bytes (pairwise) at the recorded group sizes, so no 32-byte digraph material is expected to arise; the conditional is executed exactly as pre-registered. Constructions are exactly the five streams and two digraph forms specified; no fitted offsets, no residues beyond {22, 25} mod 32 / {54} mod 64, no other readings."
+}

@@ -73,3 +73,17 @@ CI checklist for the parent: repo tests pass; A10 + oracle self-check + B10/C10/
 - `scripts/`: `f01_unit_verification.py`, `f02_column_parity_census.py`, `f03_class_parity_census.py`, `f04_union_extraction.py`, `f05_union_readings.py`, `f06_residue_readings.py`, `f07_key_material.py`, `f08_third_order.py`, `f09_controls.py`, `f10_oracle_guard_census.py` (10 probes; f05/f08 carry the pre-CI coordinator definition alignment recorded in §3)
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated), `INVESTIGATION_PROGRAM.md` §5 register row (CI still pending)
 - `results/` — empty until CI runs
+
+## CI verdict — Batch 006 (run 46361671571 FAILURE at phase 1; fix round below)
+
+Phase 1 failed because F01 exited nonzero on its own failed control — the honest outcome, root-caused below. All 10 reports were produced; F10 guard = PASS.
+
+- **F01: U1 CONFIRMED** (fresh p 0.00055, delta reproduced exactly), **U2 CONFIRMED** (fresh p 0.00010). **U3/U4: permutation p below threshold but exact enumeration degenerate (2 and 1 arrangements)** — and the **shuffled calibration exposed the criterion flaw**: U4 was "CONFIRMED" on shuffled data because a non-informative exact check counted as agreement (line: `agrees = (not informative) or ...`). Fix round: informative requires ≥3 arrangements and CONFIRMED requires an informative, agreeing exact check → U1/U2 stand, U3/U4 become NOT CONFIRMED (unverifiable at this size — their positions remain inside the census-level cells below).
+- **F02: 2 of 64 cells carry the signal — column 9 × ODD rows in BOTH objects** (full256: 8 positions, Δ30.96, p 0.0002; calibration clean).
+- **F03: 4 carrying cells, ALL odd-row:** B×odd col 9 (Δ23.5), B×odd col 6 (Δ10.3, 1 position — degenerate, discounted), **D×odd in after_Z (25 positions, Δ37.5)**, B×odd col 9 after_Z (Δ20.1).
+- F04: union = 135/110 as declared; residues add 0 positions beyond cols ∪ classes.
+- F05/F06/F07: readings all hits 0, gates 0 (F07 288 attempts).
+- **F08: residual remains in 2/2 union cases**; mod-128 LOO flagged residues 121 (2 positions) and 122 (1 position — degenerate single position, discounted). Per 078 CONTINUE the mod-128 level was the last pre-registered level; the residue ladder stops here.
+- F09 controls pass. F10 census INCOMPLETE solely from F01's controls flag (resolved by the fix round).
+
+**Convergent structure (the batch's real output): every signal-carrying cell at census level is an ODD ROW cell.** The next object is the odd-row stream itself (128 letters in full256) — Batch 007.

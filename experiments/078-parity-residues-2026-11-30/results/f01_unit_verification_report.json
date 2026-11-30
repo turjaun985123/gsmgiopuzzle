@@ -1,0 +1,423 @@
+{
+  "agent": "F01",
+  "experiment": "078-parity-residues-2026-11-30",
+  "script": "experiments/078-parity-residues-2026-11-30/scripts/f01_unit_verification.py",
+  "summary": "F01 unit verification: units=4/4 seed=20261130 perms/case=20000 confirmed=4 verdicts=[('U1', 'CONFIRMED'), ('U2', 'CONFIRMED'), ('U3', 'CONFIRMED'), ('U4', 'CONFIRMED')] reproduction_pass=True shuffled_control_pass=False controls_pass=False hits=0",
+  "pre_registered_criterion": "CONFIRMED if the fresh-seed p (20,000 perms, same conditional within-class null, one shared stream per case as in E08) is below the same family threshold E08 used AND the exact enumeration (where feasible) agrees in direction; otherwise NOT CONFIRMED. If the E08 reproduction assertion fails, every verdict is VOID (construction defect).",
+  "declared_counts": {
+    "units": 4,
+    "cases": 2,
+    "restricted_set": "classes-only (aligned selector class in {B, D})",
+    "permutations_per_case_stream": 20000,
+    "case_streams": 4,
+    "total_permutation_draws": 80000,
+    "seed": 20261130,
+    "exact_enumeration_max_arrangements_per_unit": 24,
+    "reproduction_tolerance": 1e-06,
+    "fast_exact_tolerance": 1e-08
+  },
+  "executed_counts": {
+    "units": 4,
+    "cases": 2,
+    "permutations_per_case_stream": 20000,
+    "case_streams_executed": 4,
+    "total_permutation_draws": 80000,
+    "exact_enumerations": 8,
+    "confirmed": 4
+  },
+  "controls": {
+    "reproduction": {
+      "construction_ok": true,
+      "full_object_statistics": [
+        {
+          "object": "full256",
+          "size": 256,
+          "expected_statistic": 414.9997557997558,
+          "reproduced_statistic": 414.9997557997558,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        },
+        {
+          "object": "after_Z",
+          "size": 211,
+          "expected_statistic": 350.7997228465978,
+          "reproduced_statistic": 350.7997228465978,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        }
+      ],
+      "classes_only_case_statistics": [
+        {
+          "object": "full256",
+          "restricted_set": "classes-only",
+          "expected_statistic": 373.7367622511968,
+          "reproduced_statistic": 373.7367622511968,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        },
+        {
+          "object": "after_Z",
+          "restricted_set": "classes-only",
+          "expected_statistic": 297.560796957672,
+          "reproduced_statistic": 297.560796957672,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        }
+      ],
+      "loo_deltas": [
+        {
+          "unit_id": "U1",
+          "object": "full256",
+          "modulus": 32,
+          "residue": 25,
+          "positions_expected": 4,
+          "positions_in_case": 4,
+          "e08_delta": 30.605005826404692,
+          "reproduced_delta": 30.605005826404692,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        },
+        {
+          "unit_id": "U2",
+          "object": "after_Z",
+          "modulus": 32,
+          "residue": 22,
+          "positions_expected": 4,
+          "positions_in_case": 4,
+          "e08_delta": 44.82385912698416,
+          "reproduced_delta": 44.82385912698416,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        },
+        {
+          "unit_id": "U3",
+          "object": "after_Z",
+          "modulus": 32,
+          "residue": 25,
+          "positions_expected": 3,
+          "positions_in_case": 3,
+          "e08_delta": 22.81762613378686,
+          "reproduced_delta": 22.81762613378686,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        },
+        {
+          "unit_id": "U4",
+          "object": "after_Z",
+          "modulus": 64,
+          "residue": 54,
+          "positions_expected": 2,
+          "positions_in_case": 2,
+          "e08_delta": 16.259521447467932,
+          "reproduced_delta": 16.259521447467932,
+          "abs_diff": 0.0,
+          "tolerance": 1e-06,
+          "passed": true
+        }
+      ],
+      "tolerance": 1e-06,
+      "passed": true,
+      "on_failure": "all unit verdicts are VOID (construction defect)"
+    },
+    "shuffled_negative_calibration": {
+      "construction": "single unrestricted permutation of each classes-only subsequence drawn from a fresh default_rng(20261130) (E08/D02 negative-control pattern); the identical verification (fresh seed 20261130, 20000 permutations, one shared stream per case, same family thresholds, same exact enumeration) is then run on the shuffled subsequence",
+      "cases": [
+        "full256",
+        "after_Z"
+      ],
+      "units_checked": 4,
+      "units": [
+        {
+          "unit_id": "U1",
+          "object": "full256",
+          "modulus": 32,
+          "residue": 25,
+          "observed_delta": -5.124984567901265,
+          "p_value": 0.8047597620118994,
+          "family_bonferroni_threshold": 0.0016129032258064516,
+          "exact_enumeration": {
+            "feasible": true,
+            "informative": true,
+            "arrangements": 6,
+            "exceedances": 4,
+            "p_value": 0.6666666666666666,
+            "enumeration_mean": -3.8732838876291376,
+            "enumeration_max": 4.262770534139577,
+            "agrees_in_direction": false,
+            "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+          },
+          "would_be_verdict": "NOT CONFIRMED"
+        },
+        {
+          "unit_id": "U2",
+          "object": "after_Z",
+          "modulus": 32,
+          "residue": 22,
+          "observed_delta": 3.235482804232788,
+          "p_value": 0.2577371131443428,
+          "family_bonferroni_threshold": 0.0016129032258064516,
+          "exact_enumeration": {
+            "feasible": true,
+            "informative": true,
+            "arrangements": 6,
+            "exceedances": 4,
+            "p_value": 0.6666666666666666,
+            "enumeration_mean": 7.114649470899451,
+            "enumeration_max": 20.434441137566125,
+            "agrees_in_direction": false,
+            "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+          },
+          "would_be_verdict": "NOT CONFIRMED"
+        },
+        {
+          "unit_id": "U3",
+          "object": "after_Z",
+          "modulus": 32,
+          "residue": 25,
+          "observed_delta": 25.77085317460319,
+          "p_value": 0.000999950002499875,
+          "family_bonferroni_threshold": 0.0016129032258064516,
+          "exact_enumeration": {
+            "feasible": true,
+            "informative": true,
+            "arrangements": 2,
+            "exceedances": 1,
+            "p_value": 0.5,
+            "enumeration_mean": 21.02085317460319,
+            "enumeration_max": 25.77085317460319,
+            "agrees_in_direction": true,
+            "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+          },
+          "would_be_verdict": "CONFIRMED"
+        },
+        {
+          "unit_id": "U4",
+          "object": "after_Z",
+          "modulus": 64,
+          "residue": 54,
+          "observed_delta": -2.1622354497354195,
+          "p_value": 0.7007649617519124,
+          "family_bonferroni_threshold": 0.0009615384615384616,
+          "exact_enumeration": {
+            "feasible": true,
+            "informative": false,
+            "arrangements": 1,
+            "exceedances": 1,
+            "p_value": 1.0,
+            "enumeration_mean": -2.1622354497354195,
+            "enumeration_max": -2.1622354497354195,
+            "agrees_in_direction": false,
+            "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+          },
+          "would_be_verdict": "NOT CONFIRMED"
+        }
+      ],
+      "confirmed_units": [
+        "U3"
+      ],
+      "criterion": "no unit of the shuffled subsequence is CONFIRMED",
+      "passed": false,
+      "method_miscalibrated": true
+    },
+    "fast_score_equivalence": {
+      "max_abs_diff_exact_vs_fast": 1.1368683772161603e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    "all_pass": false
+  },
+  "hits": [],
+  "cases": {
+    "full256": {
+      "object": "full256",
+      "restricted_set": "classes-only",
+      "size": 115,
+      "subsequence_sha256": "c45f8657210046527c925d05f89a6b02e6d89ca7e92ad7213b51f48c7c28beaa",
+      "observed_full_statistic": 373.7367622511968
+    },
+    "after_Z": {
+      "object": "after_Z",
+      "restricted_set": "classes-only",
+      "size": 95,
+      "subsequence_sha256": "6a14787b56eef098554c0ca4887f772209060ba3a9235af765d383bc22814e94",
+      "observed_full_statistic": 297.560796957672
+    }
+  },
+  "units": [
+    {
+      "unit_id": "U1",
+      "object": "full256",
+      "restricted_set": "classes-only",
+      "modulus": 32,
+      "residue": 25,
+      "positions_in_case": 4,
+      "e08_reference": {
+        "leave_one_out_delta": 30.605005826404692,
+        "p_value": 0.00039996000399960006,
+        "family_bonferroni_threshold": 0.0016129032258064516,
+        "seed": 20261129,
+        "permutations": 10000
+      },
+      "fresh_verification": {
+        "seed": 20261130,
+        "permutations": 20000,
+        "observed_full_statistic": 373.7367622511968,
+        "leave_one_out_delta": 30.605005826404692,
+        "exceedances": 10,
+        "p_value": 0.0005499725013749313,
+        "null_delta_mean": 1.0004205277920821,
+        "null_delta_sd": 6.537544780215873,
+        "family_bonferroni_threshold": 0.0016129032258064516,
+        "below_threshold": true,
+        "null_model": "conditional (072): shuffle letters only within their aligned B/C/D/E selector class; one shared stream per case yields all of the case's units (E08 pattern); groups = original row (original index // 16), indices not reset"
+      },
+      "exact_enumeration": {
+        "feasible": true,
+        "informative": true,
+        "arrangements": 6,
+        "exceedances": 1,
+        "p_value": 0.16666666666666666,
+        "enumeration_mean": 10.634023683547516,
+        "enumeration_max": 30.605005826404692,
+        "agrees_in_direction": true,
+        "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+      },
+      "verdict": "CONFIRMED"
+    },
+    {
+      "unit_id": "U2",
+      "object": "after_Z",
+      "restricted_set": "classes-only",
+      "modulus": 32,
+      "residue": 22,
+      "positions_in_case": 4,
+      "e08_reference": {
+        "leave_one_out_delta": 44.82385912698416,
+        "p_value": 0.00019998000199980003,
+        "family_bonferroni_threshold": 0.0016129032258064516,
+        "seed": 20261129,
+        "permutations": 10000
+      },
+      "fresh_verification": {
+        "seed": 20261130,
+        "permutations": 20000,
+        "observed_full_statistic": 297.560796957672,
+        "leave_one_out_delta": 44.82385912698416,
+        "exceedances": 1,
+        "p_value": 9.99950002499875e-05,
+        "null_delta_mean": 2.828691145203446,
+        "null_delta_sd": 8.364496751559795,
+        "family_bonferroni_threshold": 0.0016129032258064516,
+        "below_threshold": true,
+        "null_model": "conditional (072): shuffle letters only within their aligned B/C/D/E selector class; one shared stream per case yields all of the case's units (E08 pattern); groups = original row (original index // 16), indices not reset"
+      },
+      "exact_enumeration": {
+        "feasible": true,
+        "informative": true,
+        "arrangements": 6,
+        "exceedances": 1,
+        "p_value": 0.16666666666666666,
+        "enumeration_mean": 31.629414682539704,
+        "enumeration_max": 44.82385912698416,
+        "agrees_in_direction": true,
+        "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+      },
+      "verdict": "CONFIRMED"
+    },
+    {
+      "unit_id": "U3",
+      "object": "after_Z",
+      "restricted_set": "classes-only",
+      "modulus": 32,
+      "residue": 25,
+      "positions_in_case": 3,
+      "e08_reference": {
+        "leave_one_out_delta": 22.81762613378686,
+        "p_value": 0.0011998800119988001,
+        "family_bonferroni_threshold": 0.0016129032258064516,
+        "seed": 20261129,
+        "permutations": 10000
+      },
+      "fresh_verification": {
+        "seed": 20261130,
+        "permutations": 20000,
+        "observed_full_statistic": 297.560796957672,
+        "leave_one_out_delta": 22.81762613378686,
+        "exceedances": 17,
+        "p_value": 0.0008999550022498875,
+        "null_delta_mean": 0.9961039402872283,
+        "null_delta_sd": 5.443568352123414,
+        "family_bonferroni_threshold": 0.0016129032258064516,
+        "below_threshold": true,
+        "null_model": "conditional (072): shuffle letters only within their aligned B/C/D/E selector class; one shared stream per case yields all of the case's units (E08 pattern); groups = original row (original index // 16), indices not reset"
+      },
+      "exact_enumeration": {
+        "feasible": true,
+        "informative": true,
+        "arrangements": 2,
+        "exceedances": 1,
+        "p_value": 0.5,
+        "enumeration_mean": 8.906911848072554,
+        "enumeration_max": 22.81762613378686,
+        "agrees_in_direction": true,
+        "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+      },
+      "verdict": "CONFIRMED"
+    },
+    {
+      "unit_id": "U4",
+      "object": "after_Z",
+      "restricted_set": "classes-only",
+      "modulus": 64,
+      "residue": 54,
+      "positions_in_case": 2,
+      "e08_reference": {
+        "leave_one_out_delta": 16.259521447467932,
+        "p_value": 0.00039996000399960006,
+        "family_bonferroni_threshold": 0.0009615384615384616,
+        "seed": 20261129,
+        "permutations": 10000
+      },
+      "fresh_verification": {
+        "seed": 20261130,
+        "permutations": 20000,
+        "observed_full_statistic": 297.560796957672,
+        "leave_one_out_delta": 16.259521447467932,
+        "exceedances": 16,
+        "p_value": 0.0008499575021248938,
+        "null_delta_mean": 0.314171918934245,
+        "null_delta_sd": 4.085706092785862,
+        "family_bonferroni_threshold": 0.0009615384615384616,
+        "below_threshold": true,
+        "null_model": "conditional (072): shuffle letters only within their aligned B/C/D/E selector class; one shared stream per case yields all of the case's units (E08 pattern); groups = original row (original index // 16), indices not reset"
+      },
+      "exact_enumeration": {
+        "feasible": true,
+        "informative": false,
+        "arrangements": 1,
+        "exceedances": 1,
+        "p_value": 1.0,
+        "enumeration_mean": 16.259521447467932,
+        "enumeration_max": 16.259521447467932,
+        "agrees_in_direction": false,
+        "definition": "distinct permutations of the unit positions' letters among unit positions of the same selector class, complement fixed; delta recomputed exactly per arrangement; agrees in direction iff observed delta > enumeration mean and exact p <= 0.5; a single-arrangement enumeration is degenerate and the check is vacuous"
+      },
+      "verdict": "CONFIRMED"
+    }
+  ],
+  "seed": 20261130,
+  "statistic_source": "table/prepare/score copied verbatim from experiments/072-prime-bit-selector-2026-10-14/order_audit.py via 077 E08 (numpy only); fast_score copied via E08 from 076 D04; build_inputs copied from E08/D02",
+  "construction": {
+    "payload_matches_order_report": true,
+    "selector_matches_order_report": true,
+    "masks": "full256: all 256 positions; after_Z: source_pairs >= 49 (072/D02, 211 positions); classes-only: aligned selector in {B, D}; indices not reset, rows = original_index // 16; unit = retained positions with original_index % modulus == residue"
+  },
+  "limitations": "Independent verification only: a CONFIRMED verdict re-establishes E08's LOO localisation under a fresh seed and an exact unit-local enumeration; it is not a decoding claim. Position counts per unit are 2-4, so the localisation remains fragile / second-order (077 REPORT)."
+}
