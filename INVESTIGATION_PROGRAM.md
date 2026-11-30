@@ -86,4 +86,4 @@ source position and why its key, index base, and period follow from primary
 instructions. Indices are **not** reset after diagnostic cuts.
 | 003 | 075-digitstream-blobs-2026-11-29 | Wrong-stream rerun + digit-stream/final-blob branch + prime-basics closure | 10 | runs 46280426604-46280774435, final SUCCESS: all verified negative, census COMPLETE, guard PASS | closed — Branch 4; NOT a wave |
 | 004 | 076-order-signal-2026-11-29 | even256 order-signal localisation + LEAD91↔TAIL570 + Chain-4/Cosmic logic | 10 | runs 46281879181 (fail, 3 probe defects) → 46352374387 SUCCESS: localisation CI-verified — columns 4/9, classes B/D; refined p 0.0007–0.0009; census COMPLETE | **PROMISING DISCOVERY — promoted (first wave)** |
-| 005 | 077-restricted-decoder-2026-11-30 | Positional decoder restricted to localised columns {4,9} x classes {B,D} | 10 | pending | running — follows first promising discovery |
+| 005 | 077-restricted-decoder-2026-11-30 | Positional decoder restricted to localised columns {4,9} x classes {B,D} | 10 | pending | running — 10/10 agents returned (E01–E10); REPORT.md + CONTINUE.md written; awaiting consolidated push + CI |
