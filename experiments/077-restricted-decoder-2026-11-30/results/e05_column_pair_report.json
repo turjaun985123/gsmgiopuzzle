@@ -1,0 +1,375 @@
+{
+  "agent": "E05",
+  "experiment": "077-restricted-decoder-2026-11-30",
+  "script": "experiments/077-restricted-decoder-2026-11-30/scripts/e05_column_pair.py",
+  "summary": "E05 column-pair: objects=2 streams=8/8 gate_checks=6/6 gate_passes=0 oracle_materials=11 address_checks=44 hits=0 controls_pass=True",
+  "declared_counts": {
+    "objects": 2,
+    "streams_per_object": 4,
+    "streams_total": 8,
+    "gate_checks": 6,
+    "oracle_sha256_materials": 8,
+    "oracle_direct32_materials_max": 5,
+    "oracle_materials_max": 13,
+    "oracle_address_checks_max": 52
+  },
+  "executed_counts": {
+    "objects": 2,
+    "streams_total": 8,
+    "gate_checks": 6,
+    "gate_passes_scoring_half": 0,
+    "oracle_materials": 11,
+    "oracle_address_checks": 44
+  },
+  "controls": {
+    "oracle_self_check": {
+      "all_pass": true,
+      "address_vectors_pass": [
+        true,
+        true
+      ],
+      "pubkey_x_vectors_pass": [
+        true,
+        true
+      ],
+      "cross_checks_agree": [
+        true,
+        true,
+        true
+      ]
+    },
+    "synthetic_grid": {
+      "payload_length": 32,
+      "payload_sha256": "395d2b4db160e079498c8c2bff2c5878cf708638541f51221b8802ed2ad99375",
+      "expected": {
+        "col4": "EU",
+        "col9": "JZ",
+        "interleaved": "EJUZ",
+        "block_9_then_4": "JZEU",
+        "digraph_string": "EJUZ",
+        "digraph_a1z26": "5102126"
+      },
+      "interleave_reproduced": true,
+      "digraph_reproduced": true,
+      "pass": true
+    },
+    "all_pass": true
+  },
+  "hits": [],
+  "objects": [
+    {
+      "object": "full256",
+      "size": 256,
+      "col4_length": 16,
+      "col9_length": 16,
+      "digraph_count": 16,
+      "streams": [
+        {
+          "stream": "interleaved",
+          "length": 32,
+          "sha256_ascii": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692",
+          "gate": {
+            "structured_score": {
+              "scored_length": 32,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.1875,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "1971a41ca2ee43b14622e256047489df626371c11d7394d0b0e1971eb34ce7d1",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "d0036490afdcc127a1e31081c101db6f05482fe33096015cee809eb7100fe2c2",
+                "uncompressed": "2f21af7ae5e6ab50c12c24e4057744db6fa3e71a5e40018587ec89a99331f0bb"
+              }
+            },
+            {
+              "form": "direct_ascii_32",
+              "material_sha256": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "92bc507e21a4b4337615364568f0e90e0793d4e82bb6c2a4159c7e84e8fd1370",
+                "uncompressed": "773c84f0b7e20f8bf98c36676ec9a12a42039144542377af47a5e578c98873f4"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "block_9_then_4",
+          "length": 32,
+          "sha256_ascii": "56ad4e203e7b316e6d934c6186a8eb5dcc5d4ccd29c870d51895eeb6d5cf8a0c",
+          "gate": {
+            "structured_score": {
+              "scored_length": 32,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.1875,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "38868277a7088fc1779535d4d9321f91a4b90e9cd938b4382b6e099da5a52b10",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "c3e345efff0f9b100e050da909d2849c1f542cea0e3501ba68cc499419663d4c",
+                "uncompressed": "deb97ec4c6795d8451137fdc7a88ba6c9a14674a6b31e7327728cb7e2b59b3af"
+              }
+            },
+            {
+              "form": "direct_ascii_32",
+              "material_sha256": "56ad4e203e7b316e6d934c6186a8eb5dcc5d4ccd29c870d51895eeb6d5cf8a0c",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "95646cb218276f741e0198d9cf43a42a810c8eed018403558ec82835f523a7a3",
+                "uncompressed": "368106290d8b7beb82d46e36abe8f7cbaff696e79ae4070fb80b6b0a2ad39c65"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "digraph_string",
+          "length": 32,
+          "sha256_ascii": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692",
+          "gate": {
+            "structured_score": {
+              "scored_length": 32,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.1875,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "1971a41ca2ee43b14622e256047489df626371c11d7394d0b0e1971eb34ce7d1",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "d0036490afdcc127a1e31081c101db6f05482fe33096015cee809eb7100fe2c2",
+                "uncompressed": "2f21af7ae5e6ab50c12c24e4057744db6fa3e71a5e40018587ec89a99331f0bb"
+              }
+            },
+            {
+              "form": "direct_ascii_32",
+              "material_sha256": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "92bc507e21a4b4337615364568f0e90e0793d4e82bb6c2a4159c7e84e8fd1370",
+                "uncompressed": "773c84f0b7e20f8bf98c36676ec9a12a42039144542377af47a5e578c98873f4"
+              }
+            }
+          ],
+          "address_checks": 8
+        },
+        {
+          "stream": "digraph_a1z26",
+          "length": 56,
+          "sha256_ascii": "b1afd3011240a45dff71c9200618eb4cd0d2c23f63e5e9e0ea00c046e2020f47",
+          "gate": null,
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "b6971b9619315f33f4d4f21c1a53d1ee87424f87273be3e032e150b9c24ef1fd",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "d54ffdc06083e9ada9a5c5e4d2e6dedcb8dc7ae499d29388445d9f36e84d09cb",
+                "uncompressed": "a39a7045769b08e0b1af6eddeda05e67c7528d3ea4001d6ed79bfe4801b5760d"
+              }
+            }
+          ],
+          "address_checks": 4
+        }
+      ]
+    },
+    {
+      "object": "after_Z",
+      "size": 211,
+      "col4_length": 13,
+      "col9_length": 13,
+      "digraph_count": 13,
+      "streams": [
+        {
+          "stream": "interleaved",
+          "length": 26,
+          "sha256_ascii": "f9d780c7d0010d06df1c50bc9a01b158304a2fb26c380c75a673685e75d45729",
+          "gate": {
+            "structured_score": {
+              "scored_length": 26,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.19230769230769232,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "0420b9781de73ac188effa99d2d783ecc5687d3d4db022ca95bf445ed73056a8",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "b06088154b473ca71780ba9a72ee953ac0ddcbd76660baf71b219b481d8e0976",
+                "uncompressed": "9c1ab29220dada85838ec9118f8cc5ba182d3c94c65c7f0dcadb78a46b26f52a"
+              }
+            }
+          ],
+          "address_checks": 4
+        },
+        {
+          "stream": "block_9_then_4",
+          "length": 26,
+          "sha256_ascii": "4e0f1d4a8e107923044ba3b35f238a578a1c5754c4cef34665cc06674ee81b69",
+          "gate": {
+            "structured_score": {
+              "scored_length": 26,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.19230769230769232,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "06dab440a5370a2824534ee938a64f724c888255407fcab2119ff27feabe0817",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "c82e96454aad31bb599508301895e987461cbbffd2a8f88fee63214b07d16190",
+                "uncompressed": "18e95e939fd89c87291c3913ca6ea1c7ddb25d2f3f3978931bdb8ff14311b2a3"
+              }
+            }
+          ],
+          "address_checks": 4
+        },
+        {
+          "stream": "digraph_string",
+          "length": 26,
+          "sha256_ascii": "f9d780c7d0010d06df1c50bc9a01b158304a2fb26c380c75a673685e75d45729",
+          "gate": {
+            "structured_score": {
+              "scored_length": 26,
+              "covered_chars": 0,
+              "coverage": 0.0,
+              "max_char_fraction": 0.19230769230769232,
+              "threshold_coverage": 0.65,
+              "threshold_min_length": 128,
+              "passes_scoring_half_only": false,
+              "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+            },
+            "gate_pass_scoring_half": false
+          },
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "0420b9781de73ac188effa99d2d783ecc5687d3d4db022ca95bf445ed73056a8",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "b06088154b473ca71780ba9a72ee953ac0ddcbd76660baf71b219b481d8e0976",
+                "uncompressed": "9c1ab29220dada85838ec9118f8cc5ba182d3c94c65c7f0dcadb78a46b26f52a"
+              }
+            }
+          ],
+          "address_checks": 4
+        },
+        {
+          "stream": "digraph_a1z26",
+          "length": 48,
+          "sha256_ascii": "e71c4753d32b7a91e80a2601bf3079a4f9c4248cab839925f227fa23dc9a7b28",
+          "gate": null,
+          "oracle_readings": [
+            {
+              "form": "sha256_ascii",
+              "material_sha256": "776da4315e43993d4e2c8e2256ad54bafc1f0985adf081433915b4b9f4d63a1e",
+              "material_length": 32,
+              "valid_scalar": true,
+              "checks": 4,
+              "addresses_sha256": {
+                "compressed": "a0d5b2542eaa69439235f11dc26113efff2326bf36d89ef7a2bedad745c3bc71",
+                "uncompressed": "cb6eb6db5d9f559b4fb91245180e3fd57cb0bcc8ad89581f74a5ec9a6dd2cd01"
+              }
+            }
+          ],
+          "address_checks": 4
+        }
+      ]
+    }
+  ],
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "construction": {
+    "source": "experiments/072-prime-bit-selector-2026-10-14/order_report.json payload (256 letters)",
+    "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "z_index": 44,
+    "full256": "all 256 positions; rows = original index // 16",
+    "after_Z": "211 positions with original index > index of the sole Z; rows by original index // 16 (first/last rows partial)",
+    "col4": "letters at original indices == 4 (mod 16), increasing index order",
+    "col9": "letters at original indices == 9 (mod 16), increasing index order",
+    "streams": {
+      "interleaved": "col4[0], col9[0], col4[1], col9[1], ...; remainder of the longer column appended if lengths differ",
+      "block_9_then_4": "full col9 subsequence followed by full col4 subsequence",
+      "digraph_string": "per row containing both a col-4 and a col-9 position, the col-4 letter then the col-9 letter; rows in order, concatenated",
+      "digraph_a1z26": "digraph letters as A1Z26 numbers concatenated in decimal, no separators, no zero-padding"
+    }
+  },
+  "oracle": {
+    "module": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "import": "by file path (importlib); no fallback, no local EC",
+    "functions_used": [
+      "self_check",
+      "is_valid_scalar",
+      "addresses_from_material"
+    ],
+    "materials": "sha256(ASCII) of streams (1)-(4), plus ASCII bytes of any stream exactly 32 bytes"
+  },
+  "plaintext_gate_source": "structured_score copied verbatim from experiments/076-order-signal-2026-11-29/scripts/d08_cosmic_combinations.py (itself copied verbatim from experiments/075-.../c05_digitstream_positional.py, from experiments/073-.../a09_controls.py; A09.md section (d)); scoring half only, as in D08",
+  "limitations": "Streams are at most 32 scored A-Z chars (26 for after_Z), below the gate's 128-char minimum, so the gate's scoring half cannot pass on these streams by construction; gate results are recorded, not asserted. Constructions are exactly the four specified streams; no fitted offsets, no other readings."
+}

@@ -70,3 +70,18 @@ CI checklist for the parent: repo tests pass; A10 + B01/oracle self-check + C10 
 - `scripts/`: `e01_extraction_census.py`, `e02_direct_readings.py`, `e03_bifid_readings.py`, `e04_order_readings.py`, `e05_column_pair.py`, `e06_class_restricted.py`, `e07_key_material.py`, `e08_second_order.py`, `e09_controls.py`, `e10_oracle_guard_census.py` (10 probes)
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated), `INVESTIGATION_PROGRAM.md` §5 register row (CI still pending)
 - `results/` — empty until CI runs
+
+## CI verdict — Batch 005 (run 46357801565, SUCCESS in 66s; fix round for E10 below)
+
+All steps green. E01–E09 executed in full; every control passed.
+
+- E01: 14 subsequences byte-exact; statistic reproduction asserted (414.9998/350.7997).
+- E02: 28 streams, 58 materials, 232 comparisons, gate passes 0, **hits 0**.
+- E03: 112 Bifid outputs, 480 comparisons, gate passes 0, **hits 0**.
+- E04: 126 word checks — exact 0, anagram 0, subset 0; gate passes 0.
+- E05: 8 streams, 6 gate checks, 44 comparisons, **hits 0**.
+- E06: replaced-marker stream (256/211 chars), 20 gates, 80 comparisons, gate passes 0, **hits 0**.
+- E07: **504 attempts**, 2 padding-valid (chance), gate passes 0, **hits 0**; causality control exact.
+- **E08: RESIDUAL SIGNAL in classes-only (both objects)** — primary p: full256 0.0080, after_Z 0.0040 (threshold 0.008333); cols-only and intersection show NO residual (p 0.059/0.063, 0.0091/0.0285). Deeper LOO localisation (Bonferroni-passed, controls clean): **mod-32 residue 25** (full256, Δ30.6, p 0.0004; after_Z, Δ22.8, p 0.0012), **mod-32 residue 22** (after_Z, Δ44.8, p 0.0002), **mod-64 residue 54** (after_Z, Δ16.3, p 0.0004). Residues 25 ⊂ column 9 every other row; 22/54 ≡ column 6 mod 16. Position counts are tiny (2–4) — recorded as a second-order localisation, not a decoding.
+- E09: all controls pass (planted 12-letter extraction exact; negatives fail).
+- E10 (first run): guard FAIL + census INCOMPLETE — **both defects in E10 itself**, root-caused: (1) new V7 pattern recognised only the literal `oracle_verified.` prefix and flagged the probes' standard `ORACLE.` module-alias calls (all properly routed through the oracle; the same pattern D10's guard accepted in Batches 002–004); (2) the generic declared-vs-executed check treated design constants (objects=2, directions=2) and descriptive strings as execution counters. Pinned checks all matched (E02 28, E03 112, E07 504). Fix round: V7 recognises oracle aliases (+ alias must-pass self-test); census adopts D10 discipline (only keys carried by both objects are compared). No E01–E09 result is affected.

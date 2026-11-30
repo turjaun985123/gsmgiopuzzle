@@ -1,0 +1,175 @@
+{
+  "agent": "E09",
+  "experiment": "077-restricted-decoder-2026-11-30",
+  "script": "experiments/077-restricted-decoder-2026-11-30/scripts/e09_controls.py",
+  "summary": "E09 controls: n=12 extraction_exact=True gate=True oracle=True negative_fails_gate=True null_fails_gate=True all_pass=True hits=0",
+  "seed": 20261129,
+  "declared_counts": {
+    "controls": 5,
+    "intersection_positions": "counted in-script from real data",
+    "address_checks": 2
+  },
+  "executed_counts": {
+    "controls": 5,
+    "intersection_positions": 12,
+    "address_checks": 2
+  },
+  "construction": {
+    "source": "experiments/072-prime-bit-selector-2026-10-14/order_report.json (payload + selector, CI-verified)",
+    "payload_sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "selector_sha256": "70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f",
+    "payload_alphabet": "ABCDEFGHKLMNPQRSTUVWXYZ",
+    "restriction": "positions i with i mod 16 in {4, 9} AND selector[i] in {B, D}, increasing index order",
+    "intersection_positions": [
+      25,
+      52,
+      57,
+      73,
+      105,
+      116,
+      121,
+      132,
+      137,
+      185,
+      201,
+      244
+    ],
+    "synthetic_payload": "real full256 letter bag shuffled by numpy.random.default_rng(20261129).permutation; real selector kept aligned",
+    "synthetic_payload_sha256": "40259dccd0d0add6932d8c654db966989f2f0b911800c51223a971167522ae5d",
+    "shuffle_preserves_bag": true,
+    "planted_construction": "base sentence 'TAKE THE KEY' (spaces removed: 'TAKETHEKEY', 10 letters, all in the payload's 23-letter alphabet) repeated ceil(n/10) times and truncated to exactly n letters; planted letters written into the intersection positions in order",
+    "planted_length": 12,
+    "planted_sha256": "acbe8286d0265c2bfe4c5536b01222c44bfb4d9919fc0f6500df07ffabb022b2",
+    "planted_letters_all_in_payload_alphabet": true,
+    "planted_payload_sha256": "6753ddd431774d23b565a9b6cb05fd88b80a5fa310919dd1edc05d302c077a01",
+    "bag_perturbation": {
+      "note": "Planting replaces the shuffled letters at the intersection positions with the planted letters; the synthetic payload's letter bag is thereby perturbed (displaced letters removed, planted letters inserted), as in D09 (076). Positions outside the intersection are byte-identical to the unplanted shuffled payload.",
+      "displaced_sha256": "4d39477a7b7cc6a1b929cd12e91b1ed851587739a2da9b9db7f61cfe290ccf62",
+      "displaced_counts": {
+        "B": 1,
+        "C": 1,
+        "G": 3,
+        "K": 1,
+        "M": 2,
+        "S": 3,
+        "U": 1
+      },
+      "planted_counts": {
+        "A": 2,
+        "E": 3,
+        "H": 1,
+        "K": 2,
+        "T": 3,
+        "Y": 1
+      },
+      "bag_preserved_by_planting": false,
+      "outside_intersection_identical": true
+    }
+  },
+  "plaintext_gate": {
+    "source": "structured_score copied verbatim from 076 d08_cosmic_combinations.py (from 075 c05, from 073 a09_controls.py)",
+    "miniature_adaptation": "A09 thresholds kept (coverage >= 0.65, max char fraction <= 0.25); only the >= 128 scored-length presupposition is replaced by scored_length == text length, because the restricted intersection is shorter than 128 by construction"
+  },
+  "oracle": {
+    "module": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "import": "by file path (importlib); no fallback, no local EC",
+    "functions_used": [
+      "self_check",
+      "is_valid_scalar",
+      "addresses_from_material"
+    ],
+    "targets": [
+      "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+      "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+    ]
+  },
+  "controls": {
+    "positive_extraction_exact": {
+      "pass": true,
+      "planted_length": 12,
+      "planted_sha256": "acbe8286d0265c2bfe4c5536b01222c44bfb4d9919fc0f6500df07ffabb022b2",
+      "recovered_length": 12,
+      "recovered_sha256": "acbe8286d0265c2bfe4c5536b01222c44bfb4d9919fc0f6500df07ffabb022b2"
+    },
+    "positive_plaintext_gate": {
+      "pass": true,
+      "gate": {
+        "text_length": 12,
+        "text_sha256": "acbe8286d0265c2bfe4c5536b01222c44bfb4d9919fc0f6500df07ffabb022b2",
+        "all_a_z": true,
+        "structured_score_verbatim": {
+          "scored_length": 12,
+          "covered_chars": 10,
+          "coverage": 0.8333333333333334,
+          "max_char_fraction": 0.25,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "adaptation": "A09 thresholds kept (coverage >= 0.65, max char fraction <= 0.25); only the >= 128 scored-length presupposition is replaced by scored_length == text length, because the restricted intersection is shorter than 128 by construction",
+        "passes_gate": true
+      }
+    },
+    "positive_oracle_sha256_reading": {
+      "pass": true,
+      "oracle_self_check_all_pass": true,
+      "material_form": "sha256(recovered text)",
+      "material_sha256": "79747da0a944842eff57d0a2760a94c0f21e50ed3ce9afe4a2b4105f91266925",
+      "material_valid_scalar": true,
+      "derived_addresses_sha256": {
+        "compressed": "23fa0349c4c01016a50c3d5c50d820b3ce87cdc897b4de2735022800871fb39a",
+        "uncompressed": "bec459ef0d5bc0ece011198cf7fea2694b359f9f34f6f68d3c363ce4fe2b4839"
+      },
+      "derivation_error": null,
+      "target_hits": 0
+    },
+    "negative_shuffled_recovered": {
+      "pass": true,
+      "construction": "single permutation of the recovered subsequence drawn from a fresh numpy.random.default_rng(20261129) stream",
+      "shuffled_sha256": "dc1b25cf3f084230daf8eb5f5845a844e2afe59f029fc23745e94c46ee1df24d",
+      "gate": {
+        "text_length": 12,
+        "text_sha256": "dc1b25cf3f084230daf8eb5f5845a844e2afe59f029fc23745e94c46ee1df24d",
+        "all_a_z": true,
+        "structured_score_verbatim": {
+          "scored_length": 12,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.25,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "adaptation": "A09 thresholds kept (coverage >= 0.65, max char fraction <= 0.25); only the >= 128 scored-length presupposition is replaced by scored_length == text length, because the restricted intersection is shorter than 128 by construction",
+        "passes_gate": false
+      },
+      "gate_non_discriminating_at_this_length": false
+    },
+    "null_unplanted_extraction": {
+      "pass": true,
+      "extracted_sha256": "4d39477a7b7cc6a1b929cd12e91b1ed851587739a2da9b9db7f61cfe290ccf62",
+      "gate": {
+        "text_length": 12,
+        "text_sha256": "4d39477a7b7cc6a1b929cd12e91b1ed851587739a2da9b9db7f61cfe290ccf62",
+        "all_a_z": true,
+        "structured_score_verbatim": {
+          "scored_length": 12,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.25,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "adaptation": "A09 thresholds kept (coverage >= 0.65, max char fraction <= 0.25); only the >= 128 scored-length presupposition is replaced by scored_length == text length, because the restricted intersection is shorter than 128 by construction",
+        "passes_gate": false
+      }
+    }
+  },
+  "hits": [],
+  "all_pass": true,
+  "limitations": "Miniature validation only: this probe re-implements the E01 extraction + E02 direct-reading steps from their declared definitions and validates them on synthetic data; it does not import E01/E02 code (written in parallel) and says nothing about the real restricted subsequence. The verbatim A09 gate cannot pass at this length (its >= 128 presupposition); the miniature gate's adaptation is recorded in full in the report."
+}
