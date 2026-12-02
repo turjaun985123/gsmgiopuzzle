@@ -1,0 +1,1532 @@
+{
+  "agent": "G07",
+  "experiment": "079-odd-row-stream-2026-11-30",
+  "script": "experiments/079-odd-row-stream-2026-11-30/scripts/g07_cell_readings.py",
+  "summary": "G07 cell-readings: sets=6 sizes S1=8 S2=25 S3=3 U1=32 U2=95 U3=8 streams=12/12 word_checks=108 gate_passes=0 gate_verdicts=0 (all sets < 128 chars, scores recorded only) materials=26/26 valid=26 address_checks=104 hits=0 controls_pass=True -> experiments/079-odd-row-stream-2026-11-30/results/g07_cell_readings_report.json",
+  "declared_counts": {
+    "base_sets": 3,
+    "unions": 3,
+    "sets": 6,
+    "partner_sets": 3,
+    "directions_per_set": 2,
+    "streams": 12,
+    "gate_evaluations": 12,
+    "gate_verdicts_applicable": 0,
+    "words_per_stream": 9,
+    "word_checks": 108,
+    "hashed_materials_per_stream": 2,
+    "raw32_material_streams": 2,
+    "oracle_material_evaluations": 26,
+    "serializations_per_valid_material": 2,
+    "targets": 2,
+    "max_address_target_comparisons": 104,
+    "expected_sizes": {
+      "S1": 8,
+      "S2": 25,
+      "S3": 3,
+      "U1": 32,
+      "U2": 95,
+      "U3": 8
+    },
+    "expected_partner_sizes": {
+      "cols_only_full256": 32,
+      "classes_only_after_Z": 95,
+      "odd_col9_all_classes_full256": 8
+    }
+  },
+  "executed_counts": {
+    "sets": 6,
+    "set_sizes": {
+      "S1": 8,
+      "S2": 25,
+      "S3": 3,
+      "U1": 32,
+      "U2": 95,
+      "U3": 8
+    },
+    "partner_sizes": {
+      "cols_only_full256": 32,
+      "classes_only_after_Z": 95,
+      "odd_col9_all_classes_full256": 8
+    },
+    "streams": 12,
+    "gate_evaluations": 12,
+    "gate_passes_scoring_half": 0,
+    "gate_verdicts_applicable": 0,
+    "word_checks": 108,
+    "word_match_counts": {
+      "none": 108
+    },
+    "oracle_material_evaluations": 26,
+    "valid_scalar_materials": 26,
+    "address_checks": 104,
+    "hits": 0
+  },
+  "controls": {
+    "oracle_self_check": {
+      "all_pass": true,
+      "address_vectors_pass": 2,
+      "address_vectors_total": 2,
+      "pubkey_x_vectors_pass": 2,
+      "pubkey_x_vectors_total": 2,
+      "cross_checks_agree": 3,
+      "cross_checks_total": 3,
+      "pass": true
+    },
+    "known_test_material_derivation": {
+      "test_material_length": 32,
+      "test_material_sha256": "933460d1930ef5d22d581a6504802c98419d9dc3c9a62631ca9f5fe8c959a05d",
+      "digest_valid_scalar": true,
+      "derived_without_error": true,
+      "addresses_sha256": {
+        "compressed": "42d0d00a542b75595823c64a9f41055a0901dedf080fc1a2f9265c4b90917dce",
+        "uncompressed": "ca8cbc4527682492e395694c84fbeaff8c4c4291e172f4d83facd0456f200323"
+      },
+      "pass": true
+    },
+    "extraction_cross_check": {
+      "census_expected_sizes": {
+        "S1_from_F02_full256_col9_odd": 8,
+        "S2_from_F03_after_Z_classD_odd": 25,
+        "S3_from_F03_full256_classB_col9_odd": 3,
+        "degenerate_after_Z_classB_col9_odd": 2,
+        "degenerate_full256_classB_col6_odd": 1
+      },
+      "checks": {
+        "census_S1_matches_declared": true,
+        "census_S2_matches_declared": true,
+        "census_S3_matches_declared": true,
+        "degenerate_cells_are_at_most_2": true,
+        "size_S1": true,
+        "size_S2": true,
+        "size_S3": true,
+        "size_U1": true,
+        "size_U2": true,
+        "size_U3": true,
+        "partner_size_cols_only_full256": true,
+        "partner_size_classes_only_after_Z": true,
+        "partner_size_odd_col9_all_classes_full256": true,
+        "S3_subset_of_S1": true,
+        "S1_subset_of_cols_only": true,
+        "S2_subset_of_classes_only": true,
+        "U1_equals_cols_only_full256": true,
+        "U2_equals_classes_only_after_Z": true,
+        "U3_equals_S1_identity": true
+      },
+      "identities": {
+        "U1_is_077_cols_only_full256": true,
+        "U2_is_077_classes_only_after_Z": true,
+        "U3_is_S1": true
+      },
+      "pass": true
+    },
+    "planted_plaintext_gate": {
+      "sentence_scored_length": 141,
+      "sentence_sha256": "f67c32c56d62d22b84c959e9c254fb7032384e91bbf7f2aaca8205bd4de4beeb",
+      "structured_score": {
+        "scored_length": 141,
+        "covered_chars": 133,
+        "coverage": 0.9432624113475178,
+        "max_char_fraction": 0.16312056737588654,
+        "threshold_coverage": 0.65,
+        "threshold_min_length": 128,
+        "passes_scoring_half_only": true,
+        "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+      },
+      "pass": true
+    },
+    "planted_word_match": {
+      "pair": [
+        "LISTEN",
+        "SILENT"
+      ],
+      "match_type_found": "anagram",
+      "companion_exact": "exact",
+      "companion_none": "none",
+      "pass": true
+    },
+    "all_pass": true
+  },
+  "hits": [],
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "words": [
+    "BTCSEED",
+    "SHAKMODEST",
+    "THESEEDISPLANTED",
+    "CAUSALITY",
+    "PRIVATEKEY",
+    "TAKETHEPRIVATEKEY",
+    "YINYANG",
+    "MATRIXSUMLIST",
+    "LASTWORDSBEFOREARCHICHOICE"
+  ],
+  "extraction": {
+    "source": "experiments/072-prime-bit-selector-2026-10-14/order_report.json (payload + selector)",
+    "construction": "re-derived independently in-script; original indices never reset (row = original index // 16, column = original index % 16, row parity = row % 2, class = aligned selector symbol); after_Z = positions after the sole Z; sets in original-index order: S1 col 9 x odd rows full256, S2 class D x odd rows after_Z, S3 class B x col 9 x odd rows full256; unions are position-set unions with the 077 restricted sets (cols-only full256, classes-only after_Z) and with the odd-col-9 all-classes set",
+    "census": {
+      "z_index": 44,
+      "sets": {
+        "S1": {
+          "length": 8,
+          "positions_count": 8,
+          "first_position": 25,
+          "last_position": 249,
+          "sha256": "862d84c6bbd6fbf323c5d2aca3f0438c976c3757ea3600dc8c3995b7cf204442"
+        },
+        "S2": {
+          "length": 25,
+          "positions_count": 25,
+          "first_position": 48,
+          "last_position": 254,
+          "sha256": "a5016cdff4d6218454e8a93b549642346f133cdbf1bd5a94addd94a7a5cd172b"
+        },
+        "S3": {
+          "length": 3,
+          "positions_count": 3,
+          "first_position": 25,
+          "last_position": 121,
+          "sha256": "fd9aa5c76b5318cab09597135beee86540820e0df434ea54a114bfa95f82c7b8"
+        },
+        "U1": {
+          "length": 32,
+          "positions_count": 32,
+          "first_position": 4,
+          "last_position": 249,
+          "sha256": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692"
+        },
+        "U2": {
+          "length": 95,
+          "positions_count": 95,
+          "first_position": 48,
+          "last_position": 254,
+          "sha256": "6a14787b56eef098554c0ca4887f772209060ba3a9235af765d383bc22814e94"
+        },
+        "U3": {
+          "length": 8,
+          "positions_count": 8,
+          "first_position": 25,
+          "last_position": 249,
+          "sha256": "862d84c6bbd6fbf323c5d2aca3f0438c976c3757ea3600dc8c3995b7cf204442"
+        }
+      },
+      "partners": {
+        "cols_only_full256": {
+          "length": 32,
+          "positions_count": 32,
+          "sha256": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692"
+        },
+        "classes_only_after_Z": {
+          "length": 95,
+          "positions_count": 95,
+          "sha256": "6a14787b56eef098554c0ca4887f772209060ba3a9235af765d383bc22814e94"
+        },
+        "odd_col9_all_classes_full256": {
+          "length": 8,
+          "positions_count": 8,
+          "sha256": "862d84c6bbd6fbf323c5d2aca3f0438c976c3757ea3600dc8c3995b7cf204442"
+        }
+      }
+    },
+    "expected_sizes_asserted": {
+      "S1": 8,
+      "S2": 25,
+      "S3": 3,
+      "U1": 32,
+      "U2": 95,
+      "U3": 8
+    },
+    "census_cross_check_sources": [
+      "experiments/078-parity-residues-2026-11-30/results/f02_column_parity_census_report.json",
+      "experiments/078-parity-residues-2026-11-30/results/f03_class_parity_census_report.json"
+    ]
+  },
+  "streams": [
+    {
+      "set": "S1",
+      "definition": "column 9 x odd rows (row = original index // 16, parity = row % 2), all selector classes",
+      "object": "full256",
+      "source_cell": "F02 signal cell (full256, column 9, odd): 8 positions, delta 30.96, p = 0.0002",
+      "direction": "forward",
+      "length": 8,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "862d84c6bbd6fbf323c5d2aca3f0438c976c3757ea3600dc8c3995b7cf204442",
+      "letter_bag": {
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "L": 1,
+        "N": 1,
+        "P": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 13,
+      "a1z26_digit_string_sha256": "fd7873aa384198509c9bfe37bc7a5ead15b3eb40d2e7a8a63e50ca786bfcf2cb",
+      "gate": {
+        "structured_score": {
+          "scored_length": 8,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.125,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 8 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "dabccd38b51ee9cfa9d6f1cdec4e750a01786908557191b43e4a485bdffc0149",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "cf1c18111f64c09249ebefbbb69c220190bbd340ac58e52018f31b217d091357",
+            "uncompressed": "4f79703910f8a55f236088187cfb9bcec7a01accb6593c3c28e3b5d227f75fdf"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "c28400b1e493a3b1b315c96c4ef6dfb25b46c13f6f049eba0793937618731e79",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "bca128190a949a41f4e1127e6cb3cf507783d589d480e9985be0c5a5b012f064",
+            "uncompressed": "fbbea8cbf70104763e7dbddef333fd5a853ccb92fa56660da5e611d1f8f02f70"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S1",
+      "definition": "column 9 x odd rows (row = original index // 16, parity = row % 2), all selector classes",
+      "object": "full256",
+      "source_cell": "F02 signal cell (full256, column 9, odd): 8 positions, delta 30.96, p = 0.0002",
+      "direction": "reversed",
+      "length": 8,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "a914ede73265af67cd79f395cf66f00ce5fd221f6cb2d9b5712ecff332e9a829",
+      "letter_bag": {
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "L": 1,
+        "N": 1,
+        "P": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 13,
+      "a1z26_digit_string_sha256": "5d4377e0a280856896120889fb40a970b0ad7f8be38e52420116371985384648",
+      "gate": {
+        "structured_score": {
+          "scored_length": 8,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.125,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 8 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "a03eb8211b6a10be657ab9d8aa4b9c91f593468dec0a89b08ffac60824902b10",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "93f04e4d55a13e7b20c5fffc5da75435b46ce103403f60d1bf0e32311bbf1e89",
+            "uncompressed": "12a978a1202e3a14a80130250ebb533e89ad2ac5b91d4113a7e305851cc3bd91"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "8a12984775e6d4a28f23cff6cfdec5953563679c2c783751d3042cd92b2a46d4",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "25018c589458372a114228742068d4c11e71c06848169cf900027e80b3d69625",
+            "uncompressed": "e8f586122fabe7791850fea5a6ef9a3a8129ced4f296e31bd455c0f3d9e44298"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S2",
+      "definition": "selector class D x odd rows",
+      "object": "after_Z",
+      "source_cell": "F03 signal cell (after_Z, class D, odd): 25 positions, delta 37.5",
+      "direction": "forward",
+      "length": 25,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "a5016cdff4d6218454e8a93b549642346f133cdbf1bd5a94addd94a7a5cd172b",
+      "letter_bag": {
+        "A": 1,
+        "B": 1,
+        "D": 1,
+        "E": 2,
+        "F": 1,
+        "G": 2,
+        "H": 2,
+        "K": 1,
+        "M": 1,
+        "N": 4,
+        "P": 1,
+        "R": 1,
+        "T": 1,
+        "U": 1,
+        "V": 1,
+        "W": 2,
+        "X": 1,
+        "Y": 1
+      },
+      "a1z26_digit_string_length": 40,
+      "a1z26_digit_string_sha256": "ed5ce40b5cc44380ac962794019c5e92f437dec19288862fcdcff974ba9d9e0e",
+      "gate": {
+        "structured_score": {
+          "scored_length": 25,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.16,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 25 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "e76265ae8eede63e74c842ada538bde45df590e9d09ccca293acefc46dcc0985",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "7a49b0c6a31b4562b43e99ef91c6a244224049da425d2391308431b4704cd67f",
+            "uncompressed": "b0cd5422a79389ba73fe91e8cca33ceee8ee7b7d116bb39471e4a6e7552aa7df"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "8ad81c5b1d48aa4e88e117435e0f2c4a35d2867e479771fa5b8b5819894d4e16",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "2ff5e1b0311e36b6124cfe070bd7d0757b600e3609ed3847f801afddd93fc63b",
+            "uncompressed": "2bb671df8e34566a65fd802f44ae13e4b00140e16629cb557049e4946b8e7d73"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S2",
+      "definition": "selector class D x odd rows",
+      "object": "after_Z",
+      "source_cell": "F03 signal cell (after_Z, class D, odd): 25 positions, delta 37.5",
+      "direction": "reversed",
+      "length": 25,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "544f15c66b851511985f4c0e64e2750edf99d4f46a14a7d6fd75fd61591d1f33",
+      "letter_bag": {
+        "A": 1,
+        "B": 1,
+        "D": 1,
+        "E": 2,
+        "F": 1,
+        "G": 2,
+        "H": 2,
+        "K": 1,
+        "M": 1,
+        "N": 4,
+        "P": 1,
+        "R": 1,
+        "T": 1,
+        "U": 1,
+        "V": 1,
+        "W": 2,
+        "X": 1,
+        "Y": 1
+      },
+      "a1z26_digit_string_length": 40,
+      "a1z26_digit_string_sha256": "339f858d3e31e5ee7e29a57af5ddc5f7054cfa54c2fea960ef8a674c430566da",
+      "gate": {
+        "structured_score": {
+          "scored_length": 25,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.16,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 25 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "a4864a2ba14be35b97e30568fa5e3459263791f082dc4002c828e6b02ec6c6fd",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "03f5d82f7ec731aec33306f28f2861631522dd98786d2816854d2d4852b3026a",
+            "uncompressed": "d43ea66cfd97daf67340436a6b0511c11d52ece04fd61dd80af6c87c369dfd68"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "5d150809136559f9605656eba18b98546e9167d49383d0b495fcc40cf8e3c8fc",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "65c4202aefa7dffaebe70d0eb0b8647d11518b1753017ff1f488f1ce3b45b5c5",
+            "uncompressed": "1a4947003f80a65236f19b3ccdd5c231c21dfdc6c42e85c9bd955b266ac1b74c"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S3",
+      "definition": "selector class B x column 9 x odd rows",
+      "object": "full256",
+      "source_cell": "F03 signal cell (full256, class B, column 9, odd): 3 positions",
+      "direction": "forward",
+      "length": 3,
+      "sub_evidence": true,
+      "evidence_note": "S3 standalone readings are recorded but flagged sub-evidence; S3 counts as evidence only as a member of U1/U3 (079 degenerate-unit rule).",
+      "stream_sha256": "fd9aa5c76b5318cab09597135beee86540820e0df434ea54a114bfa95f82c7b8",
+      "letter_bag": {
+        "D": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 5,
+      "a1z26_digit_string_sha256": "fe1516a549fd3d15e783933ba6e0e717716ed98193ed8a75aad3db356b3aebf2",
+      "gate": {
+        "structured_score": {
+          "scored_length": 3,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.3333333333333333,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 3 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "dd22f828190d40b13d4631a5f45f1f128bdb364e441723e2af9567aeba00beca",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "834750edd5a213fa4eb63d5741d20ad7ea0c1250f086f8a90a491a3ecd911601",
+            "uncompressed": "05f636381bd84501a6c83f104591a6b990001441a9e52fd14b7fba159d19ffd2"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "1502fe0e6237417e113baf76e6faab21ebf5dd247892966760da747693084936",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "ca460a6a9a096e3e8fe6403ede4378b6e808931269a1b234e2cdd2c1fe523217",
+            "uncompressed": "9e585fa8f651c6b84a30bdf217c0901f06c6914bd2ad0eecfe4ef052384f48a4"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S3",
+      "definition": "selector class B x column 9 x odd rows",
+      "object": "full256",
+      "source_cell": "F03 signal cell (full256, class B, column 9, odd): 3 positions",
+      "direction": "reversed",
+      "length": 3,
+      "sub_evidence": true,
+      "evidence_note": "S3 standalone readings are recorded but flagged sub-evidence; S3 counts as evidence only as a member of U1/U3 (079 degenerate-unit rule).",
+      "stream_sha256": "86eb9be4dfb4780ed16d46efa0a63cde67b03d2e82734248ef19aeea740c67eb",
+      "letter_bag": {
+        "D": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 5,
+      "a1z26_digit_string_sha256": "6e60b6a0c6666b22e05ccdbeca955404d522cb07ced7dc31a844527ed675f364",
+      "gate": {
+        "structured_score": {
+          "scored_length": 3,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.3333333333333333,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 3 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "ee08e49fb0800358b102a352a7a500251943182b02a84994ff5183fbcf187d08",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "a620fcd5bd1efb0b295d07b7e4330fc89ab387fbd6e90868f7af4422955b695d",
+            "uncompressed": "4bdf041f64ca9f75513cb2a485b2ecab4fb54b67bce71d2c4079c5eb8ffdb484"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "aa30738a2d416c9f136be2640f491866d7f0771544dd7faa7e8c0d2dea8eac1a",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "5525a7c1dad29a74b92419a59f7e3bccce06930c0f30d141bf8651410a09255a",
+            "uncompressed": "78b7dfe861e81238bb65c66bb9c321a560c646d1ae07a6d2d6c74c9676a7a5d0"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "U1",
+      "definition": "S1 union 077 cols-only set (columns {4, 9})",
+      "object": "full256",
+      "source_cell": "union with the 077 restricted set; identical to that set (S1 is a subset)",
+      "direction": "forward",
+      "length": 32,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692",
+      "letter_bag": {
+        "A": 3,
+        "D": 1,
+        "E": 2,
+        "F": 1,
+        "H": 1,
+        "L": 3,
+        "M": 3,
+        "N": 6,
+        "P": 1,
+        "Q": 1,
+        "S": 1,
+        "T": 2,
+        "V": 2,
+        "W": 2,
+        "Y": 3
+      },
+      "a1z26_digit_string_length": 56,
+      "a1z26_digit_string_sha256": "b1afd3011240a45dff71c9200618eb4cd0d2c23f63e5e9e0ea00c046e2020f47",
+      "gate": {
+        "structured_score": {
+          "scored_length": 32,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.1875,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 32 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "stream_ascii_32",
+          "material_sha256": "116f4db7194e6f31fed41a68a311dc5a629c894e9004efbefb8124dbb278c692",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "92bc507e21a4b4337615364568f0e90e0793d4e82bb6c2a4159c7e84e8fd1370",
+            "uncompressed": "773c84f0b7e20f8bf98c36676ec9a12a42039144542377af47a5e578c98873f4"
+          }
+        },
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "1971a41ca2ee43b14622e256047489df626371c11d7394d0b0e1971eb34ce7d1",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "d0036490afdcc127a1e31081c101db6f05482fe33096015cee809eb7100fe2c2",
+            "uncompressed": "2f21af7ae5e6ab50c12c24e4057744db6fa3e71a5e40018587ec89a99331f0bb"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "b6971b9619315f33f4d4f21c1a53d1ee87424f87273be3e032e150b9c24ef1fd",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "d54ffdc06083e9ada9a5c5e4d2e6dedcb8dc7ae499d29388445d9f36e84d09cb",
+            "uncompressed": "a39a7045769b08e0b1af6eddeda05e67c7528d3ea4001d6ed79bfe4801b5760d"
+          }
+        }
+      ],
+      "material_evaluations": 3,
+      "address_checks": 12
+    },
+    {
+      "set": "U1",
+      "definition": "S1 union 077 cols-only set (columns {4, 9})",
+      "object": "full256",
+      "source_cell": "union with the 077 restricted set; identical to that set (S1 is a subset)",
+      "direction": "reversed",
+      "length": 32,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "1167d2c048000a0766399a70b9348e5a2c477fee64284895d4ef4b7962042792",
+      "letter_bag": {
+        "A": 3,
+        "D": 1,
+        "E": 2,
+        "F": 1,
+        "H": 1,
+        "L": 3,
+        "M": 3,
+        "N": 6,
+        "P": 1,
+        "Q": 1,
+        "S": 1,
+        "T": 2,
+        "V": 2,
+        "W": 2,
+        "Y": 3
+      },
+      "a1z26_digit_string_length": 56,
+      "a1z26_digit_string_sha256": "a943b7e1f3adb5bf9bb4e65fb408242cc77b443e7256487e566beda399cfae62",
+      "gate": {
+        "structured_score": {
+          "scored_length": 32,
+          "covered_chars": 3,
+          "coverage": 0.09375,
+          "max_char_fraction": 0.1875,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 32 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "stream_ascii_32",
+          "material_sha256": "1167d2c048000a0766399a70b9348e5a2c477fee64284895d4ef4b7962042792",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "ff81ff8676c2f4dcc6d833f11e55dc0fccfaa68ac2ab1287bad7e1101d0e139c",
+            "uncompressed": "8f240edf975f207c63330dd7da1554ab0f83cb028af32d038e81accf30e36351"
+          }
+        },
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "165aa0558ee8139037941ad02c27beb487ede2818c850d15233b60b331e66245",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "f016be3f3331414220c49440ebc3d221522236a35954b49abde5049db981d28e",
+            "uncompressed": "bc3cb151d448647eb7833c50425777dc906d1154c071f8780783f28b81da9198"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "6fae13adb514b31668fbfddf03e7cc7fd3ebc2587a76d0ef72b0efb9524a9280",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "db7c243fd1bd7527352d53de835b8304b11dc13e05bf18e5ac5a1afcd8e1f281",
+            "uncompressed": "96fce299154a225e52e6aa3888c944eac15418864d4c15292c9c78f8ccd173ca"
+          }
+        }
+      ],
+      "material_evaluations": 3,
+      "address_checks": 12
+    },
+    {
+      "set": "U2",
+      "definition": "S2 union 077 classes-only set (classes {B, D})",
+      "object": "after_Z",
+      "source_cell": "union with the 077 restricted set; identical to that set (S2 is a subset)",
+      "direction": "forward",
+      "length": 95,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "6a14787b56eef098554c0ca4887f772209060ba3a9235af765d383bc22814e94",
+      "letter_bag": {
+        "A": 7,
+        "B": 6,
+        "D": 3,
+        "E": 5,
+        "F": 1,
+        "G": 6,
+        "H": 2,
+        "K": 1,
+        "L": 5,
+        "M": 5,
+        "N": 8,
+        "P": 3,
+        "Q": 2,
+        "R": 7,
+        "S": 10,
+        "T": 4,
+        "U": 4,
+        "V": 3,
+        "W": 5,
+        "X": 4,
+        "Y": 4
+      },
+      "a1z26_digit_string_length": 160,
+      "a1z26_digit_string_sha256": "2d866b3f530e3919e6f25e11f1c166347c9e0f2f5b6f4e4d14b9b7441c53ccde",
+      "gate": {
+        "structured_score": {
+          "scored_length": 95,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.10526315789473684,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 95 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "4b24d42a6edc71ca69d2217cd7c4041093928e820b9d66d1c4be1f1b1cd93ef3",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "c6b1a81c45fff6368edb1ca40e48758ec566743cd6fe7bf405a752d0d75054c4",
+            "uncompressed": "9c94eb740f875c440264c5898c6283b31cb1ba41c108a4490039e829bf98d91f"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "b1c30ea2054fd8753b56e3b2fa6d8f8e53638cef80238aafe0f441a3a9f874dd",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "8e313d7c5d57c93a91951f44ce2d4c80762b819c1e06225f14b4cd2fe83d4a9e",
+            "uncompressed": "fa0cca09f20a9f81c92253369f8a4c6ff3bcd292e2806be272e126644fa6160d"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "U2",
+      "definition": "S2 union 077 classes-only set (classes {B, D})",
+      "object": "after_Z",
+      "source_cell": "union with the 077 restricted set; identical to that set (S2 is a subset)",
+      "direction": "reversed",
+      "length": 95,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "9081cd8bb1063f61da40bed90ac83d66516872f095759e494e2f4c01e87e6cea",
+      "letter_bag": {
+        "A": 7,
+        "B": 6,
+        "D": 3,
+        "E": 5,
+        "F": 1,
+        "G": 6,
+        "H": 2,
+        "K": 1,
+        "L": 5,
+        "M": 5,
+        "N": 8,
+        "P": 3,
+        "Q": 2,
+        "R": 7,
+        "S": 10,
+        "T": 4,
+        "U": 4,
+        "V": 3,
+        "W": 5,
+        "X": 4,
+        "Y": 4
+      },
+      "a1z26_digit_string_length": 160,
+      "a1z26_digit_string_sha256": "c16edb14ecdcce9cfece8f4f438e33db05c4044910fc26420f20b83d4bf70bf9",
+      "gate": {
+        "structured_score": {
+          "scored_length": 95,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.10526315789473684,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 95 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "e2977d1030dd49314408c047308604665ab6d9122f9dff895fb87be64a0da5ce",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "98f06330838c0afc66d9446166b4147a28e178b7ef080eb8b6aff76cec57a71a",
+            "uncompressed": "011ba103cd438df117638d430f9702b0823baaf67e7ea59f57ad4e5f017bf0d9"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "fb4f3b4eae42fdadc9aa20c1b1cd8df64426835770a4de0e919805eeff7c20e8",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "9b233fbc3eddadbe2b7184b7de4523d499eba1da5e15ad9d1f3f24230079ed79",
+            "uncompressed": "932599ba5aee06b23723d175639992d10eef07d73046754303bfaa88468f9dc9"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "U3",
+      "definition": "S1 union odd-column-9 all-classes set",
+      "object": "full256",
+      "source_cell": "odd col 9 all-classes is definitionally S1; U3 is identical to S1 (identity recorded)",
+      "direction": "forward",
+      "length": 8,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "862d84c6bbd6fbf323c5d2aca3f0438c976c3757ea3600dc8c3995b7cf204442",
+      "letter_bag": {
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "L": 1,
+        "N": 1,
+        "P": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 13,
+      "a1z26_digit_string_sha256": "fd7873aa384198509c9bfe37bc7a5ead15b3eb40d2e7a8a63e50ca786bfcf2cb",
+      "gate": {
+        "structured_score": {
+          "scored_length": 8,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.125,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 8 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "dabccd38b51ee9cfa9d6f1cdec4e750a01786908557191b43e4a485bdffc0149",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "cf1c18111f64c09249ebefbbb69c220190bbd340ac58e52018f31b217d091357",
+            "uncompressed": "4f79703910f8a55f236088187cfb9bcec7a01accb6593c3c28e3b5d227f75fdf"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "c28400b1e493a3b1b315c96c4ef6dfb25b46c13f6f049eba0793937618731e79",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "bca128190a949a41f4e1127e6cb3cf507783d589d480e9985be0c5a5b012f064",
+            "uncompressed": "fbbea8cbf70104763e7dbddef333fd5a853ccb92fa56660da5e611d1f8f02f70"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "U3",
+      "definition": "S1 union odd-column-9 all-classes set",
+      "object": "full256",
+      "source_cell": "odd col 9 all-classes is definitionally S1; U3 is identical to S1 (identity recorded)",
+      "direction": "reversed",
+      "length": 8,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "a914ede73265af67cd79f395cf66f00ce5fd221f6cb2d9b5712ecff332e9a829",
+      "letter_bag": {
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "L": 1,
+        "N": 1,
+        "P": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 13,
+      "a1z26_digit_string_sha256": "5d4377e0a280856896120889fb40a970b0ad7f8be38e52420116371985384648",
+      "gate": {
+        "structured_score": {
+          "scored_length": 8,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.125,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 8 < 128, so no A09 gate verdict is issued for this stream (this holds for every G07 set; the largest, U2, has 95 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "a03eb8211b6a10be657ab9d8aa4b9c91f593468dec0a89b08ffac60824902b10",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "93f04e4d55a13e7b20c5fffc5da75435b46ce103403f60d1bf0e32311bbf1e89",
+            "uncompressed": "12a978a1202e3a14a80130250ebb533e89ad2ac5b91d4113a7e305851cc3bd91"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "8a12984775e6d4a28f23cff6cfdec5953563679c2c783751d3042cd92b2a46d4",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "25018c589458372a114228742068d4c11e71c06848169cf900027e80b3d69625",
+            "uncompressed": "e8f586122fabe7791850fea5a6ef9a3a8129ced4f296e31bd455c0f3d9e44298"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    }
+  ],
+  "oracle": {
+    "module": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "import": "by file path (importlib); no fallback, no local EC",
+    "functions_used": [
+      "is_valid_scalar",
+      "addresses_from_material",
+      "self_check"
+    ]
+  },
+  "plaintext_gate_source": "structured_score copied verbatim from experiments/077-restricted-decoder-2026-11-30/scripts/e02_direct_readings.py (itself copied verbatim from 076 d08_cosmic_combinations.py, from 075 c05_digitstream_positional.py, from 073 a09_controls.py; A09.md section (d))",
+  "word_scoring_source": "match_type / WORDS copied from experiments/077-restricted-decoder-2026-11-30/scripts/e04_order_readings.py (exact > anagram > subset-bag > none over the 9 primary words)",
+  "materials_per_stream": "stream_ascii_32 only when the stream is exactly 32 bytes (2 of 12 streams: U1 forward and reversed); sha256_stream_ascii and sha256_a1z26_digit_string for every stream; 12 x 2 + 2 = 26 evaluations declared",
+  "degenerate_unit_rule": "Units of <= 2 positions are not standalone evidence (079 PROTOCOL). The F03 after_Z cell B x odd col 9 (2 positions) is not a G07 set and appears only implicitly as a member of the classes-only partner set inside U2; the F03 1-position B x odd col 6 cell is excluded from every set definition. S3 (3 positions, full256) streams are flagged sub_evidence: recorded, never standalone evidence.",
+  "limitations": "The A09 gate verdict requires >= 128 scored chars; no G07 set reaches it (largest is U2 at 95), so all gate entries are recorded scores only and no gate verdict is issued. Subset-bag is a bag containment check, not a contiguous reading. A reading counts only with an exact prize match or a control-verified sustained structured plaintext per the program acceptance gates."
+}

@@ -71,12 +71,16 @@ jobs:
             [ "$(basename "$probe")" = "g10_oracle_guard_census.py" ] && continue
             run_probe "$probe"
           done
+          for probe in experiments/080-*/scripts/*.py; do
+            [ "$(basename "$probe")" = "h10_oracle_guard_census.py" ] && continue
+            run_probe "$probe"
+          done
           status=0
           for pid in $pids; do wait "$pid" || status=1; done
           for log in /tmp/*.py.log; do echo "----- $log -----"; cat "$log"; done
           exit $status
 
-      - name: Run census phase 2 (074 B10, then 075 C10, then 076 D10, then 077 E10, then 078 F10, then 079 G10)
+      - name: Run census phase 2 (074 B10, then 075 C10, then 076 D10, then 077 E10, then 078 F10, then 079 G10, then 080 H10)
         if: always()
         run: |
           python experiments/074-oracle-recheck-2026-11-29/scripts/b10_controls_census.py
@@ -85,12 +89,13 @@ jobs:
           python experiments/077-restricted-decoder-2026-11-30/scripts/e10_oracle_guard_census.py
           python experiments/078-parity-residues-2026-11-30/scripts/f10_oracle_guard_census.py
           python experiments/079-odd-row-stream-2026-11-30/scripts/g10_oracle_guard_census.py
+          python experiments/080-controls-repair-2026-12-02/scripts/h10_oracle_guard_census.py
 
       - name: Upload probe result reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: experiment-073-074-075-076-077-078-079-results
+          name: experiment-073-074-075-076-077-078-079-080-results
           path: |
             experiments/073-*/results/*.json
             experiments/074-*/results/*.json
@@ -99,4 +104,5 @@ jobs:
             experiments/077-*/results/*.json
             experiments/078-*/results/*.json
             experiments/079-*/results/*.json
+            experiments/080-*/results/*.json
           if-no-files-found: warn

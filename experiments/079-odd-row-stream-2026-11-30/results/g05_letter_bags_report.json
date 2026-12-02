@@ -1,0 +1,2468 @@
+{
+  "agent": "G05",
+  "experiment": "079-odd-row-stream-2026-11-30",
+  "script": "experiments/079-odd-row-stream-2026-11-30/scripts/g05_letter_bags.py",
+  "summary": "G05 letter bags: alpha=0.0125 (Bonferroni over 4 tests); full256: bags_differ=False (chi2=21.7944, p_asym=0.4722, p_perm=0.4829); after_Z: bags_differ=False (chi2=20.2502, p_asym=0.5055, p_perm=0.5224); calibration flagged 1/200 splits (expected 2.5), miscalibrated=False; hits=0",
+  "seed": 20261201,
+  "seed_note": "single numpy.random.default_rng(20261201) stream consumed in fixed order: full256 permutations, after_Z permutations, calibration splits",
+  "pre_registered": {
+    "family_tests": 4,
+    "family_description": "2 objects x 2 tests (chi-square asymptotic, permutation)",
+    "alpha": 0.0125,
+    "alpha_derivation": "0.05 / 4 (Bonferroni)",
+    "verdict_rule": "bags_differ(object) is True iff either test for that object has p < 0.0125",
+    "differing_letters_rule": "when bags_differ: letters with |adjusted standardised residual of the odd bag| >= 2.0, sorted by chi-square contribution descending",
+    "miscalibration_rule": "calibration flagged miscalibrated iff flagged splits > 10 of 200 (flagged fraction > 0.05)"
+  },
+  "declared_counts": {
+    "objects": 2,
+    "bags": 4,
+    "full256_bag_sizes": {
+      "odd": 128,
+      "even": 128
+    },
+    "after_Z_bag_sizes": {
+      "odd": 99,
+      "even": 112
+    },
+    "per_row_table_rows": 16,
+    "tests_per_object": 2,
+    "tests_total": 4,
+    "permutations_per_object": 10000,
+    "permutations_total": 20000,
+    "calibration_splits": 200
+  },
+  "executed_counts": {
+    "objects": 2,
+    "bags": 4,
+    "per_row_table_rows": 16,
+    "permutations_total": 20000,
+    "calibration_splits": 200
+  },
+  "hits": [],
+  "source": {
+    "order_report": "experiments/072-prime-bit-selector-2026-10-14/order_report.json",
+    "payload_length": 256,
+    "sole_Z_index": 44,
+    "full256_rows": "original index // 16 (16 rows of 16)",
+    "after_Z_rows": "counted within the object: within-object position j // 16 over indices 45..255 (14 rows, last row 3)"
+  },
+  "objects": [
+    {
+      "object": "full256",
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "alphabet_size": 23,
+      "bag_sizes": {
+        "odd": 128,
+        "even": 128
+      },
+      "odd_bag_counts": {
+        "A": 6,
+        "B": 8,
+        "C": 5,
+        "D": 9,
+        "E": 6,
+        "F": 3,
+        "G": 9,
+        "H": 3,
+        "K": 5,
+        "L": 7,
+        "M": 5,
+        "N": 17,
+        "P": 8,
+        "Q": 2,
+        "R": 7,
+        "S": 11,
+        "T": 4,
+        "U": 3,
+        "V": 3,
+        "W": 4,
+        "X": 1,
+        "Y": 2,
+        "Z": 0
+      },
+      "even_bag_counts": {
+        "A": 9,
+        "B": 4,
+        "C": 1,
+        "D": 6,
+        "E": 3,
+        "F": 3,
+        "G": 11,
+        "H": 3,
+        "K": 4,
+        "L": 11,
+        "M": 13,
+        "N": 9,
+        "P": 6,
+        "Q": 4,
+        "R": 8,
+        "S": 15,
+        "T": 3,
+        "U": 6,
+        "V": 1,
+        "W": 1,
+        "X": 4,
+        "Y": 2,
+        "Z": 1
+      },
+      "per_letter": [
+        {
+          "letter": "A",
+          "odd_count": 6,
+          "even_count": 9,
+          "pooled_count": 15,
+          "expected_odd": 7.5,
+          "expected_even": 7.5,
+          "chi_square_contribution": 0.6,
+          "adjusted_std_residual_odd": -0.7983385236478627,
+          "adjusted_std_residual_even": 0.7983385236478627
+        },
+        {
+          "letter": "B",
+          "odd_count": 8,
+          "even_count": 4,
+          "pooled_count": 12,
+          "expected_odd": 6.0,
+          "expected_even": 6.0,
+          "chi_square_contribution": 1.3333333333333333,
+          "adjusted_std_residual_odd": 1.1827540335273166,
+          "adjusted_std_residual_even": -1.1827540335273166
+        },
+        {
+          "letter": "C",
+          "odd_count": 5,
+          "even_count": 1,
+          "pooled_count": 6,
+          "expected_odd": 3.0,
+          "expected_even": 3.0,
+          "chi_square_contribution": 2.6666666666666665,
+          "adjusted_std_residual_odd": 1.6524728943818312,
+          "adjusted_std_residual_even": -1.6524728943818312
+        },
+        {
+          "letter": "D",
+          "odd_count": 9,
+          "even_count": 6,
+          "pooled_count": 15,
+          "expected_odd": 7.5,
+          "expected_even": 7.5,
+          "chi_square_contribution": 0.6,
+          "adjusted_std_residual_odd": 0.7983385236478627,
+          "adjusted_std_residual_even": -0.7983385236478627
+        },
+        {
+          "letter": "E",
+          "odd_count": 6,
+          "even_count": 3,
+          "pooled_count": 9,
+          "expected_odd": 4.5,
+          "expected_even": 4.5,
+          "chi_square_contribution": 1.0,
+          "adjusted_std_residual_odd": 1.0180556207612443,
+          "adjusted_std_residual_even": -1.0180556207612443
+        },
+        {
+          "letter": "F",
+          "odd_count": 3,
+          "even_count": 3,
+          "pooled_count": 6,
+          "expected_odd": 3.0,
+          "expected_even": 3.0,
+          "chi_square_contribution": 0.0,
+          "adjusted_std_residual_odd": 0.0,
+          "adjusted_std_residual_even": 0.0
+        },
+        {
+          "letter": "G",
+          "odd_count": 9,
+          "even_count": 11,
+          "pooled_count": 20,
+          "expected_odd": 10.0,
+          "expected_even": 10.0,
+          "chi_square_contribution": 0.2,
+          "adjusted_std_residual_odd": -0.4657780077916656,
+          "adjusted_std_residual_even": 0.4657780077916656
+        },
+        {
+          "letter": "H",
+          "odd_count": 3,
+          "even_count": 3,
+          "pooled_count": 6,
+          "expected_odd": 3.0,
+          "expected_even": 3.0,
+          "chi_square_contribution": 0.0,
+          "adjusted_std_residual_odd": 0.0,
+          "adjusted_std_residual_even": 0.0
+        },
+        {
+          "letter": "K",
+          "odd_count": 5,
+          "even_count": 4,
+          "pooled_count": 9,
+          "expected_odd": 4.5,
+          "expected_even": 4.5,
+          "chi_square_contribution": 0.1111111111111111,
+          "adjusted_std_residual_odd": 0.33935187358708147,
+          "adjusted_std_residual_even": -0.33935187358708147
+        },
+        {
+          "letter": "L",
+          "odd_count": 7,
+          "even_count": 11,
+          "pooled_count": 18,
+          "expected_odd": 9.0,
+          "expected_even": 9.0,
+          "chi_square_contribution": 0.8888888888888888,
+          "adjusted_std_residual_odd": -0.9778117301634254,
+          "adjusted_std_residual_even": 0.9778117301634254
+        },
+        {
+          "letter": "M",
+          "odd_count": 5,
+          "even_count": 13,
+          "pooled_count": 18,
+          "expected_odd": 9.0,
+          "expected_even": 9.0,
+          "chi_square_contribution": 3.5555555555555554,
+          "adjusted_std_residual_odd": -1.9556234603268507,
+          "adjusted_std_residual_even": 1.9556234603268507
+        },
+        {
+          "letter": "N",
+          "odd_count": 17,
+          "even_count": 9,
+          "pooled_count": 26,
+          "expected_odd": 13.0,
+          "expected_even": 13.0,
+          "chi_square_contribution": 2.4615384615384617,
+          "adjusted_std_residual_odd": 1.6552339203579896,
+          "adjusted_std_residual_even": -1.6552339203579896
+        },
+        {
+          "letter": "P",
+          "odd_count": 8,
+          "even_count": 6,
+          "pooled_count": 14,
+          "expected_odd": 7.0,
+          "expected_even": 7.0,
+          "chi_square_contribution": 0.2857142857142857,
+          "adjusted_std_residual_odd": 0.5497665061952396,
+          "adjusted_std_residual_even": -0.5497665061952396
+        },
+        {
+          "letter": "Q",
+          "odd_count": 2,
+          "even_count": 4,
+          "pooled_count": 6,
+          "expected_odd": 3.0,
+          "expected_even": 3.0,
+          "chi_square_contribution": 0.6666666666666666,
+          "adjusted_std_residual_odd": -0.8262364471909156,
+          "adjusted_std_residual_even": 0.8262364471909156
+        },
+        {
+          "letter": "R",
+          "odd_count": 7,
+          "even_count": 8,
+          "pooled_count": 15,
+          "expected_odd": 7.5,
+          "expected_even": 7.5,
+          "chi_square_contribution": 0.06666666666666667,
+          "adjusted_std_residual_odd": -0.26611284121595424,
+          "adjusted_std_residual_even": 0.26611284121595424
+        },
+        {
+          "letter": "S",
+          "odd_count": 11,
+          "even_count": 15,
+          "pooled_count": 26,
+          "expected_odd": 13.0,
+          "expected_even": 13.0,
+          "chi_square_contribution": 0.6153846153846154,
+          "adjusted_std_residual_odd": -0.8276169601789948,
+          "adjusted_std_residual_even": 0.8276169601789948
+        },
+        {
+          "letter": "T",
+          "odd_count": 4,
+          "even_count": 3,
+          "pooled_count": 7,
+          "expected_odd": 3.5,
+          "expected_even": 3.5,
+          "chi_square_contribution": 0.14285714285714285,
+          "adjusted_std_residual_odd": 0.3832404038122429,
+          "adjusted_std_residual_even": -0.3832404038122429
+        },
+        {
+          "letter": "U",
+          "odd_count": 3,
+          "even_count": 6,
+          "pooled_count": 9,
+          "expected_odd": 4.5,
+          "expected_even": 4.5,
+          "chi_square_contribution": 1.0,
+          "adjusted_std_residual_odd": -1.0180556207612443,
+          "adjusted_std_residual_even": 1.0180556207612443
+        },
+        {
+          "letter": "V",
+          "odd_count": 3,
+          "even_count": 1,
+          "pooled_count": 4,
+          "expected_odd": 2.0,
+          "expected_even": 2.0,
+          "chi_square_contribution": 1.0,
+          "adjusted_std_residual_odd": 1.0079052613579391,
+          "adjusted_std_residual_even": -1.0079052613579391
+        },
+        {
+          "letter": "W",
+          "odd_count": 4,
+          "even_count": 1,
+          "pooled_count": 5,
+          "expected_odd": 2.5,
+          "expected_even": 2.5,
+          "chi_square_contribution": 1.8,
+          "adjusted_std_residual_odd": 1.354937848650328,
+          "adjusted_std_residual_even": -1.354937848650328
+        },
+        {
+          "letter": "X",
+          "odd_count": 1,
+          "even_count": 4,
+          "pooled_count": 5,
+          "expected_odd": 2.5,
+          "expected_even": 2.5,
+          "chi_square_contribution": 1.8,
+          "adjusted_std_residual_odd": -1.354937848650328,
+          "adjusted_std_residual_even": 1.354937848650328
+        },
+        {
+          "letter": "Y",
+          "odd_count": 2,
+          "even_count": 2,
+          "pooled_count": 4,
+          "expected_odd": 2.0,
+          "expected_even": 2.0,
+          "chi_square_contribution": 0.0,
+          "adjusted_std_residual_odd": 0.0,
+          "adjusted_std_residual_even": 0.0
+        },
+        {
+          "letter": "Z",
+          "odd_count": 0,
+          "even_count": 1,
+          "pooled_count": 1,
+          "expected_odd": 0.5,
+          "expected_even": 0.5,
+          "chi_square_contribution": 1.0,
+          "adjusted_std_residual_odd": -1.0019588657362393,
+          "adjusted_std_residual_even": 1.0019588657362393
+        }
+      ],
+      "top_contributors": [
+        "M",
+        "C",
+        "N",
+        "W",
+        "X"
+      ],
+      "chi_square": {
+        "statistic": 21.794383394383395,
+        "degrees_of_freedom": 22,
+        "p_asymptotic": 0.47221748325037316
+      },
+      "permutation_test": {
+        "statistic": "chi-square statistic of the 2 x K table",
+        "permutations": 10000,
+        "exceedances": 4828,
+        "p_value": 0.48285171482851713
+      },
+      "alpha": 0.0125,
+      "bags_differ": false,
+      "differing_letters": []
+    },
+    {
+      "object": "after_Z",
+      "alphabet": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "K",
+        "L",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y"
+      ],
+      "alphabet_size": 22,
+      "bag_sizes": {
+        "odd": 99,
+        "even": 112
+      },
+      "odd_bag_counts": {
+        "A": 8,
+        "B": 5,
+        "C": 3,
+        "D": 3,
+        "E": 2,
+        "F": 1,
+        "G": 11,
+        "H": 1,
+        "K": 1,
+        "L": 10,
+        "M": 8,
+        "N": 8,
+        "P": 7,
+        "Q": 3,
+        "R": 6,
+        "S": 10,
+        "T": 2,
+        "U": 4,
+        "V": 0,
+        "W": 1,
+        "X": 3,
+        "Y": 2
+      },
+      "even_bag_counts": {
+        "A": 5,
+        "B": 6,
+        "C": 3,
+        "D": 6,
+        "E": 5,
+        "F": 5,
+        "G": 7,
+        "H": 2,
+        "K": 5,
+        "L": 6,
+        "M": 8,
+        "N": 14,
+        "P": 4,
+        "Q": 1,
+        "R": 8,
+        "S": 10,
+        "T": 4,
+        "U": 3,
+        "V": 3,
+        "W": 4,
+        "X": 1,
+        "Y": 2
+      },
+      "per_letter": [
+        {
+          "letter": "A",
+          "odd_count": 8,
+          "even_count": 5,
+          "pooled_count": 13,
+          "expected_odd": 6.099526066350711,
+          "expected_even": 6.900473933649289,
+          "chi_square_contribution": 1.1155580530580531,
+          "adjusted_std_residual_odd": 1.0903218623931055,
+          "adjusted_std_residual_even": -1.0903218623931055
+        },
+        {
+          "letter": "B",
+          "odd_count": 5,
+          "even_count": 6,
+          "pooled_count": 11,
+          "expected_odd": 5.161137440758294,
+          "expected_even": 5.838862559241707,
+          "chi_square_contribution": 0.009477895841532167,
+          "adjusted_std_residual_odd": -0.09999590048005214,
+          "adjusted_std_residual_even": 0.09999590048005158
+        },
+        {
+          "letter": "C",
+          "odd_count": 3,
+          "even_count": 3,
+          "pooled_count": 6,
+          "expected_odd": 2.815165876777251,
+          "expected_even": 3.184834123222749,
+          "chi_square_contribution": 0.022862554112554116,
+          "adjusted_std_residual_odd": 0.1534004629647499,
+          "adjusted_std_residual_even": -0.1534004629647499
+        },
+        {
+          "letter": "D",
+          "odd_count": 3,
+          "even_count": 6,
+          "pooled_count": 9,
+          "expected_odd": 4.222748815165877,
+          "expected_even": 4.777251184834124,
+          "chi_square_contribution": 0.667027417027417,
+          "adjusted_std_residual_odd": -0.8347134001322384,
+          "adjusted_std_residual_even": 0.8347134001322376
+        },
+        {
+          "letter": "E",
+          "odd_count": 2,
+          "even_count": 5,
+          "pooled_count": 7,
+          "expected_odd": 3.28436018957346,
+          "expected_even": 3.7156398104265405,
+          "chi_square_contribution": 0.9462095444238302,
+          "adjusted_std_residual_odd": -0.9892813143830188,
+          "adjusted_std_residual_even": 0.9892813143830185
+        },
+        {
+          "letter": "F",
+          "odd_count": 1,
+          "even_count": 5,
+          "pooled_count": 6,
+          "expected_odd": 2.815165876777251,
+          "expected_even": 3.184834123222749,
+          "chi_square_contribution": 2.204921236171236,
+          "adjusted_std_residual_odd": -1.5064712132179283,
+          "adjusted_std_residual_even": 1.5064712132179283
+        },
+        {
+          "letter": "G",
+          "odd_count": 11,
+          "even_count": 7,
+          "pooled_count": 18,
+          "expected_odd": 8.445497630331754,
+          "expected_even": 9.554502369668247,
+          "chi_square_contribution": 1.4556327160493827,
+          "adjusted_std_residual_odd": 1.2615035504118313,
+          "adjusted_std_residual_even": -1.2615035504118322
+        },
+        {
+          "letter": "H",
+          "odd_count": 1,
+          "even_count": 2,
+          "pooled_count": 3,
+          "expected_odd": 1.4075829383886256,
+          "expected_even": 1.5924170616113744,
+          "chi_square_contribution": 0.22234247234247234,
+          "adjusted_std_residual_odd": -0.4749203458732158,
+          "adjusted_std_residual_even": 0.4749203458732158
+        },
+        {
+          "letter": "K",
+          "odd_count": 1,
+          "even_count": 5,
+          "pooled_count": 6,
+          "expected_odd": 2.815165876777251,
+          "expected_even": 3.184834123222749,
+          "chi_square_contribution": 2.204921236171236,
+          "adjusted_std_residual_odd": -1.5064712132179283,
+          "adjusted_std_residual_even": 1.5064712132179283
+        },
+        {
+          "letter": "L",
+          "odd_count": 10,
+          "even_count": 6,
+          "pooled_count": 16,
+          "expected_odd": 7.507109004739337,
+          "expected_even": 8.492890995260664,
+          "chi_square_contribution": 1.5595463564213565,
+          "adjusted_std_residual_odd": 1.2990416214979927,
+          "adjusted_std_residual_even": -1.2990416214979932
+        },
+        {
+          "letter": "M",
+          "odd_count": 8,
+          "even_count": 8,
+          "pooled_count": 16,
+          "expected_odd": 7.507109004739337,
+          "expected_even": 8.492890995260664,
+          "chi_square_contribution": 0.060966810966811,
+          "adjusted_std_residual_odd": 0.25684473124675133,
+          "adjusted_std_residual_even": -0.2568447312467518
+        },
+        {
+          "letter": "N",
+          "odd_count": 8,
+          "even_count": 14,
+          "pooled_count": 22,
+          "expected_odd": 10.322274881516588,
+          "expected_even": 11.677725118483414,
+          "chi_square_contribution": 0.9842745638200178,
+          "adjusted_std_residual_odd": -1.048258654230643,
+          "adjusted_std_residual_even": 1.048258654230642
+        },
+        {
+          "letter": "P",
+          "odd_count": 7,
+          "even_count": 4,
+          "pooled_count": 11,
+          "expected_odd": 5.161137440758294,
+          "expected_even": 5.838862559241707,
+          "chi_square_contribution": 1.2342909615636892,
+          "adjusted_std_residual_odd": 1.1411296878311823,
+          "adjusted_std_residual_even": -1.1411296878311827
+        },
+        {
+          "letter": "Q",
+          "odd_count": 3,
+          "even_count": 1,
+          "pooled_count": 4,
+          "expected_odd": 1.8767772511848342,
+          "expected_even": 2.123222748815166,
+          "chi_square_contribution": 1.2664366883116882,
+          "adjusted_std_residual_odd": 1.136181717353836,
+          "adjusted_std_residual_even": -1.1361817173538362
+        },
+        {
+          "letter": "R",
+          "odd_count": 6,
+          "even_count": 8,
+          "pooled_count": 14,
+          "expected_odd": 6.56872037914692,
+          "expected_even": 7.431279620853081,
+          "chi_square_contribution": 0.09276437847866423,
+          "adjusted_std_residual_odd": -0.3152090906967291,
+          "adjusted_std_residual_even": 0.3152090906967286
+        },
+        {
+          "letter": "S",
+          "odd_count": 10,
+          "even_count": 10,
+          "pooled_count": 20,
+          "expected_odd": 9.383886255924171,
+          "expected_even": 10.61611374407583,
+          "chi_square_contribution": 0.07620851370851378,
+          "adjusted_std_residual_odd": 0.2901524819606738,
+          "adjusted_std_residual_even": -0.29015248196067456
+        },
+        {
+          "letter": "T",
+          "odd_count": 2,
+          "even_count": 4,
+          "pooled_count": 6,
+          "expected_odd": 2.815165876777251,
+          "expected_even": 3.184834123222749,
+          "chi_square_contribution": 0.4446849446849447,
+          "adjusted_std_residual_odd": -0.6765353751265892,
+          "adjusted_std_residual_even": 0.6765353751265892
+        },
+        {
+          "letter": "U",
+          "odd_count": 4,
+          "even_count": 3,
+          "pooled_count": 7,
+          "expected_odd": 3.28436018957346,
+          "expected_even": 3.7156398104265405,
+          "chi_square_contribution": 0.2937667491238919,
+          "adjusted_std_residual_odd": 0.5512231677927518,
+          "adjusted_std_residual_even": -0.5512231677927522
+        },
+        {
+          "letter": "V",
+          "odd_count": 0,
+          "even_count": 3,
+          "pooled_count": 3,
+          "expected_odd": 1.4075829383886256,
+          "expected_even": 1.5924170616113744,
+          "chi_square_contribution": 2.6517857142857144,
+          "adjusted_std_residual_odd": -1.6401318921435477,
+          "adjusted_std_residual_even": 1.6401318921435477
+        },
+        {
+          "letter": "W",
+          "odd_count": 1,
+          "even_count": 4,
+          "pooled_count": 5,
+          "expected_odd": 2.345971563981043,
+          "expected_even": 2.6540284360189577,
+          "chi_square_contribution": 1.4548340548340546,
+          "adjusted_std_residual_odd": -1.220715184233959,
+          "adjusted_std_residual_even": 1.2207151842339583
+        },
+        {
+          "letter": "X",
+          "odd_count": 3,
+          "even_count": 1,
+          "pooled_count": 4,
+          "expected_odd": 1.8767772511848342,
+          "expected_even": 2.123222748815166,
+          "chi_square_contribution": 1.2664366883116882,
+          "adjusted_std_residual_odd": 1.136181717353836,
+          "adjusted_std_residual_even": -1.1361817173538362
+        },
+        {
+          "letter": "Y",
+          "odd_count": 2,
+          "even_count": 2,
+          "pooled_count": 4,
+          "expected_odd": 1.8767772511848342,
+          "expected_even": 2.123222748815166,
+          "chi_square_contribution": 0.01524170274170275,
+          "adjusted_std_residual_odd": 0.1246444078109693,
+          "adjusted_std_residual_even": -0.12464440781096953
+        }
+      ],
+      "top_contributors": [
+        "V",
+        "F",
+        "K",
+        "L",
+        "G"
+      ],
+      "chi_square": {
+        "statistic": 20.25019125245045,
+        "degrees_of_freedom": 21,
+        "p_asymptotic": 0.505467093973877
+      },
+      "permutation_test": {
+        "statistic": "chi-square statistic of the 2 x K table",
+        "permutations": 10000,
+        "exceedances": 5224,
+        "p_value": 0.5224477552244775
+      },
+      "alpha": 0.0125,
+      "bags_differ": false,
+      "differing_letters": []
+    }
+  ],
+  "per_row_bag_table_full256": [
+    {
+      "row": 0,
+      "parity": "even",
+      "size": 16,
+      "letters": "TSEDMKAHSHKDSKVX",
+      "letter_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 2,
+        "E": 1,
+        "F": 0,
+        "G": 0,
+        "H": 2,
+        "K": 3,
+        "L": 0,
+        "M": 1,
+        "N": 0,
+        "P": 0,
+        "Q": 0,
+        "R": 0,
+        "S": 3,
+        "T": 1,
+        "U": 0,
+        "V": 1,
+        "W": 0,
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 1,
+      "parity": "odd",
+      "size": 16,
+      "letters": "PHRQEDBNSDPGPNNS",
+      "letter_counts": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 2,
+        "E": 1,
+        "F": 0,
+        "G": 1,
+        "H": 1,
+        "K": 0,
+        "L": 0,
+        "M": 0,
+        "N": 3,
+        "P": 3,
+        "Q": 1,
+        "R": 1,
+        "S": 2,
+        "T": 0,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 2,
+      "parity": "even",
+      "size": 16,
+      "letters": "SGDLNMUUQADLZLMF",
+      "letter_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 2,
+        "E": 0,
+        "F": 1,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "L": 3,
+        "M": 2,
+        "N": 1,
+        "P": 0,
+        "Q": 1,
+        "R": 0,
+        "S": 1,
+        "T": 0,
+        "U": 2,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 1
+      }
+    },
+    {
+      "row": 3,
+      "parity": "odd",
+      "size": 16,
+      "letters": "FSWKYUWASWNMDARP",
+      "letter_counts": {
+        "A": 2,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 1,
+        "G": 0,
+        "H": 0,
+        "K": 1,
+        "L": 0,
+        "M": 1,
+        "N": 1,
+        "P": 1,
+        "Q": 0,
+        "R": 1,
+        "S": 2,
+        "T": 0,
+        "U": 1,
+        "V": 0,
+        "W": 3,
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      }
+    },
+    {
+      "row": 4,
+      "parity": "even",
+      "size": 16,
+      "letters": "GQGSNSLTSAPUSPRA",
+      "letter_counts": {
+        "A": 2,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 2,
+        "H": 0,
+        "K": 0,
+        "L": 1,
+        "M": 0,
+        "N": 1,
+        "P": 2,
+        "Q": 1,
+        "R": 1,
+        "S": 4,
+        "T": 1,
+        "U": 1,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 5,
+      "parity": "odd",
+      "size": 16,
+      "letters": "NKSDNEKKTLRNNCGL",
+      "letter_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 1,
+        "E": 1,
+        "F": 0,
+        "G": 1,
+        "H": 0,
+        "K": 3,
+        "L": 2,
+        "M": 0,
+        "N": 4,
+        "P": 0,
+        "Q": 0,
+        "R": 1,
+        "S": 1,
+        "T": 1,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 6,
+      "parity": "even",
+      "size": 16,
+      "letters": "NUSGSNUFDAKNSSSR",
+      "letter_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 1,
+        "G": 1,
+        "H": 0,
+        "K": 1,
+        "L": 0,
+        "M": 0,
+        "N": 3,
+        "P": 0,
+        "Q": 0,
+        "R": 1,
+        "S": 5,
+        "T": 0,
+        "U": 2,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 7,
+      "parity": "odd",
+      "size": 16,
+      "letters": "SBLRVDCGSVVDMPSG",
+      "letter_counts": {
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "D": 2,
+        "E": 0,
+        "F": 0,
+        "G": 2,
+        "H": 0,
+        "K": 0,
+        "L": 1,
+        "M": 1,
+        "N": 0,
+        "P": 1,
+        "Q": 0,
+        "R": 1,
+        "S": 3,
+        "T": 0,
+        "U": 0,
+        "V": 3,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 8,
+      "parity": "even",
+      "size": 16,
+      "letters": "LGAWYAPGNYBGLRBR",
+      "letter_counts": {
+        "A": 2,
+        "B": 2,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 3,
+        "H": 0,
+        "K": 0,
+        "L": 2,
+        "M": 0,
+        "N": 1,
+        "P": 1,
+        "Q": 0,
+        "R": 2,
+        "S": 0,
+        "T": 0,
+        "U": 0,
+        "V": 0,
+        "W": 1,
+        "X": 0,
+        "Y": 2,
+        "Z": 0
+      }
+    },
+    {
+      "row": 9,
+      "parity": "odd",
+      "size": 16,
+      "letters": "GBMRNGTDNFLPNRBB",
+      "letter_counts": {
+        "A": 0,
+        "B": 3,
+        "C": 0,
+        "D": 1,
+        "E": 0,
+        "F": 1,
+        "G": 2,
+        "H": 0,
+        "K": 0,
+        "L": 1,
+        "M": 1,
+        "N": 3,
+        "P": 1,
+        "Q": 0,
+        "R": 2,
+        "S": 0,
+        "T": 1,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 10,
+      "parity": "even",
+      "size": 16,
+      "letters": "NRRMLSALNQHQGXGF",
+      "letter_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 1,
+        "G": 2,
+        "H": 1,
+        "K": 0,
+        "L": 2,
+        "M": 1,
+        "N": 2,
+        "P": 0,
+        "Q": 2,
+        "R": 2,
+        "S": 1,
+        "T": 0,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 11,
+      "parity": "odd",
+      "size": 16,
+      "letters": "UEAATNGELELMKDBA",
+      "letter_counts": {
+        "A": 3,
+        "B": 1,
+        "C": 0,
+        "D": 1,
+        "E": 3,
+        "F": 0,
+        "G": 1,
+        "H": 0,
+        "K": 1,
+        "L": 2,
+        "M": 1,
+        "N": 1,
+        "P": 0,
+        "Q": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "U": 1,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 12,
+      "parity": "even",
+      "size": 16,
+      "letters": "MRMCMSGBMTLMDMMP",
+      "letter_counts": {
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "E": 0,
+        "F": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "L": 1,
+        "M": 7,
+        "N": 0,
+        "P": 1,
+        "Q": 0,
+        "R": 1,
+        "S": 1,
+        "T": 1,
+        "U": 0,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 13,
+      "parity": "odd",
+      "size": 16,
+      "letters": "SNSYNSBBNNCUECGM",
+      "letter_counts": {
+        "A": 0,
+        "B": 2,
+        "C": 2,
+        "D": 0,
+        "E": 1,
+        "F": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "L": 0,
+        "M": 1,
+        "N": 4,
+        "P": 0,
+        "Q": 0,
+        "R": 0,
+        "S": 3,
+        "T": 0,
+        "U": 1,
+        "V": 0,
+        "W": 0,
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      }
+    },
+    {
+      "row": 14,
+      "parity": "even",
+      "size": 16,
+      "letters": "EUNELLAPPMXXRGBM",
+      "letter_counts": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 0,
+        "E": 2,
+        "F": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "L": 2,
+        "M": 2,
+        "N": 1,
+        "P": 2,
+        "Q": 0,
+        "R": 1,
+        "S": 0,
+        "T": 0,
+        "U": 1,
+        "V": 0,
+        "W": 0,
+        "X": 2,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "row": 15,
+      "parity": "odd",
+      "size": 16,
+      "letters": "NRDCWAHTQPFHGXPL",
+      "letter_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 1,
+        "E": 0,
+        "F": 1,
+        "G": 1,
+        "H": 2,
+        "K": 0,
+        "L": 1,
+        "M": 0,
+        "N": 1,
+        "P": 2,
+        "Q": 1,
+        "R": 1,
+        "S": 0,
+        "T": 1,
+        "U": 0,
+        "V": 0,
+        "W": 1,
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      }
+    }
+  ],
+  "controls": {
+    "calibration": {
+      "design": "200 random 128/128 splits of the pooled full256 letter multiset (shuffle without replacement); each split scored with the chi-square statistic and its asymptotic p (the same statistic the permutation test evaluates exactly); flagged iff p < 0.0125",
+      "splits": 200,
+      "flagged_count": 1,
+      "flagged_fraction": 0.005,
+      "expected_flagged": 2.5,
+      "expected_fraction": 0.0125,
+      "miscalibrated": false,
+      "splits_detail": [
+        {
+          "split": 0,
+          "statistic": 33.410989010989006,
+          "p_asymptotic": 0.05632185095800809,
+          "flagged": false
+        },
+        {
+          "split": 1,
+          "statistic": 25.36459096459096,
+          "p_asymptotic": 0.27995931763704657,
+          "flagged": false
+        },
+        {
+          "split": 2,
+          "statistic": 24.27399267399267,
+          "p_asymptotic": 0.3330328710345103,
+          "flagged": false
+        },
+        {
+          "split": 3,
+          "statistic": 16.335286935286934,
+          "p_asymptotic": 0.7989040417050605,
+          "flagged": false
+        },
+        {
+          "split": 4,
+          "statistic": 26.615873015873014,
+          "p_asymptotic": 0.2261802964989174,
+          "flagged": false
+        },
+        {
+          "split": 5,
+          "statistic": 30.706227106227104,
+          "p_asymptotic": 0.1022853456641869,
+          "flagged": false
+        },
+        {
+          "split": 6,
+          "statistic": 16.81221001221001,
+          "p_asymptotic": 0.7736393973307286,
+          "flagged": false
+        },
+        {
+          "split": 7,
+          "statistic": 28.728937728937726,
+          "p_asymptotic": 0.1527637107818154,
+          "flagged": false
+        },
+        {
+          "split": 8,
+          "statistic": 15.431257631257632,
+          "p_asymptotic": 0.8430756286889551,
+          "flagged": false
+        },
+        {
+          "split": 9,
+          "statistic": 28.869352869352866,
+          "p_asymptotic": 0.14862880113386484,
+          "flagged": false
+        },
+        {
+          "split": 10,
+          "statistic": 24.13089133089133,
+          "p_asymptotic": 0.3404058936700214,
+          "flagged": false
+        },
+        {
+          "split": 11,
+          "statistic": 22.429548229548224,
+          "p_asymptotic": 0.43451395720728747,
+          "flagged": false
+        },
+        {
+          "split": 12,
+          "statistic": 15.566056166056164,
+          "p_asymptotic": 0.8368233908587575,
+          "flagged": false
+        },
+        {
+          "split": 13,
+          "statistic": 14.960195360195359,
+          "p_asymptotic": 0.8639405331835215,
+          "flagged": false
+        },
+        {
+          "split": 14,
+          "statistic": 18.449328449328448,
+          "p_asymptotic": 0.6790401419497623,
+          "flagged": false
+        },
+        {
+          "split": 15,
+          "statistic": 25.799511599511597,
+          "p_asymptotic": 0.26038947835424775,
+          "flagged": false
+        },
+        {
+          "split": 16,
+          "statistic": 30.477167277167275,
+          "p_asymptotic": 0.10732043674453934,
+          "flagged": false
+        },
+        {
+          "split": 17,
+          "statistic": 26.835653235653236,
+          "p_asymptotic": 0.2175351443081865,
+          "flagged": false
+        },
+        {
+          "split": 18,
+          "statistic": 13.208302808302808,
+          "p_asymptotic": 0.9271885266529127,
+          "flagged": false
+        },
+        {
+          "split": 19,
+          "statistic": 18.7010989010989,
+          "p_asymptotic": 0.6637059109673664,
+          "flagged": false
+        },
+        {
+          "split": 20,
+          "statistic": 30.122832722832726,
+          "p_asymptotic": 0.11550935029707168,
+          "flagged": false
+        },
+        {
+          "split": 21,
+          "statistic": 14.779731379731377,
+          "p_asymptotic": 0.8715161133569629,
+          "flagged": false
+        },
+        {
+          "split": 22,
+          "statistic": 19.888400488400485,
+          "p_asymptotic": 0.5900204963626867,
+          "flagged": false
+        },
+        {
+          "split": 23,
+          "statistic": 15.73870573870574,
+          "p_asymptotic": 0.828638862353002,
+          "flagged": false
+        },
+        {
+          "split": 24,
+          "statistic": 17.02173382173382,
+          "p_asymptotic": 0.7621612514115222,
+          "flagged": false
+        },
+        {
+          "split": 25,
+          "statistic": 24.58363858363858,
+          "p_asymptotic": 0.3173966519073302,
+          "flagged": false
+        },
+        {
+          "split": 26,
+          "statistic": 12.560195360195358,
+          "p_asymptotic": 0.9447066511911549,
+          "flagged": false
+        },
+        {
+          "split": 27,
+          "statistic": 25.11208791208791,
+          "p_asymptotic": 0.2917445989713911,
+          "flagged": false
+        },
+        {
+          "split": 28,
+          "statistic": 19.56971916971917,
+          "p_asymptotic": 0.6099349998904762,
+          "flagged": false
+        },
+        {
+          "split": 29,
+          "statistic": 21.308913308913308,
+          "p_asymptotic": 0.501723265989108,
+          "flagged": false
+        },
+        {
+          "split": 30,
+          "statistic": 27.214163614163613,
+          "p_asymptotic": 0.20320498208151622,
+          "flagged": false
+        },
+        {
+          "split": 31,
+          "statistic": 21.197802197802197,
+          "p_asymptotic": 0.5085439398465452,
+          "flagged": false
+        },
+        {
+          "split": 32,
+          "statistic": 28.062026862026865,
+          "p_asymptotic": 0.17363468278811103,
+          "flagged": false
+        },
+        {
+          "split": 33,
+          "statistic": 34.82539682539683,
+          "p_asymptotic": 0.04040318016448772,
+          "flagged": false
+        },
+        {
+          "split": 34,
+          "statistic": 21.611721611721613,
+          "p_asymptotic": 0.48325809294163513,
+          "flagged": false
+        },
+        {
+          "split": 35,
+          "statistic": 28.805860805860807,
+          "p_asymptotic": 0.15048751567664745,
+          "flagged": false
+        },
+        {
+          "split": 36,
+          "statistic": 22.199511599511602,
+          "p_asymptotic": 0.4480354977603743,
+          "flagged": false
+        },
+        {
+          "split": 37,
+          "statistic": 20.51746031746032,
+          "p_asymptotic": 0.5507056300461832,
+          "flagged": false
+        },
+        {
+          "split": 38,
+          "statistic": 29.41147741147741,
+          "p_asymptotic": 0.13348374688727244,
+          "flagged": false
+        },
+        {
+          "split": 39,
+          "statistic": 24.319169719169718,
+          "p_asymptotic": 0.3307243140114206,
+          "flagged": false
+        },
+        {
+          "split": 40,
+          "statistic": 22.78827838827839,
+          "p_asymptotic": 0.4137662152012076,
+          "flagged": false
+        },
+        {
+          "split": 41,
+          "statistic": 17.562881562881564,
+          "p_asymptotic": 0.7315676361221102,
+          "flagged": false
+        },
+        {
+          "split": 42,
+          "statistic": 35.31941391941392,
+          "p_asymptotic": 0.03586798042215974,
+          "flagged": false
+        },
+        {
+          "split": 43,
+          "statistic": 22.63907203907204,
+          "p_asymptotic": 0.4223435064644059,
+          "flagged": false
+        },
+        {
+          "split": 44,
+          "statistic": 28.18095238095238,
+          "p_asymptotic": 0.16976154001177526,
+          "flagged": false
+        },
+        {
+          "split": 45,
+          "statistic": 20.599511599511597,
+          "p_asymptotic": 0.5455925534528749,
+          "flagged": false
+        },
+        {
+          "split": 46,
+          "statistic": 31.523809523809522,
+          "p_asymptotic": 0.08588475322856116,
+          "flagged": false
+        },
+        {
+          "split": 47,
+          "statistic": 23.46202686202686,
+          "p_asymptotic": 0.37604621561156804,
+          "flagged": false
+        },
+        {
+          "split": 48,
+          "statistic": 30.735286935286936,
+          "p_asymptotic": 0.10166076018936628,
+          "flagged": false
+        },
+        {
+          "split": 49,
+          "statistic": 10.224420024420024,
+          "p_asymptotic": 0.9841533391205949,
+          "flagged": false
+        },
+        {
+          "split": 50,
+          "statistic": 26.368009768009767,
+          "p_asymptotic": 0.2362173415797297,
+          "flagged": false
+        },
+        {
+          "split": 51,
+          "statistic": 23.64224664224664,
+          "p_asymptotic": 0.3662575420339693,
+          "flagged": false
+        },
+        {
+          "split": 52,
+          "statistic": 27.7010989010989,
+          "p_asymptotic": 0.18579965144914395,
+          "flagged": false
+        },
+        {
+          "split": 53,
+          "statistic": 24.15921855921856,
+          "p_asymptotic": 0.33893912754218897,
+          "flagged": false
+        },
+        {
+          "split": 54,
+          "statistic": 40.3873015873016,
+          "p_asymptotic": 0.009738359995621752,
+          "flagged": true
+        },
+        {
+          "split": 55,
+          "statistic": 18.401221001221,
+          "p_asymptotic": 0.6819526043513556,
+          "flagged": false
+        },
+        {
+          "split": 56,
+          "statistic": 26.35995115995116,
+          "p_asymptotic": 0.23654878640434665,
+          "flagged": false
+        },
+        {
+          "split": 57,
+          "statistic": 35.647619047619045,
+          "p_asymptotic": 0.033112175323144886,
+          "flagged": false
+        },
+        {
+          "split": 58,
+          "statistic": 24.13968253968254,
+          "p_asymptotic": 0.33995030880112354,
+          "flagged": false
+        },
+        {
+          "split": 59,
+          "statistic": 19.695238095238093,
+          "p_asymptotic": 0.6020967045667656,
+          "flagged": false
+        },
+        {
+          "split": 60,
+          "statistic": 23.122832722832722,
+          "p_asymptotic": 0.3948215839167414,
+          "flagged": false
+        },
+        {
+          "split": 61,
+          "statistic": 22.249816849816845,
+          "p_asymptotic": 0.4450648778883789,
+          "flagged": false
+        },
+        {
+          "split": 62,
+          "statistic": 17.886691086691087,
+          "p_asymptotic": 0.7126848664642421,
+          "flagged": false
+        },
+        {
+          "split": 63,
+          "statistic": 23.445909645909644,
+          "p_asymptotic": 0.3769280678433816,
+          "flagged": false
+        },
+        {
+          "split": 64,
+          "statistic": 26.67155067155067,
+          "p_asymptotic": 0.22396757476142515,
+          "flagged": false
+        },
+        {
+          "split": 65,
+          "statistic": 24.39194139194139,
+          "p_asymptotic": 0.32702511891691344,
+          "flagged": false
+        },
+        {
+          "split": 66,
+          "statistic": 14.555799755799756,
+          "p_asymptotic": 0.8805856484446255,
+          "flagged": false
+        },
+        {
+          "split": 67,
+          "statistic": 18.807326007326008,
+          "p_asymptotic": 0.6571941326080266,
+          "flagged": false
+        },
+        {
+          "split": 68,
+          "statistic": 14.132844932844929,
+          "p_asymptotic": 0.8966972913159498,
+          "flagged": false
+        },
+        {
+          "split": 69,
+          "statistic": 22.789987789987787,
+          "p_asymptotic": 0.4136683942636601,
+          "flagged": false
+        },
+        {
+          "split": 70,
+          "statistic": 21.49352869352869,
+          "p_asymptotic": 0.49044268354118503,
+          "flagged": false
+        },
+        {
+          "split": 71,
+          "statistic": 23.45592185592185,
+          "p_asymptotic": 0.3763801274040063,
+          "flagged": false
+        },
+        {
+          "split": 72,
+          "statistic": 25.788278388278385,
+          "p_asymptotic": 0.26088322832012634,
+          "flagged": false
+        },
+        {
+          "split": 73,
+          "statistic": 15.965079365079365,
+          "p_asymptotic": 0.8176151395769339,
+          "flagged": false
+        },
+        {
+          "split": 74,
+          "statistic": 18.15921855921856,
+          "p_asymptotic": 0.6965076051861737,
+          "flagged": false
+        },
+        {
+          "split": 75,
+          "statistic": 23.617338217338215,
+          "p_asymptotic": 0.3676024977412956,
+          "flagged": false
+        },
+        {
+          "split": 76,
+          "statistic": 27.895238095238092,
+          "p_asymptotic": 0.1791791472282723,
+          "flagged": false
+        },
+        {
+          "split": 77,
+          "statistic": 18.406349206349205,
+          "p_asymptotic": 0.6816424250833584,
+          "flagged": false
+        },
+        {
+          "split": 78,
+          "statistic": 25.68351648351648,
+          "p_asymptotic": 0.2655179527629518,
+          "flagged": false
+        },
+        {
+          "split": 79,
+          "statistic": 17.024175824175824,
+          "p_asymptotic": 0.7620261950955576,
+          "flagged": false
+        },
+        {
+          "split": 80,
+          "statistic": 18.33186813186813,
+          "p_asymptotic": 0.6861405316319529,
+          "flagged": false
+        },
+        {
+          "split": 81,
+          "statistic": 29.12014652014652,
+          "p_asymptotic": 0.14146239962003979,
+          "flagged": false
+        },
+        {
+          "split": 82,
+          "statistic": 13.886691086691084,
+          "p_asymptotic": 0.9054518621212425,
+          "flagged": false
+        },
+        {
+          "split": 83,
+          "statistic": 24.337973137973137,
+          "p_asymptotic": 0.3297661768295454,
+          "flagged": false
+        },
+        {
+          "split": 84,
+          "statistic": 29.575579975579974,
+          "p_asymptotic": 0.12915005152126782,
+          "flagged": false
+        },
+        {
+          "split": 85,
+          "statistic": 32.01929181929182,
+          "p_asymptotic": 0.07706770677793427,
+          "flagged": false
+        },
+        {
+          "split": 86,
+          "statistic": 21.504517704517703,
+          "p_asymptotic": 0.4897734167277169,
+          "flagged": false
+        },
+        {
+          "split": 87,
+          "statistic": 23.966300366300366,
+          "p_asymptotic": 0.34899838303468167,
+          "flagged": false
+        },
+        {
+          "split": 88,
+          "statistic": 23.142612942612942,
+          "p_asymptotic": 0.3937144538831632,
+          "flagged": false
+        },
+        {
+          "split": 89,
+          "statistic": 17.526739926739925,
+          "p_asymptotic": 0.7336501782919859,
+          "flagged": false
+        },
+        {
+          "split": 90,
+          "statistic": 21.249084249084248,
+          "p_asymptotic": 0.5053931627105914,
+          "flagged": false
+        },
+        {
+          "split": 91,
+          "statistic": 21.4993894993895,
+          "p_asymptotic": 0.4900857093308758,
+          "flagged": false
+        },
+        {
+          "split": 92,
+          "statistic": 12.294261294261291,
+          "p_asymptotic": 0.9510005731226966,
+          "flagged": false
+        },
+        {
+          "split": 93,
+          "statistic": 22.02417582417582,
+          "p_asymptotic": 0.45844646668083566,
+          "flagged": false
+        },
+        {
+          "split": 94,
+          "statistic": 14.676434676434676,
+          "p_asymptotic": 0.8757456267409512,
+          "flagged": false
+        },
+        {
+          "split": 95,
+          "statistic": 19.831257631257632,
+          "p_asymptotic": 0.5935941745653721,
+          "flagged": false
+        },
+        {
+          "split": 96,
+          "statistic": 10.030036630036626,
+          "p_asymptotic": 0.9860303564046566,
+          "flagged": false
+        },
+        {
+          "split": 97,
+          "statistic": 21.414896214896213,
+          "p_asymptotic": 0.4952390174145296,
+          "flagged": false
+        },
+        {
+          "split": 98,
+          "statistic": 17.265445665445665,
+          "p_asymptotic": 0.7485440149099721,
+          "flagged": false
+        },
+        {
+          "split": 99,
+          "statistic": 32.03956043956043,
+          "p_asymptotic": 0.07672405273907815,
+          "flagged": false
+        },
+        {
+          "split": 100,
+          "statistic": 28.475946275946278,
+          "p_asymptotic": 0.16043935203476473,
+          "flagged": false
+        },
+        {
+          "split": 101,
+          "statistic": 21.82857142857143,
+          "p_asymptotic": 0.4701600325738171,
+          "flagged": false
+        },
+        {
+          "split": 102,
+          "statistic": 13.741147741147742,
+          "p_asymptotic": 0.9104110800385409,
+          "flagged": false
+        },
+        {
+          "split": 103,
+          "statistic": 17.11916971916972,
+          "p_asymptotic": 0.7567503450408498,
+          "flagged": false
+        },
+        {
+          "split": 104,
+          "statistic": 18.43272283272283,
+          "p_asymptotic": 0.6800461344947246,
+          "flagged": false
+        },
+        {
+          "split": 105,
+          "statistic": 34.56947496947497,
+          "p_asymptotic": 0.04294754307255216,
+          "flagged": false
+        },
+        {
+          "split": 106,
+          "statistic": 8.58070818070818,
+          "p_asymptotic": 0.995252500866254,
+          "flagged": false
+        },
+        {
+          "split": 107,
+          "statistic": 32.729181929181934,
+          "p_asymptotic": 0.06578629998050818,
+          "flagged": false
+        },
+        {
+          "split": 108,
+          "statistic": 32.79462759462759,
+          "p_asymptotic": 0.0648217509065087,
+          "flagged": false
+        },
+        {
+          "split": 109,
+          "statistic": 14.608302808302806,
+          "p_asymptotic": 0.8784923798717879,
+          "flagged": false
+        },
+        {
+          "split": 110,
+          "statistic": 17.784126984126985,
+          "p_asymptotic": 0.7187079375835327,
+          "flagged": false
+        },
+        {
+          "split": 111,
+          "statistic": 26.498656898656897,
+          "p_asymptotic": 0.23088889068850252,
+          "flagged": false
+        },
+        {
+          "split": 112,
+          "statistic": 21.84395604395604,
+          "p_asymptotic": 0.46923513750657164,
+          "flagged": false
+        },
+        {
+          "split": 113,
+          "statistic": 11.607814407814407,
+          "p_asymptotic": 0.9649579783083836,
+          "flagged": false
+        },
+        {
+          "split": 114,
+          "statistic": 13.21050061050061,
+          "p_asymptotic": 0.9271237614158334,
+          "flagged": false
+        },
+        {
+          "split": 115,
+          "statistic": 35.663980463980465,
+          "p_asymptotic": 0.0329799022674056,
+          "flagged": false
+        },
+        {
+          "split": 116,
+          "statistic": 26.47912087912088,
+          "p_asymptotic": 0.2316802821843224,
+          "flagged": false
+        },
+        {
+          "split": 117,
+          "statistic": 22.725763125763123,
+          "p_asymptotic": 0.4173506588289867,
+          "flagged": false
+        },
+        {
+          "split": 118,
+          "statistic": 13.372405372405371,
+          "p_asymptotic": 0.9222519300497024,
+          "flagged": false
+        },
+        {
+          "split": 119,
+          "statistic": 25.317460317460316,
+          "p_asymptotic": 0.2821356154255506,
+          "flagged": false
+        },
+        {
+          "split": 120,
+          "statistic": 13.084493284493284,
+          "p_asymptotic": 0.9307779739259577,
+          "flagged": false
+        },
+        {
+          "split": 121,
+          "statistic": 24.65714285714286,
+          "p_asymptotic": 0.3137497981814964,
+          "flagged": false
+        },
+        {
+          "split": 122,
+          "statistic": 24.12161172161172,
+          "p_asymptotic": 0.3408871608529705,
+          "flagged": false
+        },
+        {
+          "split": 123,
+          "statistic": 27.729426129426127,
+          "p_asymptotic": 0.18482239539844006,
+          "flagged": false
+        },
+        {
+          "split": 124,
+          "statistic": 24.496947496947495,
+          "p_asymptotic": 0.32172997314812946,
+          "flagged": false
+        },
+        {
+          "split": 125,
+          "statistic": 20.27570207570208,
+          "p_asymptotic": 0.5657986252929446,
+          "flagged": false
+        },
+        {
+          "split": 126,
+          "statistic": 26.6981684981685,
+          "p_asymptotic": 0.22291516416383358,
+          "flagged": false
+        },
+        {
+          "split": 127,
+          "statistic": 17.818070818070815,
+          "p_asymptotic": 0.7167187490405054,
+          "flagged": false
+        },
+        {
+          "split": 128,
+          "statistic": 29.341147741147736,
+          "p_asymptotic": 0.13537624048878427,
+          "flagged": false
+        },
+        {
+          "split": 129,
+          "statistic": 20.449084249084247,
+          "p_asymptotic": 0.5549706046985614,
+          "flagged": false
+        },
+        {
+          "split": 130,
+          "statistic": 15.845421245421246,
+          "p_asymptotic": 0.8234828287597087,
+          "flagged": false
+        },
+        {
+          "split": 131,
+          "statistic": 30.355067155067157,
+          "p_asymptotic": 0.11008667704631893,
+          "flagged": false
+        },
+        {
+          "split": 132,
+          "statistic": 12.921611721611722,
+          "p_asymptotic": 0.9353243094799844,
+          "flagged": false
+        },
+        {
+          "split": 133,
+          "statistic": 14.08229548229548,
+          "p_asymptotic": 0.8985326688142969,
+          "flagged": false
+        },
+        {
+          "split": 134,
+          "statistic": 17.073015873015873,
+          "p_asymptotic": 0.7593190436768736,
+          "flagged": false
+        },
+        {
+          "split": 135,
+          "statistic": 26.517460317460316,
+          "p_asymptotic": 0.2301289647460289,
+          "flagged": false
+        },
+        {
+          "split": 136,
+          "statistic": 24.07985347985348,
+          "p_asymptotic": 0.3430575807258516,
+          "flagged": false
+        },
+        {
+          "split": 137,
+          "statistic": 21.317216117216116,
+          "p_asymptotic": 0.5012145002744985,
+          "flagged": false
+        },
+        {
+          "split": 138,
+          "statistic": 8.372893772893772,
+          "p_asymptotic": 0.9960259660642964,
+          "flagged": false
+        },
+        {
+          "split": 139,
+          "statistic": 34.57020757020757,
+          "p_asymptotic": 0.04294006133333472,
+          "flagged": false
+        },
+        {
+          "split": 140,
+          "statistic": 29.610989010989012,
+          "p_asymptotic": 0.12822991331975236,
+          "flagged": false
+        },
+        {
+          "split": 141,
+          "statistic": 10.642246642246644,
+          "p_asymptotic": 0.9794874124290422,
+          "flagged": false
+        },
+        {
+          "split": 142,
+          "statistic": 20.226862026862023,
+          "p_asymptotic": 0.5688514175684256,
+          "flagged": false
+        },
+        {
+          "split": 143,
+          "statistic": 13.960195360195359,
+          "p_asymptotic": 0.9028859107703222,
+          "flagged": false
+        },
+        {
+          "split": 144,
+          "statistic": 23.5010989010989,
+          "p_asymptotic": 0.37391274757086057,
+          "flagged": false
+        },
+        {
+          "split": 145,
+          "statistic": 24.86446886446886,
+          "p_asymptotic": 0.3035998838966826,
+          "flagged": false
+        },
+        {
+          "split": 146,
+          "statistic": 26.607081807081805,
+          "p_asymptotic": 0.2265310779148985,
+          "flagged": false
+        },
+        {
+          "split": 147,
+          "statistic": 27.247130647130646,
+          "p_asymptotic": 0.20199017675156897,
+          "flagged": false
+        },
+        {
+          "split": 148,
+          "statistic": 19.22344322344322,
+          "p_asymptotic": 0.6314930755363259,
+          "flagged": false
+        },
+        {
+          "split": 149,
+          "statistic": 25.228571428571428,
+          "p_asymptotic": 0.2862695047370092,
+          "flagged": false
+        },
+        {
+          "split": 150,
+          "statistic": 22.937484737484738,
+          "p_asymptotic": 0.40526685558248443,
+          "flagged": false
+        },
+        {
+          "split": 151,
+          "statistic": 34.78241758241758,
+          "p_asymptotic": 0.040820889911401044,
+          "flagged": false
+        },
+        {
+          "split": 152,
+          "statistic": 14.194139194139193,
+          "p_asymptotic": 0.8944458193754002,
+          "flagged": false
+        },
+        {
+          "split": 153,
+          "statistic": 16.728449328449326,
+          "p_asymptotic": 0.7781655487029269,
+          "flagged": false
+        },
+        {
+          "split": 154,
+          "statistic": 24.798778998778996,
+          "p_asymptotic": 0.30679390263626843,
+          "flagged": false
+        },
+        {
+          "split": 155,
+          "statistic": 32.53455433455433,
+          "p_asymptotic": 0.06872821356647474,
+          "flagged": false
+        },
+        {
+          "split": 156,
+          "statistic": 33.767765567765565,
+          "p_asymptotic": 0.051859578578429016,
+          "flagged": false
+        },
+        {
+          "split": 157,
+          "statistic": 23.950183150183147,
+          "p_asymptotic": 0.34984615749381365,
+          "flagged": false
+        },
+        {
+          "split": 158,
+          "statistic": 19.992429792429792,
+          "p_asymptotic": 0.5835133045496496,
+          "flagged": false
+        },
+        {
+          "split": 159,
+          "statistic": 28.994627594627595,
+          "p_asymptotic": 0.14501424401810195,
+          "flagged": false
+        },
+        {
+          "split": 160,
+          "statistic": 15.158485958485956,
+          "p_asymptotic": 0.8553471888868538,
+          "flagged": false
+        },
+        {
+          "split": 161,
+          "statistic": 24.889377289377286,
+          "p_asymptotic": 0.30239411346412404,
+          "flagged": false
+        },
+        {
+          "split": 162,
+          "statistic": 20.76190476190476,
+          "p_asymptotic": 0.5354916767997666,
+          "flagged": false
+        },
+        {
+          "split": 163,
+          "statistic": 33.83199023199023,
+          "p_asymptotic": 0.05109007189158744,
+          "flagged": false
+        },
+        {
+          "split": 164,
+          "statistic": 27.033211233211233,
+          "p_asymptotic": 0.20996778763386162,
+          "flagged": false
+        },
+        {
+          "split": 165,
+          "statistic": 13.673015873015872,
+          "p_asymptotic": 0.9126770404550809,
+          "flagged": false
+        },
+        {
+          "split": 166,
+          "statistic": 19.556043956043958,
+          "p_asymptotic": 0.6107883820269251,
+          "flagged": false
+        },
+        {
+          "split": 167,
+          "statistic": 19.74139194139194,
+          "p_asymptotic": 0.5992124457630613,
+          "flagged": false
+        },
+        {
+          "split": 168,
+          "statistic": 14.566056166056166,
+          "p_asymptotic": 0.8801783360971588,
+          "flagged": false
+        },
+        {
+          "split": 169,
+          "statistic": 22.52283272283272,
+          "p_asymptotic": 0.4290777234587687,
+          "flagged": false
+        },
+        {
+          "split": 170,
+          "statistic": 21.987057387057387,
+          "p_asymptotic": 0.4606614615465138,
+          "flagged": false
+        },
+        {
+          "split": 171,
+          "statistic": 21.636385836385838,
+          "p_asymptotic": 0.4817627466603388,
+          "flagged": false
+        },
+        {
+          "split": 172,
+          "statistic": 24.7003663003663,
+          "p_asymptotic": 0.3116170722577701,
+          "flagged": false
+        },
+        {
+          "split": 173,
+          "statistic": 19.74114774114774,
+          "p_asymptotic": 0.5992277088254179,
+          "flagged": false
+        },
+        {
+          "split": 174,
+          "statistic": 13.33113553113553,
+          "p_asymptotic": 0.923512678524248,
+          "flagged": false
+        },
+        {
+          "split": 175,
+          "statistic": 12.656898656898655,
+          "p_asymptotic": 0.9422906818816972,
+          "flagged": false
+        },
+        {
+          "split": 176,
+          "statistic": 18.889377289377286,
+          "p_asymptotic": 0.6521492011450452,
+          "flagged": false
+        },
+        {
+          "split": 177,
+          "statistic": 21.991941391941392,
+          "p_asymptotic": 0.4603698011930746,
+          "flagged": false
+        },
+        {
+          "split": 178,
+          "statistic": 16.777533577533575,
+          "p_asymptotic": 0.7755176228504226,
+          "flagged": false
+        },
+        {
+          "split": 179,
+          "statistic": 11.936996336996337,
+          "p_asymptotic": 0.9586665730675159,
+          "flagged": false
+        },
+        {
+          "split": 180,
+          "statistic": 19.446642246642245,
+          "p_asymptotic": 0.6176103212533561,
+          "flagged": false
+        },
+        {
+          "split": 181,
+          "statistic": 26.806349206349207,
+          "p_asymptotic": 0.21867402396248342,
+          "flagged": false
+        },
+        {
+          "split": 182,
+          "statistic": 22.320634920634923,
+          "p_asymptotic": 0.4408957558513734,
+          "flagged": false
+        },
+        {
+          "split": 183,
+          "statistic": 19.745054945054946,
+          "p_asymptotic": 0.5989834969111928,
+          "flagged": false
+        },
+        {
+          "split": 184,
+          "statistic": 9.356532356532355,
+          "p_asymptotic": 0.9912606945014042,
+          "flagged": false
+        },
+        {
+          "split": 185,
+          "statistic": 18.605860805860804,
+          "p_asymptotic": 0.6695237292545768,
+          "flagged": false
+        },
+        {
+          "split": 186,
+          "statistic": 10.036874236874237,
+          "p_asymptotic": 0.9859673217526193,
+          "flagged": false
+        },
+        {
+          "split": 187,
+          "statistic": 14.14041514041514,
+          "p_asymptotic": 0.8964207605155512,
+          "flagged": false
+        },
+        {
+          "split": 188,
+          "statistic": 23.609035409035407,
+          "p_asymptotic": 0.3680513874761886,
+          "flagged": false
+        },
+        {
+          "split": 189,
+          "statistic": 27.16703296703297,
+          "p_asymptotic": 0.2049509441948832,
+          "flagged": false
+        },
+        {
+          "split": 190,
+          "statistic": 14.82173382173382,
+          "p_asymptotic": 0.8697740058207374,
+          "flagged": false
+        },
+        {
+          "split": 191,
+          "statistic": 19.556288156288154,
+          "p_asymptotic": 0.6107731442093818,
+          "flagged": false
+        },
+        {
+          "split": 192,
+          "statistic": 17.064468864468864,
+          "p_asymptotic": 0.7597936199688378,
+          "flagged": false
+        },
+        {
+          "split": 193,
+          "statistic": 24.192918192918192,
+          "p_asymptotic": 0.33719883521743443,
+          "flagged": false
+        },
+        {
+          "split": 194,
+          "statistic": 18.105250305250305,
+          "p_asymptotic": 0.6997301019821509,
+          "flagged": false
+        },
+        {
+          "split": 195,
+          "statistic": 30.665689865689867,
+          "p_asymptotic": 0.10316191746008008,
+          "flagged": false
+        },
+        {
+          "split": 196,
+          "statistic": 15.685225885225885,
+          "p_asymptotic": 0.8311950416866969,
+          "flagged": false
+        },
+        {
+          "split": 197,
+          "statistic": 25.81050061050061,
+          "p_asymptotic": 0.25990706491235954,
+          "flagged": false
+        },
+        {
+          "split": 198,
+          "statistic": 13.567765567765566,
+          "p_asymptotic": 0.9161078448941503,
+          "flagged": false
+        },
+        {
+          "split": 199,
+          "statistic": 21.28571428571428,
+          "p_asymptotic": 0.5031455026737257,
+          "flagged": false
+        }
+      ]
+    }
+  },
+  "limitations": "Composition statistics only: no decoding, reading, key derivation, oracle check, or EC work is attempted. Rare letters can have expected counts below 5, which is why the permutation test on the same statistic is run alongside the asymptotic chi-square test. The calibration exercises the asymptotic flagging rule; the permutation p-value is exact for the same statistic by construction."
+}

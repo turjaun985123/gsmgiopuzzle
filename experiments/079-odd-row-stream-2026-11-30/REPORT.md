@@ -56,3 +56,9 @@ CI checklist for the parent: repo tests pass; A10 + B10/C10/D10/E10/F10 still gr
 - `scripts/`: `g01_parity_stream_census.py`, `g02_odd_row_readings.py`, `g03_even_row_readings.py`, `g04_parity_bifid_readings.py`, `g05_letter_bags.py`, `g06_row_loo.py`, `g07_cell_readings.py`, `g08_key_material.py`, `g09_controls.py`, `g10_oracle_guard_census.py` (10 probes)
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated), `INVESTIGATION_PROGRAM.md` §5 register row (CI still pending)
 - `results/` — empty until CI runs
+
+## CI verdict — Batch 007 (run 46362634775 FAILURE; batch remains OPEN)
+
+Phase 1 failed on **G09's P2 positive control** (all_pass=False; fixture/P1/N1/N2/C0/C1/C2 pass). All G01–G08 readings executed (hits 0; G05 bags_differ=False; G06 expectation_confirmed=False; G01 stream p: full256 even 0.00630, odd 0.06169) but are **INCONCLUSIVE, not negative**, until the controls gate passes. Census phase 2 passed; G10 guard PASS.
+
+**Diagnosis (from this run's artifact, read 2026-12-02):** in the planted payload, **all 16 rows** were flagged signal-carrying (even rows Δ90–106, p at floor), while both negative controls (within-class shuffled, unplanted random) flagged **none**. The machinery is not noisy — the PLANT is at fault: G09 planted the 128 largest letters ascending across ALL odd rows, making the plant *distributed*; a row-LOO delta is large for every row of a distributed two-half plant (removing even rows removes the low-letter contrast). Row-LOO can only localise *concentrated* structure. The P2 assertion ("carrying rows odd-only") is unsatisfiable for that plant shape. Repair = Batch 008 (079 CONTINUE Branch 6): concentrated + cell-shaped plants, G06 instrument review, re-runs under repaired controls.
