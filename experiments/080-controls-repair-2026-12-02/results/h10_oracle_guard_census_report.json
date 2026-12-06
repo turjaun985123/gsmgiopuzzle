@@ -629,7 +629,7 @@
       },
       "h03_cell_plant.py": {
         "status": "CLEAN",
-        "sha256": "59d9b3a7fa0a772a52520a55ddefc8e18a871744db9bd16d161463281c9fac26",
+        "sha256": "792f2b5d34f8e015cae22822c4fc463ac68077ad1dc9758c90a6bec0641f91c5",
         "oracle_import_detected": false,
         "oracle_call_sites": [],
         "oracle_from_imported_names": [],
@@ -677,7 +677,7 @@
       },
       "h09_meta_controls.py": {
         "status": "CLEAN",
-        "sha256": "e8c702ec3438c4c8e880e5585436335ca67daf76b5bbaf5f1c55854081d41aec",
+        "sha256": "76aa17f58833b158a2c5e85f2e2f4fa534983ea9d2257492850ef0aabb4a248c",
         "oracle_import_detected": false,
         "oracle_call_sites": [],
         "oracle_from_imported_names": [],
@@ -1141,13 +1141,13 @@
       "H03": {
         "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present; pinned expectation (see pinned_check)",
         "agent_md_present": true,
-        "agent_md_sha256": "76ee0b2c3aa3cbaa54de99438a22be344cea333c3fdd5f64c04dd24efabcef57",
+        "agent_md_sha256": "a936431d8c863d7e3d126ec0e8a8e1b6b875e6c1e08c2a145b1af6c571f2350a",
         "status": "PRESENT",
         "reports": [
           {
             "file": "h03_cell_plant_report.json",
             "status": "READ",
-            "sha256": "9b768a82e3810fda869224eaf97c07b9bf6909bf3f594ea21d5c22a94b2cdfcf",
+            "sha256": "3aacc5c93e1ef318b59c5659692fee40fa7a4442790efcc73ac3fe2dac7b377b",
             "declared_vs_executed": {
               "applicable": true,
               "declared_keys_checked": [
@@ -1985,11 +1985,198 @@
         "census_basis": "explicit expectations only: presence/readability; within-report declared_counts vs executed_counts equality for keys carried by both; controls.all_pass == True where present",
         "agent_md_present": true,
         "agent_md_sha256": "0105f9bc5eb033940fec238173b333c8451c79b8e0928e246cd570c13baf1ff3",
-        "status": "MISSING",
-        "reports": [],
+        "status": "PRESENT",
+        "reports": [
+          {
+            "file": "h09_meta_controls_report.json",
+            "status": "READ",
+            "sha256": "e754d5da7d5e732b29973ad7578c44e645d94276f8eca4d8cd1fa6a0cb6252b5",
+            "declared_vs_executed": {
+              "applicable": true,
+              "declared_keys_checked": [
+                "address_checks",
+                "asserted_pairs",
+                "bonferroni_alpha_cell",
+                "bonferroni_alpha_row",
+                "cell_censuses",
+                "cell_tests",
+                "cells_per_census",
+                "contrast_tests",
+                "contrast_threshold",
+                "fixture_reproductions",
+                "machinery_controls",
+                "payload_length",
+                "payloads",
+                "permutations_per_census",
+                "recorded_pairs",
+                "row_censuses",
+                "row_tests",
+                "rows_per_census",
+                "selector_classes",
+                "total_permutations"
+              ],
+              "design_only_keys": [
+                "bonferroni_alpha_cell",
+                "bonferroni_alpha_row",
+                "contrast_threshold",
+                "payload_length",
+                "selector_classes"
+              ],
+              "key_checks": {
+                "address_checks": {
+                  "declared": 0,
+                  "executed": 0,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "asserted_pairs": {
+                  "declared": 10,
+                  "executed": 10,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "bonferroni_alpha_cell": {
+                  "declared": 0.00078125,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "bonferroni_alpha_row": {
+                  "declared": 0.003125,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "cell_censuses": {
+                  "declared": 5,
+                  "executed": 5,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "cell_tests": {
+                  "declared": 160,
+                  "executed": 160,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "cells_per_census": {
+                  "declared": 32,
+                  "executed": 32,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "contrast_tests": {
+                  "declared": 5,
+                  "executed": 5,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "contrast_threshold": {
+                  "declared": 0.025,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "fixture_reproductions": {
+                  "declared": 1,
+                  "executed": 1,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "machinery_controls": {
+                  "declared": 4,
+                  "executed": 4,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "payload_length": {
+                  "declared": 256,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "payloads": {
+                  "declared": 5,
+                  "executed": 5,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "permutations_per_census": {
+                  "declared": 10000,
+                  "executed": 10000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "recorded_pairs": {
+                  "declared": 5,
+                  "executed": 5,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "row_censuses": {
+                  "declared": 5,
+                  "executed": 5,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "row_tests": {
+                  "declared": 80,
+                  "executed": 80,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "rows_per_census": {
+                  "declared": 16,
+                  "executed": 16,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                },
+                "selector_classes": {
+                  "declared": 4,
+                  "executed": null,
+                  "executed_key_present": false,
+                  "kind": "design_constant_not_an_execution_counter",
+                  "matched": true
+                },
+                "total_permutations": {
+                  "declared": 100000,
+                  "executed": 100000,
+                  "executed_key_present": true,
+                  "kind": "execution_counter",
+                  "matched": true
+                }
+              },
+              "matched": true
+            },
+            "controls_all_pass": {
+              "applicable": true,
+              "actual": false,
+              "matched": false
+            },
+            "matched": false
+          }
+        ],
         "matched": false,
         "incomplete_reasons": [
-          "H09 report MISSING in results/"
+          "H09 report h09_meta_controls_report.json: controls.all_pass is not True"
         ]
       }
     },
@@ -2026,12 +2213,12 @@
         ]
       }
     },
-    "reports_present": 8,
+    "reports_present": 9,
     "reports_expected": 9,
     "incomplete_reasons": [
       "H03 report h03_cell_plant_report.json: controls.all_pass is not True",
       "H04 report h04_profile_shape_report.json: declared_counts != executed_counts for at least one declared key",
-      "H09 report MISSING in results/"
+      "H09 report h09_meta_controls_report.json: controls.all_pass is not True"
     ],
     "verdict": "INCOMPLETE",
     "verdict_rule": "COMPLETE only if all 9 reports H01-H09 are present and readable, every within-report declared==executed check matches, every present controls.all_pass is True, every pinned field (H01 claims_checked == 6, H02 planted_rows == 2, H03 census_cells == 64, H07 attempts == 144) is found in its own agent's declared field and matched, H01 carries a verdict field, and the oracle guard passes."
@@ -2045,7 +2232,7 @@
     "census_incomplete_reasons": [
       "H03 report h03_cell_plant_report.json: controls.all_pass is not True",
       "H04 report h04_profile_shape_report.json: declared_counts != executed_counts for at least one declared key",
-      "H09 report MISSING in results/"
+      "H09 report h09_meta_controls_report.json: controls.all_pass is not True"
     ],
     "verdict": "INCOMPLETE",
     "verdict_rule": "COMPLETE only if guard=PASS (scan clean and self-tests pass) and the census is COMPLETE."

@@ -79,3 +79,32 @@ parse-checked clean (ast.parse only, no execution). (2) H03 amended
 per agents/H03.md (binding, recorded before the run): plant becomes a
 TRANSPLANT of the real cell letters; A1/N1/N2 assertions unchanged;
 N1b second shuffle added recorded-only. No threshold loosened.
+
+## Fix-round verdict — run 47633418820 FAILURE (results stand; batch CLOSED)
+
+H09 now ran (asserted pairs 8/10). H10 guard PASS; census INCOMPLETE
+by its own rule (it requires every all_pass=True) — reports 9/9, all
+pins matched; the incompleteness records RESULTS, plus one H04
+declared/executed paperwork mismatch (shape verdict unaffected,
+controls_pass=True).
+
+**Instrument map established by this batch (the batch's real output):**
+- Row-LOO + contrast: VALIDATED (H02 concentrated plant all_pass;
+  H09 plant-C pairs pass; all negatives clean, incl. N1b = 0 cells —
+  the earlier N1 floor-p flag did not reproduce).
+- Cell census (F02 pattern): **NOT VALIDATED.** It recovered neither
+  the largest-letters plant (p=0.0029 vs α=0.00078) nor a TRANSPLANT
+  of the real cell's own letters (Δ fell 30.96 → 10.66, p=0.061 in a
+  homogeneous background). Consequence: F02/F03's cell-level flags
+  (col 9 × odd; D × odd) are DOWNGRADED — not established as
+  concentrated structure; the LOO delta of a cell is context-dependent
+  (the background's own order contributes). Column/class-level D04
+  localisation (16-position units, own planted controls passed) is
+  NOT downgraded.
+- H04 shape NONE stands; H05 contrast NOT supported stands.
+
+**Batch 007 closes with the re-run verdicts:** odd-row stream framing
+NOT supported (H05); cell readings + key material hits 0 under valid
+controls (H06/H07). Batch 008 CLOSED. Route: 080 CONTINUE Branch 8 —
+the subset/localisation branch is exhausted; Batch 009 takes the
+order itself as the carrier (081).
