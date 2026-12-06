@@ -1,0 +1,233 @@
+{
+  "agent": "H01",
+  "experiment": "080-controls-repair-2026-12-02",
+  "script": "experiments/080-controls-repair-2026-12-02/scripts/h01_diagnosis_audit.py",
+  "summary": "H01 diagnosis audit: claims a-f reproduced from committed 079 reports; verdict=PLANT_DESIGN_DEFECT",
+  "source_reports": {
+    "g09_controls_report": {
+      "path": "experiments/079-odd-row-stream-2026-11-30/results/g09_controls_report.json",
+      "sha256": "552847a3385fa54113dcb55165e9494a9b29a7b311e58638f0bb41e9e14e91ea"
+    },
+    "g06_row_loo_report": {
+      "path": "experiments/079-odd-row-stream-2026-11-30/results/g06_row_loo_report.json",
+      "sha256": "ea7d1138c74df066f02116093996eb34b9b103f9ca79682f1a394e124b3d41f2"
+    }
+  },
+  "diagnosis_basis": "diagnosis derived from committed CI artifacts of Experiment 079; this probe re-checks the numbers in CI",
+  "declared_counts": {
+    "source_reports": 2,
+    "claims": 6,
+    "claim_ids": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "tolerance_relative": 1e-06,
+    "address_checks": 0,
+    "hits": 0
+  },
+  "executed_counts": {
+    "source_reports": 2,
+    "claims": 6,
+    "claims_passed": 6,
+    "numeric_comparisons": 25,
+    "address_checks": 0,
+    "hits": 0
+  },
+  "claims": [
+    {
+      "claim": "a",
+      "description": "planted full statistic vs real full256 statistic",
+      "expected": {
+        "planted_full_statistic": 1553.908669108669,
+        "real_full256_statistic": 414.9997557997558,
+        "ratio_approx": 3.74
+      },
+      "observed": {
+        "planted_full_statistic": 1553.908669108669,
+        "real_full256_statistic": 414.9997557997558,
+        "ratio": 3.7443604421262733
+      },
+      "pass": true
+    },
+    {
+      "claim": "b",
+      "description": "planted census flags all 16 rows; delta ranges by parity",
+      "expected": {
+        "signal_carrying_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "even_delta_range": [
+          81.36,
+          129.31
+        ],
+        "odd_delta_range": [
+          70.12,
+          314.62
+        ],
+        "p2_pass": false
+      },
+      "observed": {
+        "signal_carrying_rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "even_delta_range": [
+          81.36101333307192,
+          129.3080173094877
+        ],
+        "odd_delta_range": [
+          70.11929181929167,
+          314.6192918192919
+        ],
+        "p2_pass": false
+      },
+      "pass": true
+    },
+    {
+      "claim": "c",
+      "description": "N1 and N2 negative controls flag 0 rows and 0 streams",
+      "expected": {
+        "n1_flagged_rows": 0,
+        "n1_flagged_streams": 0,
+        "n2_flagged_rows": 0,
+        "n2_flagged_streams": 0,
+        "n2_seed": 20261202
+      },
+      "observed": {
+        "n1_flagged_rows": 0,
+        "n1_streams_flagged": [
+          false,
+          false
+        ],
+        "n2_flagged_rows": 0,
+        "n2_streams_flagged": [
+          false,
+          false
+        ],
+        "n2_seed": 20261202
+      },
+      "pass": true
+    },
+    {
+      "claim": "d",
+      "description": "P1 passed: odd stream flagged, even stream clean at 0.01",
+      "expected": {
+        "p1_pass": true,
+        "odd_stream_p": 9.999e-05,
+        "odd_stream_flagged": true,
+        "even_stream_p": 0.0276,
+        "even_stream_flagged": false,
+        "flag_threshold": 0.01
+      },
+      "observed": {
+        "p1_pass": true,
+        "odd_stream_p": 9.999000099990002e-05,
+        "odd_stream_flagged": true,
+        "even_stream_p": 0.027597240275972403,
+        "even_stream_flagged": false,
+        "flag_threshold": 0.01
+      },
+      "pass": true
+    },
+    {
+      "claim": "e",
+      "description": "expected false positives 0.05 at alpha 0.003125, yet 16/16 flagged",
+      "expected": {
+        "expected_false_positive_rows_per_census": 0.05,
+        "bonferroni_alpha": 0.003125,
+        "flagged_rows": 16,
+        "rows_per_census": 16
+      },
+      "observed": {
+        "expected_false_positive_rows_per_census": 0.05,
+        "bonferroni_alpha": 0.003125,
+        "flagged_rows": 16,
+        "rows_per_census": 16
+      },
+      "pass": true
+    },
+    {
+      "claim": "f",
+      "description": "real payload (G06) flags only 3 sparse rows, max delta ~59.4",
+      "expected": {
+        "signal_carrying_rows": [
+          [
+            "full256",
+            12
+          ],
+          [
+            "after_Z",
+            7
+          ],
+          [
+            "after_Z",
+            12
+          ]
+        ],
+        "max_signal_delta_approx": 59.4
+      },
+      "observed": {
+        "signal_carrying_rows": [
+          [
+            "full256",
+            12
+          ],
+          [
+            "after_Z",
+            7
+          ],
+          [
+            "after_Z",
+            12
+          ]
+        ],
+        "max_signal_delta": 59.39577660901182
+      },
+      "pass": true
+    }
+  ],
+  "machinery_controls": {
+    "c1_fast_exact_equivalence_pass": true,
+    "c1_max_abs_diff_exact_vs_fast": 4.547473508864641e-13,
+    "negatives_flagged_anything": false,
+    "machinery_defect_evidence": false
+  },
+  "controls": {
+    "all_pass": true
+  },
+  "hits": [],
+  "verdict": "PLANT_DESIGN_DEFECT"
+}

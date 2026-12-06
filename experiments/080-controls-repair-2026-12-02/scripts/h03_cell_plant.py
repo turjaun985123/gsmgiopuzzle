@@ -19,8 +19,11 @@ agents/H03.md BEFORE this script was written; binding, no tuning):
     with the REAL aligned selector kept.
   * ONLY the column 9 x odd rows cell -- the 8 original indices
     with index // 16 odd and index % 16 == 9, i.e.
-    25, 57, 89, 121, 153, 185, 217, 249 -- receives the 8 largest
-    bag letters in ascending order (last 8 of the sorted bag,
+    25, 57, 89, 121, 153, 185, 217, 249 -- receives the REAL
+    payload's letters at those exact positions, in real order
+    (transplant plant, fix-round amendment in agents/H03.md;
+    the original 8-largest-letters plant was too weak: p=0.0029
+    vs alpha 0.00078125 in run 46833052026),
     assigned in increasing index order).
   * All other 248 positions receive the remaining letters from the
     SAME seeded bag-shuffle (homogeneous): the base shuffle after
@@ -59,7 +62,7 @@ TESTS:
       C1 fast/exact equivalence < 1e-8 over every observed full
       and LOO delta in all censuses; C2 construction integrity
       (bag preserved everywhere, N1 also preserves per-class bags,
-      cell positions carry exactly the declared ascending slice,
+      cell positions carry exactly the transplanted real cell letters,
       non-cell multiset == base shuffle minus that slice).
 
 controls.all_pass folds (1), (3), (4) plus fixture/equivalence;
@@ -91,6 +94,7 @@ OUT = EXP_DIR / "results" / "h03_cell_plant_report.json"
 
 SEED = 20261210
 N2_SEED = 20261211
+N1B_SEED = 20261212
 PERMUTATIONS = 10_000
 ABS_TOL = 1e-6
 FAST_TOL = 1e-8
@@ -589,10 +593,11 @@ def main() -> int:
     base_preserves_bag = bool(Counter(base_text) == Counter(payload))
 
     # ---- Plant (binding parameters, agents/H03.md): the cell
-    # ---- positions receive the 8 largest bag letters ascending;
+    # ---- positions receive the real payload's own cell letters
+    # ---- (transplant; fix-round amendment, agents/H03.md);
     # ---- the other 248 positions receive the remaining letters
     # ---- in base-shuffle order after stable removal of the slice.
-    plant_slice_vals = sorted(int(v) for v in vals_all)[-PLANTED_SIZE:]
+    plant_slice_vals = [int(v) for v in vals_all[CELL_POSITIONS]]
     plant_letters = "".join(alphabet[v] for v in plant_slice_vals)
     plant_counts = dict(sorted(Counter(plant_letters).items()))
     non_cell_positions = [
@@ -643,7 +648,7 @@ def main() -> int:
         base_preserves_bag
         and Counter(planted_text) == Counter(payload)
         and [int(v) for v in planted_vals[CELL_POSITIONS]] == plant_slice_vals
-        and plant_slice_vals == sorted(plant_slice_vals)
+        and plant_slice_vals == [int(v) for v in vals_all[CELL_POSITIONS]]
         and Counter(int(v) for v in planted_vals[non_cell_positions])
         == Counter(remaining)
         and n1_preserves_bag
@@ -662,13 +667,25 @@ def main() -> int:
         n2_vals, sels_all, masks, indices, alphabet
     )
 
+    # ---- N1b payload (RECORDED ONLY, fix-round amendment): a
+    # ---- second within-class shuffle of the planted payload,
+    # ---- seed 20261212, diagnosing the N1 floor-p flag.
+    n1b_vals = planted_vals.copy()
+    n1b_rng = np.random.default_rng(N1B_SEED)
+    for k in range(N_SELECTOR_CLASSES):
+        positions = np.flatnonzero(sels_all == k)
+        n1b_vals[positions] = n1b_rng.permutation(planted_vals[positions])
+    n1b_cells, n1b_signal, n1b_objects, diff_n1b = cell_census(
+        n1b_vals, sels_all, masks, indices, alphabet
+    )
+
     # ---- Row-LOO on the planted payload (recorded, NOT asserted) -
     row_loo, diff_row_loo = row_loo_census(
         planted_vals, rows_all, sels_all, n_letters
     )
 
     # ---- C1: fast/exact equivalence over all censuses ------------
-    max_diff = max(diff_planted, diff_n1, diff_n2, diff_row_loo)
+    max_diff = max(diff_planted, diff_n1, diff_n2, diff_n1b, diff_row_loo)
     c1_pass = bool(max_diff < FAST_TOL)
 
     # ---- Assertions ------------------------------------------------
@@ -717,6 +734,13 @@ def main() -> int:
         },
         "assertions": assertions,
         "row_loo_observation_asserted": False,
+        "N1b_second_within_class_shuffle_RECORDED_ONLY": {
+            "asserted": False,
+            "seed": N1B_SEED,
+            "n_signal_carrying_cells": len(n1b_signal),
+            "signal_carrying_cells": n1b_signal,
+            "census_cells": len(n1b_cells),
+        },
         "C0_statistic_fixture": {
             "pass": c0_pass,
             "fixture": "values [0,0,1,1], groups [0,0,1,1], classes 2",
@@ -738,8 +762,9 @@ def main() -> int:
                 [int(v) for v in planted_vals[CELL_POSITIONS]]
                 == plant_slice_vals
             ),
-            "plant_slice_is_ascending": bool(
-                plant_slice_vals == sorted(plant_slice_vals)
+            "plant_slice_equals_real_cell_letters": bool(
+                plant_slice_vals
+                == [int(v) for v in vals_all[CELL_POSITIONS]]
             ),
             "non_cell_multiset_is_shuffle_minus_slice": bool(
                 Counter(int(v) for v in planted_vals[non_cell_positions])
@@ -810,8 +835,9 @@ def main() -> int:
             plant_form=(
                 "only the column 9 x odd rows cell (8 positions: "
                 "original indices with index//16 odd and "
-                "index%16 == 9) receives the 8 largest letters of "
-                "the real full256 letter bag in ascending order; "
+                "index%16 == 9) receives the real payload's letters "
+                "at those exact positions, in real order (transplant "
+                "plant, fix-round amendment); "
                 "all other 248 positions receive the remaining "
                 "letters from the same seeded bag-shuffle "
                 "(homogeneous: base shuffle after stable removal "

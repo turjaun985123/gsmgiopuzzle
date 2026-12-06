@@ -1,0 +1,1209 @@
+{
+  "agent": "H06",
+  "experiment": "080-controls-repair-2026-12-02",
+  "script": "experiments/080-controls-repair-2026-12-02/scripts/h06_cell_readings.py",
+  "rerun_of": "G07 (experiments/079-odd-row-stream-2026-11-30/scripts/g07_cell_readings.py), standalone cells S1/S2/S3 only, plus the new joint interleave S4; G07 unions U1/U2/U3 not re-run",
+  "summary": "H06 cell-readings (G07 re-run, repaired controls): sets=4 sizes S1=8 S2=25 S3=3 S4=33 streams=8/8 word_checks=72 gate_passes=0 gate_verdicts=0 (all sets < 128 chars, scores recorded only) materials=16/16 valid=16 address_checks=64 hits=0 controls_pass=True -> experiments/080-controls-repair-2026-12-02/results/h06_cell_readings_report.json",
+  "declared_counts": {
+    "sets": 4,
+    "directions_per_set": 2,
+    "streams": 8,
+    "gate_evaluations": 8,
+    "gate_verdicts_applicable": 0,
+    "words_per_stream": 9,
+    "word_checks": 72,
+    "hashed_materials_per_stream": 2,
+    "raw32_material_streams": 0,
+    "oracle_material_evaluations": 16,
+    "serializations_per_valid_material": 2,
+    "targets": 2,
+    "max_address_target_comparisons": 64,
+    "expected_sizes": {
+      "S1": 8,
+      "S2": 25,
+      "S3": 3,
+      "S4": 33
+    }
+  },
+  "executed_counts": {
+    "sets": 4,
+    "set_sizes": {
+      "S1": 8,
+      "S2": 25,
+      "S3": 3,
+      "S4": 33
+    },
+    "streams": 8,
+    "gate_evaluations": 8,
+    "gate_passes_scoring_half": 0,
+    "gate_verdicts_applicable": 0,
+    "word_checks": 72,
+    "word_match_counts": {
+      "none": 72
+    },
+    "oracle_material_evaluations": 16,
+    "valid_scalar_materials": 16,
+    "address_checks": 64,
+    "hits": 0
+  },
+  "controls": {
+    "oracle_self_check": {
+      "all_pass": true,
+      "address_vectors_pass": 2,
+      "address_vectors_total": 2,
+      "pubkey_x_vectors_pass": 2,
+      "pubkey_x_vectors_total": 2,
+      "cross_checks_agree": 3,
+      "cross_checks_total": 3,
+      "pass": true
+    },
+    "known_test_material_derivation": {
+      "test_material_length": 32,
+      "test_material_sha256": "933460d1930ef5d22d581a6504802c98419d9dc3c9a62631ca9f5fe8c959a05d",
+      "digest_valid_scalar": true,
+      "derived_without_error": true,
+      "addresses_sha256": {
+        "compressed": "42d0d00a542b75595823c64a9f41055a0901dedf080fc1a2f9265c4b90917dce",
+        "uncompressed": "ca8cbc4527682492e395694c84fbeaff8c4c4291e172f4d83facd0456f200323"
+      },
+      "pass": true
+    },
+    "extraction_cross_check": {
+      "census_expected_sizes": {
+        "S1_from_F02_full256_col9_odd": 8,
+        "S2_from_F03_after_Z_classD_odd": 25,
+        "S3_from_F03_full256_classB_col9_odd": 3,
+        "degenerate_after_Z_classB_col9_odd": 2,
+        "degenerate_full256_classB_col6_odd": 1
+      },
+      "checks": {
+        "census_S1_matches_declared": true,
+        "census_S2_matches_declared": true,
+        "census_S3_matches_declared": true,
+        "degenerate_cells_are_at_most_2": true,
+        "size_S1": true,
+        "size_S2": true,
+        "size_S3": true,
+        "size_S4": true,
+        "S3_subset_of_S1": true,
+        "S4_bag_equals_S1_plus_S2": true,
+        "S4_entries_are_position_sorted": true
+      },
+      "pass": true
+    },
+    "planted_plaintext_gate": {
+      "sentence_scored_length": 141,
+      "sentence_sha256": "f67c32c56d62d22b84c959e9c254fb7032384e91bbf7f2aaca8205bd4de4beeb",
+      "structured_score": {
+        "scored_length": 141,
+        "covered_chars": 133,
+        "coverage": 0.9432624113475178,
+        "max_char_fraction": 0.16312056737588654,
+        "threshold_coverage": 0.65,
+        "threshold_min_length": 128,
+        "passes_scoring_half_only": true,
+        "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+      },
+      "pass": true
+    },
+    "planted_word_match": {
+      "pair": [
+        "LISTEN",
+        "SILENT"
+      ],
+      "match_type_found": "anagram",
+      "companion_exact": "exact",
+      "companion_none": "none",
+      "pass": true
+    },
+    "planted_cell_set_recovery": {
+      "construction": "synthetic sets of the same sizes (8/25/3) on the real extracted positions; syn S1 carries 'TAKEKEYS', syn S2 carries 'THESEEDISPLANTED' + 9 x 'X', syn S3 carries 'KEY' (public test strings); syn S4 built only by the production interleave_entries",
+      "synthetic_streams": {
+        "S1": {
+          "length": 8,
+          "sha256": "6709ac8b31bc81a727f43f7b24340f560b92ed15e834c4d917ee3f2d0e96c27a"
+        },
+        "S2": {
+          "length": 25,
+          "sha256": "7a8408e4521d5484ba66278338b3981c33658479109b158009ee3df5f50e6d9a"
+        },
+        "S3": {
+          "length": 3,
+          "sha256": "5ca24005b740717ba4f3f6bc48a230700e68c2a4b11ecedb96f169f4efaf1f21",
+          "a1z26_digit_string": "11525"
+        },
+        "S4": {
+          "length": 33,
+          "sha256": "4488bed054cdab5f2f3ef819bcf0ca37dadcbe2a5f6e31b9b087d0715a319a03"
+        }
+      },
+      "planted_word_match_syn_S2": "subset-bag",
+      "planted_word_match_syn_S4": "subset-bag",
+      "criteria": {
+        "syn_S2_recovers_planted_word_subset_bag": true,
+        "syn_S4_recovers_planted_word_subset_bag": true,
+        "syn_S4_length_33_and_bag_identity": true,
+        "syn_S3_a1z26_equals_11525": true,
+        "syn_S2_reversed_sha256_matches": true,
+        "interleave_unit_ABCD_with_S1_first_at_shared_index": true
+      },
+      "pass": true
+    },
+    "all_pass": true
+  },
+  "hits": [],
+  "targets": [
+    "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "17ucy1K9ZUAaoY6JVtM932W9jUp5LXfyHa"
+  ],
+  "words": [
+    "BTCSEED",
+    "SHAKMODEST",
+    "THESEEDISPLANTED",
+    "CAUSALITY",
+    "PRIVATEKEY",
+    "TAKETHEPRIVATEKEY",
+    "YINYANG",
+    "MATRIXSUMLIST",
+    "LASTWORDSBEFOREARCHICHOICE"
+  ],
+  "extraction": {
+    "source": "experiments/072-prime-bit-selector-2026-10-14/order_report.json (payload + selector)",
+    "construction": "re-derived independently in-script; original indices never reset (row = original index // 16, column = original index % 16, row parity = row % 2, class = aligned selector symbol); after_Z = positions after the sole Z; sets in original-index order: S1 col 9 x odd rows full256, S2 class D x odd rows after_Z, S3 class B x col 9 x odd rows full256; S4 = binding interleave of S1 and S2 (below)",
+    "census": {
+      "z_index": 44,
+      "s1_s2_overlap_positions": [
+        185
+      ],
+      "s1_s2_overlap_count": 1,
+      "sets": {
+        "S1": {
+          "length": 8,
+          "positions_count": 8,
+          "distinct_positions_count": 8,
+          "first_position": 25,
+          "last_position": 249,
+          "sha256": "862d84c6bbd6fbf323c5d2aca3f0438c976c3757ea3600dc8c3995b7cf204442"
+        },
+        "S2": {
+          "length": 25,
+          "positions_count": 25,
+          "distinct_positions_count": 25,
+          "first_position": 48,
+          "last_position": 254,
+          "sha256": "a5016cdff4d6218454e8a93b549642346f133cdbf1bd5a94addd94a7a5cd172b"
+        },
+        "S3": {
+          "length": 3,
+          "positions_count": 3,
+          "distinct_positions_count": 3,
+          "first_position": 25,
+          "last_position": 121,
+          "sha256": "fd9aa5c76b5318cab09597135beee86540820e0df434ea54a114bfa95f82c7b8"
+        },
+        "S4": {
+          "length": 33,
+          "positions_count": 33,
+          "distinct_positions_count": 32,
+          "first_position": 25,
+          "last_position": 254,
+          "sha256": "9f4592b248be88ee1af816195c3cbfd00ac755252b8bcc693f3cf18d3375b892"
+        }
+      }
+    },
+    "s4_merged_entries": [
+      {
+        "position": 25,
+        "source": "S1"
+      },
+      {
+        "position": 48,
+        "source": "S2"
+      },
+      {
+        "position": 50,
+        "source": "S2"
+      },
+      {
+        "position": 57,
+        "source": "S1"
+      },
+      {
+        "position": 86,
+        "source": "S2"
+      },
+      {
+        "position": 89,
+        "source": "S1"
+      },
+      {
+        "position": 116,
+        "source": "S2"
+      },
+      {
+        "position": 121,
+        "source": "S1"
+      },
+      {
+        "position": 144,
+        "source": "S2"
+      },
+      {
+        "position": 145,
+        "source": "S2"
+      },
+      {
+        "position": 146,
+        "source": "S2"
+      },
+      {
+        "position": 150,
+        "source": "S2"
+      },
+      {
+        "position": 153,
+        "source": "S1"
+      },
+      {
+        "position": 156,
+        "source": "S2"
+      },
+      {
+        "position": 178,
+        "source": "S2"
+      },
+      {
+        "position": 181,
+        "source": "S2"
+      },
+      {
+        "position": 183,
+        "source": "S2"
+      },
+      {
+        "position": 185,
+        "source": "S1"
+      },
+      {
+        "position": 185,
+        "source": "S2"
+      },
+      {
+        "position": 209,
+        "source": "S2"
+      },
+      {
+        "position": 211,
+        "source": "S2"
+      },
+      {
+        "position": 217,
+        "source": "S1"
+      },
+      {
+        "position": 219,
+        "source": "S2"
+      },
+      {
+        "position": 240,
+        "source": "S2"
+      },
+      {
+        "position": 241,
+        "source": "S2"
+      },
+      {
+        "position": 242,
+        "source": "S2"
+      },
+      {
+        "position": 244,
+        "source": "S2"
+      },
+      {
+        "position": 246,
+        "source": "S2"
+      },
+      {
+        "position": 249,
+        "source": "S1"
+      },
+      {
+        "position": 251,
+        "source": "S2"
+      },
+      {
+        "position": 252,
+        "source": "S2"
+      },
+      {
+        "position": 253,
+        "source": "S2"
+      },
+      {
+        "position": 254,
+        "source": "S2"
+      }
+    ],
+    "expected_sizes_asserted": {
+      "S1": 8,
+      "S2": 25,
+      "S3": 3,
+      "S4": 33
+    },
+    "census_cross_check_sources": [
+      "experiments/078-parity-residues-2026-11-30/results/f02_column_parity_census_report.json",
+      "experiments/078-parity-residues-2026-11-30/results/f03_class_parity_census_report.json"
+    ]
+  },
+  "interleave_rule": "BINDING (agents/H06.md, stated before execution): position-order multiset merge of S1 and S2 entries by original payload index, ascending; a position in both sets emits its letter twice (once per membership); at a shared index the S1 entry precedes the S2 entry. S4 length is therefore exactly 8 + 25 = 33 and its letter bag is Counter(S1) + Counter(S2).",
+  "streams": [
+    {
+      "set": "S1",
+      "definition": "column 9 x odd rows (row = original index // 16, parity = row % 2), all selector classes",
+      "object": "full256",
+      "source_cell": "F02 signal cell (full256, column 9, odd): 8 positions, delta 30.96, p = 0.0002",
+      "direction": "forward",
+      "length": 8,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "862d84c6bbd6fbf323c5d2aca3f0438c976c3757ea3600dc8c3995b7cf204442",
+      "letter_bag": {
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "L": 1,
+        "N": 1,
+        "P": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 13,
+      "a1z26_digit_string_sha256": "fd7873aa384198509c9bfe37bc7a5ead15b3eb40d2e7a8a63e50ca786bfcf2cb",
+      "gate": {
+        "structured_score": {
+          "scored_length": 8,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.125,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 8 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "dabccd38b51ee9cfa9d6f1cdec4e750a01786908557191b43e4a485bdffc0149",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "cf1c18111f64c09249ebefbbb69c220190bbd340ac58e52018f31b217d091357",
+            "uncompressed": "4f79703910f8a55f236088187cfb9bcec7a01accb6593c3c28e3b5d227f75fdf"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "c28400b1e493a3b1b315c96c4ef6dfb25b46c13f6f049eba0793937618731e79",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "bca128190a949a41f4e1127e6cb3cf507783d589d480e9985be0c5a5b012f064",
+            "uncompressed": "fbbea8cbf70104763e7dbddef333fd5a853ccb92fa56660da5e611d1f8f02f70"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S1",
+      "definition": "column 9 x odd rows (row = original index // 16, parity = row % 2), all selector classes",
+      "object": "full256",
+      "source_cell": "F02 signal cell (full256, column 9, odd): 8 positions, delta 30.96, p = 0.0002",
+      "direction": "reversed",
+      "length": 8,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "a914ede73265af67cd79f395cf66f00ce5fd221f6cb2d9b5712ecff332e9a829",
+      "letter_bag": {
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "L": 1,
+        "N": 1,
+        "P": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 13,
+      "a1z26_digit_string_sha256": "5d4377e0a280856896120889fb40a970b0ad7f8be38e52420116371985384648",
+      "gate": {
+        "structured_score": {
+          "scored_length": 8,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.125,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 8 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "a03eb8211b6a10be657ab9d8aa4b9c91f593468dec0a89b08ffac60824902b10",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "93f04e4d55a13e7b20c5fffc5da75435b46ce103403f60d1bf0e32311bbf1e89",
+            "uncompressed": "12a978a1202e3a14a80130250ebb533e89ad2ac5b91d4113a7e305851cc3bd91"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "8a12984775e6d4a28f23cff6cfdec5953563679c2c783751d3042cd92b2a46d4",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "25018c589458372a114228742068d4c11e71c06848169cf900027e80b3d69625",
+            "uncompressed": "e8f586122fabe7791850fea5a6ef9a3a8129ced4f296e31bd455c0f3d9e44298"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S2",
+      "definition": "selector class D x odd rows",
+      "object": "after_Z",
+      "source_cell": "F03 signal cell (after_Z, class D, odd): 25 positions, delta 37.5",
+      "direction": "forward",
+      "length": 25,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "a5016cdff4d6218454e8a93b549642346f133cdbf1bd5a94addd94a7a5cd172b",
+      "letter_bag": {
+        "A": 1,
+        "B": 1,
+        "D": 1,
+        "E": 2,
+        "F": 1,
+        "G": 2,
+        "H": 2,
+        "K": 1,
+        "M": 1,
+        "N": 4,
+        "P": 1,
+        "R": 1,
+        "T": 1,
+        "U": 1,
+        "V": 1,
+        "W": 2,
+        "X": 1,
+        "Y": 1
+      },
+      "a1z26_digit_string_length": 40,
+      "a1z26_digit_string_sha256": "ed5ce40b5cc44380ac962794019c5e92f437dec19288862fcdcff974ba9d9e0e",
+      "gate": {
+        "structured_score": {
+          "scored_length": 25,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.16,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 25 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "e76265ae8eede63e74c842ada538bde45df590e9d09ccca293acefc46dcc0985",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "7a49b0c6a31b4562b43e99ef91c6a244224049da425d2391308431b4704cd67f",
+            "uncompressed": "b0cd5422a79389ba73fe91e8cca33ceee8ee7b7d116bb39471e4a6e7552aa7df"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "8ad81c5b1d48aa4e88e117435e0f2c4a35d2867e479771fa5b8b5819894d4e16",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "2ff5e1b0311e36b6124cfe070bd7d0757b600e3609ed3847f801afddd93fc63b",
+            "uncompressed": "2bb671df8e34566a65fd802f44ae13e4b00140e16629cb557049e4946b8e7d73"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S2",
+      "definition": "selector class D x odd rows",
+      "object": "after_Z",
+      "source_cell": "F03 signal cell (after_Z, class D, odd): 25 positions, delta 37.5",
+      "direction": "reversed",
+      "length": 25,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "544f15c66b851511985f4c0e64e2750edf99d4f46a14a7d6fd75fd61591d1f33",
+      "letter_bag": {
+        "A": 1,
+        "B": 1,
+        "D": 1,
+        "E": 2,
+        "F": 1,
+        "G": 2,
+        "H": 2,
+        "K": 1,
+        "M": 1,
+        "N": 4,
+        "P": 1,
+        "R": 1,
+        "T": 1,
+        "U": 1,
+        "V": 1,
+        "W": 2,
+        "X": 1,
+        "Y": 1
+      },
+      "a1z26_digit_string_length": 40,
+      "a1z26_digit_string_sha256": "339f858d3e31e5ee7e29a57af5ddc5f7054cfa54c2fea960ef8a674c430566da",
+      "gate": {
+        "structured_score": {
+          "scored_length": 25,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.16,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 25 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "a4864a2ba14be35b97e30568fa5e3459263791f082dc4002c828e6b02ec6c6fd",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "03f5d82f7ec731aec33306f28f2861631522dd98786d2816854d2d4852b3026a",
+            "uncompressed": "d43ea66cfd97daf67340436a6b0511c11d52ece04fd61dd80af6c87c369dfd68"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "5d150809136559f9605656eba18b98546e9167d49383d0b495fcc40cf8e3c8fc",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "65c4202aefa7dffaebe70d0eb0b8647d11518b1753017ff1f488f1ce3b45b5c5",
+            "uncompressed": "1a4947003f80a65236f19b3ccdd5c231c21dfdc6c42e85c9bd955b266ac1b74c"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S3",
+      "definition": "selector class B x column 9 x odd rows",
+      "object": "full256",
+      "source_cell": "F03 signal cell (full256, class B, column 9, odd): 3 positions",
+      "direction": "forward",
+      "length": 3,
+      "sub_evidence": true,
+      "evidence_note": "S3 standalone readings are recorded but flagged sub-evidence; never standalone-decisive (079 degenerate-unit rule, as in G07).",
+      "stream_sha256": "fd9aa5c76b5318cab09597135beee86540820e0df434ea54a114bfa95f82c7b8",
+      "letter_bag": {
+        "D": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 5,
+      "a1z26_digit_string_sha256": "fe1516a549fd3d15e783933ba6e0e717716ed98193ed8a75aad3db356b3aebf2",
+      "gate": {
+        "structured_score": {
+          "scored_length": 3,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.3333333333333333,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 3 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "dd22f828190d40b13d4631a5f45f1f128bdb364e441723e2af9567aeba00beca",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "834750edd5a213fa4eb63d5741d20ad7ea0c1250f086f8a90a491a3ecd911601",
+            "uncompressed": "05f636381bd84501a6c83f104591a6b990001441a9e52fd14b7fba159d19ffd2"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "1502fe0e6237417e113baf76e6faab21ebf5dd247892966760da747693084936",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "ca460a6a9a096e3e8fe6403ede4378b6e808931269a1b234e2cdd2c1fe523217",
+            "uncompressed": "9e585fa8f651c6b84a30bdf217c0901f06c6914bd2ad0eecfe4ef052384f48a4"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S3",
+      "definition": "selector class B x column 9 x odd rows",
+      "object": "full256",
+      "source_cell": "F03 signal cell (full256, class B, column 9, odd): 3 positions",
+      "direction": "reversed",
+      "length": 3,
+      "sub_evidence": true,
+      "evidence_note": "S3 standalone readings are recorded but flagged sub-evidence; never standalone-decisive (079 degenerate-unit rule, as in G07).",
+      "stream_sha256": "86eb9be4dfb4780ed16d46efa0a63cde67b03d2e82734248ef19aeea740c67eb",
+      "letter_bag": {
+        "D": 1,
+        "V": 1,
+        "W": 1
+      },
+      "a1z26_digit_string_length": 5,
+      "a1z26_digit_string_sha256": "6e60b6a0c6666b22e05ccdbeca955404d522cb07ced7dc31a844527ed675f364",
+      "gate": {
+        "structured_score": {
+          "scored_length": 3,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.3333333333333333,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 3 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "ee08e49fb0800358b102a352a7a500251943182b02a84994ff5183fbcf187d08",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "a620fcd5bd1efb0b295d07b7e4330fc89ab387fbd6e90868f7af4422955b695d",
+            "uncompressed": "4bdf041f64ca9f75513cb2a485b2ecab4fb54b67bce71d2c4079c5eb8ffdb484"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "aa30738a2d416c9f136be2640f491866d7f0771544dd7faa7e8c0d2dea8eac1a",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "5525a7c1dad29a74b92419a59f7e3bccce06930c0f30d141bf8651410a09255a",
+            "uncompressed": "78b7dfe861e81238bb65c66bb9c321a560c646d1ae07a6d2d6c74c9676a7a5d0"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S4",
+      "definition": "joint interleave of S1 and S2: position-order multiset merge of the two sets' entries by original payload index (S1 entry before S2 entry at a shared index; shared positions emit their letter twice) -- binding rule in agents/H06.md",
+      "object": "mixed (S1 from full256, S2 from after_Z)",
+      "source_cell": "NEW in Batch 008 (PROTOCOL H06 row); built from the F02/F03 cells S1 and S2 only",
+      "direction": "forward",
+      "length": 33,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "9f4592b248be88ee1af816195c3cbfd00ac755252b8bcc693f3cf18d3375b892",
+      "letter_bag": {
+        "A": 1,
+        "B": 1,
+        "D": 2,
+        "E": 3,
+        "F": 2,
+        "G": 2,
+        "H": 2,
+        "K": 1,
+        "L": 1,
+        "M": 1,
+        "N": 5,
+        "P": 2,
+        "R": 1,
+        "T": 1,
+        "U": 1,
+        "V": 2,
+        "W": 3,
+        "X": 1,
+        "Y": 1
+      },
+      "a1z26_digit_string_length": 53,
+      "a1z26_digit_string_sha256": "b35a50f0e9f2c8a1e65aa39d8a37c08be19393d2838b2216742cd9da905af1b1",
+      "gate": {
+        "structured_score": {
+          "scored_length": 33,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.15151515151515152,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 33 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "7c7d218392005c87ae64bddec27892c18b4741e5775799ab905cb980a4bfc332",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "351bd1dbcd6c17a106dac6256ac3570e4707868cda2a2103ab7665d1adcf1c9b",
+            "uncompressed": "29f3d6fe15d88bc4d25e26980cdaf965b9beb66c06b2955ae10b2d0071a17170"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "61519e298f5d498c5caa9e6cfac03e9afbf70a0d74ed3d60222e1701a1ebe570",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "628c5f1b9954d92745e11c454823a48ff0973a0dc6ace9c048cf6650ced2fc9d",
+            "uncompressed": "9dda7a690bec0b4ef1411d48d7255282b755ea36b4722c5170462641fd02767d"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    },
+    {
+      "set": "S4",
+      "definition": "joint interleave of S1 and S2: position-order multiset merge of the two sets' entries by original payload index (S1 entry before S2 entry at a shared index; shared positions emit their letter twice) -- binding rule in agents/H06.md",
+      "object": "mixed (S1 from full256, S2 from after_Z)",
+      "source_cell": "NEW in Batch 008 (PROTOCOL H06 row); built from the F02/F03 cells S1 and S2 only",
+      "direction": "reversed",
+      "length": 33,
+      "sub_evidence": false,
+      "evidence_note": null,
+      "stream_sha256": "8455226215003d4dcc82b066ce3e6ea55f2b641ab3a6ffb11394583d81eae7ac",
+      "letter_bag": {
+        "A": 1,
+        "B": 1,
+        "D": 2,
+        "E": 3,
+        "F": 2,
+        "G": 2,
+        "H": 2,
+        "K": 1,
+        "L": 1,
+        "M": 1,
+        "N": 5,
+        "P": 2,
+        "R": 1,
+        "T": 1,
+        "U": 1,
+        "V": 2,
+        "W": 3,
+        "X": 1,
+        "Y": 1
+      },
+      "a1z26_digit_string_length": 53,
+      "a1z26_digit_string_sha256": "2ee2fdd5adcb26857fe6243aee3cf67c79b3ffdc610491e557f5c3fb706bb957",
+      "gate": {
+        "structured_score": {
+          "scored_length": 33,
+          "covered_chars": 0,
+          "coverage": 0.0,
+          "max_char_fraction": 0.15151515151515152,
+          "threshold_coverage": 0.65,
+          "threshold_min_length": 128,
+          "passes_scoring_half_only": false,
+          "note": "Scoring half only. Full plaintext gate also requires the shuffle-max condition and planted/inverse pass (A09.md d)."
+        },
+        "gate_pass_scoring_half": false,
+        "gate_verdict_applicable": false,
+        "verdict_note": "Recorded score only: scored length 33 < 128, so no A09 gate verdict is issued for this stream (this holds for every H06 set; the largest, S4, has 33 letters)."
+      },
+      "word_checks": [
+        {
+          "word": "BTCSEED",
+          "match_type": "none"
+        },
+        {
+          "word": "SHAKMODEST",
+          "match_type": "none"
+        },
+        {
+          "word": "THESEEDISPLANTED",
+          "match_type": "none"
+        },
+        {
+          "word": "CAUSALITY",
+          "match_type": "none"
+        },
+        {
+          "word": "PRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "TAKETHEPRIVATEKEY",
+          "match_type": "none"
+        },
+        {
+          "word": "YINYANG",
+          "match_type": "none"
+        },
+        {
+          "word": "MATRIXSUMLIST",
+          "match_type": "none"
+        },
+        {
+          "word": "LASTWORDSBEFOREARCHICHOICE",
+          "match_type": "none"
+        }
+      ],
+      "oracle_readings": [
+        {
+          "form": "sha256_stream_ascii",
+          "material_sha256": "3ea107f2abf9fcffd50cd02f214309459e51a5fc986e7fe6655fd285dc5a1660",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "93c080217be9d90ec06dc0fae0791b26ff7cd1ded7668c317d0c8327b4402f42",
+            "uncompressed": "25e7e9f78367fb7d917907390d5a529aa2c04bc1e95761ae1783d54aec4c975e"
+          }
+        },
+        {
+          "form": "sha256_a1z26_digit_string",
+          "material_sha256": "23a6f8892d1478ed7d84f326a49fda838065bf90b5fe33e5782e54412a36f911",
+          "valid_scalar": true,
+          "checks": 4,
+          "addresses_sha256": {
+            "compressed": "8c742875b8b5ccf2952cc4a09f76fb520d7426d764a1c8a95b7c6f73eeed94ac",
+            "uncompressed": "53174d9e60d3b5bf7da8d613af70b48e5664d759c4ae5c7975b1909ad24d13d3"
+          }
+        }
+      ],
+      "material_evaluations": 2,
+      "address_checks": 8
+    }
+  ],
+  "oracle": {
+    "module": "experiments/074-oracle-recheck-2026-11-29/scripts/oracle_verified.py",
+    "import": "by file path (importlib); no fallback, no local EC",
+    "functions_used": [
+      "is_valid_scalar",
+      "addresses_from_material",
+      "self_check"
+    ]
+  },
+  "plaintext_gate_source": "structured_score copied verbatim from experiments/079-odd-row-stream-2026-11-30/scripts/g07_cell_readings.py (itself copied verbatim from experiments/077-restricted-decoder-2026-11-30/scripts/e02_direct_readings.py, from 076 d08, from 075 c05, from 073 a09_controls.py; A09.md section (d))",
+  "word_scoring_source": "match_type / WORDS copied from G07 (E04 pattern: experiments/077-restricted-decoder-2026-11-30/scripts/e04_order_readings.py; exact > anagram > subset-bag > none over the 9 primary words)",
+  "materials_per_stream": "stream_ascii_32 only when the stream is exactly 32 bytes (0 of 8 streams: H06 lengths are 8 / 25 / 3 / 33); sha256_stream_ascii and sha256_a1z26_digit_string for every stream; 8 x 2 + 0 = 16 evaluations declared",
+  "planted_cell_set_control": "NEW in Batch 008: synthetic sets of the same sizes on the real positions carrying planted readable content (syn S1 'TAKEKEYS', syn S2 'THESEEDISPLANTED' + 9 x 'X', syn S3 'KEY'; syn S4 via the production interleave) must be recovered by the battery -- see controls.planted_cell_set_recovery for the six criteria and their outcomes",
+  "degenerate_unit_rule": "Units of <= 2 positions are not standalone evidence (079 PROTOCOL). The F03 after_Z cell B x odd col 9 (2 positions) and the F03 1-position B x odd col 6 cell are not H06 sets and appear in no set definition; their census sizes are recorded in the extraction cross-check only. S3 (3 positions, full256) streams are flagged sub_evidence: recorded, never standalone-decisive.",
+  "limitations": "The A09 gate verdict requires >= 128 scored chars; no H06 set reaches it (largest is S4 at 33), so all gate entries are recorded scores only and no gate verdict is issued. Subset-bag is a bag containment check, not a contiguous reading. A reading counts only with an exact prize match or a control-verified sustained structured plaintext per the program acceptance gates."
+}

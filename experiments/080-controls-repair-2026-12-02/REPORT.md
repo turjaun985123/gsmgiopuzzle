@@ -60,3 +60,22 @@ CI checklist for the parent: repo tests pass; A10 + B10/C10/D10/E10/F10/G10 stil
 - `scripts/`: `h01_diagnosis_audit.py`, `h02_concentrated_plant.py`, `h03_cell_plant.py`, `h04_profile_shape.py`, `h05_contrast_loo.py`, `h06_cell_readings.py`, `h07_cell_key_material.py`, `h08_even_stream_anatomy.py`, `h09_meta_controls.py`, `h10_oracle_guard_census.py` (10 probes)
 - `REPORT.md`, `CONTINUE.md`, `BATCH_LOG.md` (updated), `INVESTIGATION_PROGRAM.md` §5 register row (CI still pending)
 - `results/` — empty until CI runs
+
+## CI verdict — run 46833052026 FAILURE (code bug) + fix round
+
+Phase 1 failed on a SyntaxError in h09_meta_controls.py (line 697ff:
+`pass=` used as a dict kwarg name — the same defect that killed Batch
+004's D02). H09 never ran; H10 census INCOMPLETE (8/9). What ran:
+H01 PLANT_DESIGN_DEFECT confirmed (6/6); H02 all_pass=True (concentrated
+plant repair works); H03 all_pass=False (planted cell elevated Δ24.31/
+p=0.0029 but below the 64-cell Bonferroni α; N1 flagged one floor-p
+cell); H04 shape verdict NONE; H05 contrast NOT supported; H06/H07
+hits 0; H08 even-stream carrying units class_D + row_8.
+
+**Fix round (user-approved 2026-12-06):** (1) ALL scripts grepped for
+keyword kwargs — the only occurrences were H09's ten `pass=` kwargs,
+renamed to `passed=` (D02 precedent); every script in experiments/
+parse-checked clean (ast.parse only, no execution). (2) H03 amended
+per agents/H03.md (binding, recorded before the run): plant becomes a
+TRANSPLANT of the real cell letters; A1/N1/N2 assertions unchanged;
+N1b second shuffle added recorded-only. No threshold loosened.

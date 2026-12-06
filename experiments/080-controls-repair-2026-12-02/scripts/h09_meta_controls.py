@@ -694,52 +694,52 @@ def main() -> int:
     pass_matrix = dict(
         asserted_pairs=dict(
             plant_c_x_I1=dict(
-                pass=pair_plant_c_i1,
+                passed=pair_plant_c_i1,
                 expected="signal-carrying rows == {5, 9} exactly",
                 **pair_detail("plant_c")["I1"],
             ),
             plant_c_x_I2=dict(
-                pass=pair_plant_c_i2,
+                passed=pair_plant_c_i2,
                 expected="D significantly positive, p < 0.025",
                 **pair_detail("plant_c")["I2"],
             ),
             plant_x_x_I2=dict(
-                pass=pair_plant_x_i2,
+                passed=pair_plant_x_i2,
                 expected="D significantly positive, p < 0.025",
                 **pair_detail("plant_x")["I2"],
             ),
             plant_x_x_I3=dict(
-                pass=pair_plant_x_i3,
+                passed=pair_plant_x_i3,
                 expected="signal-carrying cells == {(9, odd)} exactly",
                 **pair_detail("plant_x")["I3"],
             ),
             n1_x_I1=dict(
-                pass=neg["n1"]["I1_zero_carrying_rows"],
+                passed=neg["n1"]["I1_zero_carrying_rows"],
                 expected="zero signal-carrying rows",
                 **pair_detail("n1")["I1"],
             ),
             n1_x_I2=dict(
-                pass=neg["n1"]["I2_p_not_significant"],
+                passed=neg["n1"]["I2_p_not_significant"],
                 expected="p >= 0.025",
                 **pair_detail("n1")["I2"],
             ),
             n1_x_I3=dict(
-                pass=neg["n1"]["I3_zero_carrying_cells"],
+                passed=neg["n1"]["I3_zero_carrying_cells"],
                 expected="zero signal-carrying cells",
                 **pair_detail("n1")["I3"],
             ),
             n2_x_I1=dict(
-                pass=neg["n2"]["I1_zero_carrying_rows"],
+                passed=neg["n2"]["I1_zero_carrying_rows"],
                 expected="zero signal-carrying rows",
                 **pair_detail("n2")["I1"],
             ),
             n2_x_I2=dict(
-                pass=neg["n2"]["I2_p_not_significant"],
+                passed=neg["n2"]["I2_p_not_significant"],
                 expected="p >= 0.025",
                 **pair_detail("n2")["I2"],
             ),
             n2_x_I3=dict(
-                pass=neg["n2"]["I3_zero_carrying_cells"],
+                passed=neg["n2"]["I3_zero_carrying_cells"],
                 expected="zero signal-carrying cells",
                 **pair_detail("n2")["I3"],
             ),
